@@ -13,6 +13,8 @@ API: POST https://voice.saydi.ai/api/v1/audio/speech (OpenAI-compatible), tài l
 """
 import argparse
 import json
+import re
+import subprocess
 import sys
 import time
 import urllib.error
@@ -70,9 +72,56 @@ def tim_giong(khoa, ten):
     sys.exit(f"Không thấy giọng '{ten}' — chạy --ds-giong để xem mã giọng.")
 
 
-def tao_mot(khoa, giong, chu, ra):
+TACH_TREN = 140      # câu dài hơn → tách theo dấu câu, tạo từng đoạn rồi nối (Saydi hay ĐỌC SÓT cụm trong câu dài, 2026-12-14)
+NGHI_NOI = 0.25      # nghỉ giữa các đoạn nối (giây)
+
+
+def chia_doan(chu, toi_da=TACH_TREN):
+    """Tách câu dài theo '. ', '? ', '! ' (rồi '; ' nếu vẫn dài), gộp các mẩu ngắn sao cho mỗi đoạn ≤ toi_da."""
+    manh = re.split(r"(?<=[.?!;])\s+", chu.strip())
+    doan = []
+    for m in manh:
+        if doan and len(doan[-1]) + 1 + len(m) <= toi_da:
+            doan[-1] += " " + m
+        else:
+            doan.append(m)
+    return doan
+
+
+def tao_cau(khoa, giong, chu, ra, toc_do=TOC_DO):
+    """Một câu loi-doc → ra (mp3). Câu dài: tạo từng đoạn, nối bằng ffmpeg với khoảng lặng NGHI_NOI."""
+    doan = chia_doan(chu)
+    if len(doan) == 1:
+        return tao_mot(khoa, giong, chu, ra, toc_do)
+    from tach_cau import ffmpeg_exe
+    tam, tinh = [], 0
+    for i, d in enumerate(doan):
+        f = ra.with_name(f"{ra.stem}.doan{i}.mp3")
+        t, _ = tao_mot(khoa, giong, d, f, toc_do)
+        tinh += int(t or 0)
+        tam.append(f)
+    vao, loc = [], []
+    for i, f in enumerate(tam):
+        vao += ["-i", str(f)]
+    k = len(tam)
+    for i in range(k):
+        loc.append(f"[{i}:a]aresample=24000,aformat=channel_layouts=mono[a{i}]")
+    for i in range(k - 1):
+        loc.append(f"anullsrc=r=24000:cl=mono,atrim=0:{NGHI_NOI}[s{i}]")
+    chuoi = "".join(f"[a{i}]" + (f"[s{i}]" if i < k - 1 else "") for i in range(k))
+    loc.append(f"{chuoi}concat=n={2 * k - 1}:v=0:a=1[ra]")
+    p = subprocess.run([ffmpeg_exe(), "-v", "error", "-y", *vao, "-filter_complex", ";".join(loc), "-map", "[ra]",
+                        "-c:a", "libmp3lame", "-b:a", "64k", str(ra)], capture_output=True, text=True)
+    for f in tam:
+        f.unlink(missing_ok=True)
+    if p.returncode != 0:
+        raise RuntimeError("ffmpeg nối đoạn lỗi: " + p.stderr.strip()[:300])
+    return str(tinh), f"{len(doan)} đoạn"
+
+
+def tao_mot(khoa, giong, chu, ra, toc_do=TOC_DO):
     b, h = goi(khoa, "/v1/audio/speech",
-               {"model": MO_HINH, "voice": giong, "input": chu, "response_format": "mp3", "speed": TOC_DO})
+               {"model": MO_HINH, "voice": giong, "input": chu, "response_format": "mp3", "speed": toc_do})
     if b[:1] == b"{":
         raise RuntimeError("API trả JSON thay vì audio: " + b[:300].decode("utf-8", "replace"))
     ra.write_bytes(b)
@@ -89,6 +138,8 @@ def main():
     ap.add_argument("--thu", action="store_true", help="chỉ in câu + số ký tự, không gọi API")
     ap.add_argument("--ghi-de", action="store_true", help="câu đã có mp3: đổi tên bản cũ -cu rồi tạo mới")
     ap.add_argument("--ds-giong", action="store_true", help="liệt kê giọng tiếng Việt")
+    ap.add_argument("--toc-do", type=float, default=TOC_DO,
+                    help="tốc độ đọc 0.25–4 (mặc định 1.0; sơ đồ tư duy đọc chậm 0.85 — thầy 2026-12-14)")
     a = ap.parse_args()
 
     khoa = None if a.thu else doc_khoa()
@@ -131,13 +182,14 @@ def main():
     if not viec:
         return
     ma, ten = tim_giong(khoa, a.giong)
-    print(f"Giọng: {ten} ({ma}), {MO_HINH}, tốc độ {TOC_DO} — {len(viec)} câu, {tong} ký tự")
+    print(f"Giọng: {ten} ({ma}), {MO_HINH}, tốc độ {a.toc_do} — {len(viec)} câu, {tong} ký tự")
 
     def lam(v):
         s, c, ra = v
         try:
-            tinh, noi = tao_mot(khoa, ma, c, ra)
-            return f"Câu {s:02d}: OK {ra.name} ({ra.stat().st_size // 1024} KB, tính {tinh or '?'} ký tự)"
+            tinh, noi = tao_cau(khoa, ma, c, ra, a.toc_do)
+            them = f", {noi}" if noi and "đoạn" in str(noi) else ""
+            return f"Câu {s:02d}: OK {ra.name} ({ra.stat().st_size // 1024} KB, tính {tinh or '?'} ký tự{them})"
         except Exception as e:
             return f"Câu {s:02d}: LỖI — {e}"
 

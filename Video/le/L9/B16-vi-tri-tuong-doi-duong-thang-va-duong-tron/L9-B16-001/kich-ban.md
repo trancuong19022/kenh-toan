@@ -1,5 +1,5 @@
 Loại: chua-bai (lớp 9, hình phẳng; đang làm bản DỌC khung TikTok l9_b16_001_tiktok.py — bản ngang l9_b16_001.py để sau)
-Trạng thái: Cảnh 1 ĐÃ CHỐT (bản TikTok, 2026-12-11). Cảnh 2 ĐÃ CHỐT (2026-12-11). Cảnh 3 ĐÃ CHỐT (bản góc nội tiếp + góc ở tâm, 2026-12-14). Cảnh 4 kịch bản DUYỆT (lần 2, 2026-12-14: vẽ hình → sơ đồ tư duy → giải); code Canh4 còn bản cũ.
+Trạng thái: Cảnh 1 ĐÃ CHỐT (bản TikTok, 2026-12-11). Cảnh 2 ĐÃ CHỐT (2026-12-11). Cảnh 3 ĐÃ CHỐT (bản góc nội tiếp + góc ở tâm, 2026-12-14). Cảnh 4 (lần 3, 2026-12-14: vẽ hình → thử làm → hướng ý tưởng → sơ đồ → giải, câu 37–64) đã code + dựng nháp có tiếng — chờ thầy duyệt.
 
 # L9-B16-001 — Hai tiếp tuyến cắt nhau, đường kính BD, AM = 3R√7/4
 Nguồn: de-goc.webp (Bài 6, 3,0 điểm). Mã tạm theo Bài 16 KNTT (Vị trí tương đối của đường thẳng và đường tròn —
@@ -162,6 +162,14 @@ Chỗ đặt: vùng chữ dưới hình; 9 tầng nên lúc dựng sơ đồ hì
 | 59 | Do đó a ca bằng a bê trừ bê ca, bằng ba rờ căn ba trên bốn. | $\Rightarrow AK = AB - BK = \dfrac{3R\sqrt{3}}{4}$ | AK sáng. |
 | 60 | Xét tam giác a ca mờ vuông tại ca, a mờ bình phương bằng a ca bình phương cộng mờ ca bình phương, bằng sáu mươi ba rờ bình phương trên mười sáu. | $AM^2 = AK^2 + MK^2 = \dfrac{27R^2}{16} + \dfrac{36R^2}{16}$ xuống dòng $= \dfrac{63R^2}{16}$ (bản cũ tự ngắt dòng xấu ở dấu "=") | △AKM tô kín; AK, MK, AM sáng theo lời. |
 | 61 | Vậy a mờ bằng ba rờ căn bảy trên bốn. [nghi:2.5] | Vậy $AM = \dfrac{3R\sqrt{7}}{4}$ (khung vàng, dòng riêng) | AM sáng vàng. Hết: tắt. |
+
+### Sửa 2026-12-14 (thầy, sau khi xem nháp lần 1) — ĐÁNH SỐ LẠI: câu 39–61 cũ → 42–64
+- 38 chỉ còn "Mờ là trung điểm của xê e, nối a mờ." — CHƯA kẻ MK (để học sinh tự nghĩ).
+- 39 MỚI "Thử làm trước khi xem sơ đồ nhé." + nghỉ 4 s (chữ vàng trên màn).
+- 40–41 MỚI = HƯỚNG Ý TƯỞNG (khung ngọc "Hướng làm:" lớn dần theo dòng): AM chưa thuộc tam giác vuông nào →
+  CE ⊥ BD, AB ⊥ BD ⇒ CE ∥ AB → KẺ MK ⊥ AB (MK vẽ ĐÚNG LÚC này) → △AKM vuông tại K, BEMK hình chữ nhật ⇒ MK = BE, BK = EM.
+- Sơ đồ 42–48 đọc CHẬM (tốc độ 0.85). Giải 49–64 như cũ. Lời đọc đầy đủ: am-thanh\loi-doc.txt.
+- Dòng lý do trong sơ đồ rút gọn cho vừa khổ dọc: K ∈ AB, E ∈ BD, câu b, hệ thức lượng.
 
 Chữ phần giải 3 trang: 46–50 (AB, BH, BC), 51–56 (CD, CE, EM, DE, BE), 57–61 (hình chữ nhật → AM).
 So với bản đã duyệt: lời giải giữ nguyên (đánh số lại 38–54 → 46–61); bỏ câu 37 cũ (khung Phương pháp) và câu 49 cũ
