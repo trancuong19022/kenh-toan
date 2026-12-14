@@ -336,7 +336,7 @@ def main():
     ap.add_argument("--anh", action="store_true")
     ap.add_argument("-n")
     a = ap.parse_args()
-    file = Path(a.file).resolve()
+    file = Path(a.file).absolute()      # KHÔNG resolve(): chạy qua junction ngắn khi đường dẫn thật ≥ 260 ký tự (cwd lỗi)
     ds_canh = cac_canh(file)
     a.canh = a.canh2 or a.canh
     if a.canh and a.canh.isdigit():

@@ -53,8 +53,10 @@ Bản cũ (trước khi làm lại từ đầu): VIEC-CAN-LAM-cu-2026-12-10.md �
   CÔNG THỨC + dòng LÝ DO nhỏ (thầy: "ghi rõ hơn"), 46–61 giải như bản cũ; loi-doc 37–61 đã thay.
   Audio: API SaydiVoice TỪNG CÂU (tao_giong_saydi.py, HN - Minh Quân) → cau_37–61 ĐỦ, kiem_giong.py: không câu nào đọc sót
   (~20,3 ký tự/s), moc_tu.json đã có 37–61. (canh4a/b.mp3 = bản web cả đoạn, Saydi đọc sót ở câu 39, 40, 44, 47, 48 → bỏ.)
-  TIẾP (máy có Manim; PC "No folder" 2026-12-14 chưa cài Manim): SỬA CODE Canh4 theo kịch bản mới (code hiện vẫn bản cũ,
-  chưa có sơ đồ; hình thu nhỏ ~0,75 khi dựng sơ đồ) → dựng câm -ql -canh 4 → thầy duyệt ảnh ghép → dựng có tiếng → duyệt nhịp.
+  Code Canh4 MỚI (2026-12-14, PC "No folder": Manim 0.22.1 cài cho py -3.11): vẽ hình 37–38 → sơ đồ 9 tầng (so_do/nut/mui,
+  hình nhỏ hs R 1,2 khi dựng sơ đồ, Transform bản sao) → giải 46–61. Dòng lý do rút gọn cho vừa bề ngang (K ∈ AB, E ∈ BD…).
+  Dựng -ql có tiếng 136 s → anh-ghep-tiktok-canh4.png, nhap-tiktok-canh4.mp4 — CHỜ THẦY DUYỆT ảnh ghép + nhịp.
+  kiem_render.py: Path(a.file).absolute() thay resolve() (chạy qua junction ngắn khi đường dẫn ≥ 260 ký tự).
   toi() nay đổi màu được (vd AC vàng → ngọc); hinh() thêm OD, ED, góc/tam giác câu b, cung_goc.
   Ứng viên đưa vào thư viện: doc_t, toi, moc_cau (đang ở trong l9_b16_001_tiktok.py).
   tach_cau.py sửa 2026-12-10: bỏ initial_prompt (whisper bịa chữ đầu file), chia từ chưa khớp theo khoảng lặng dài nhất.

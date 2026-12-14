@@ -775,10 +775,99 @@ class Canh3(Scene):
               (None, lambda: toi(s), 0.5))
         nghi_canh(s)
 
-# ================================================================ CẢNH 4 — Câu c (câu 37–54)
-# Thầy 2026-12-14 duyệt: Pythagore + hệ thức lượng (dùng lại câu a, b) → kẻ MK ⊥ AB, BEMK hình chữ nhật → AM = 3√7R/4.
-# Đầu cảnh A TRƯỢT về đúng OA = 2R (câu c không dùng I nên không lo trường hợp đặc biệt).
+# ================================================================ CẢNH 4 — Câu c (câu 37–61)
+# Thầy 2026-12-14 (quy tắc MỌI câu c): VẼ ĐỦ HÌNH (37–38) → SƠ ĐỒ TƯ DUY phân tích ngược 9 tầng (39–45; mỗi nút = công thức
+# + dòng lý do nhỏ, mũi tên hướng LÊN, không khoanh/ngoặc) → GIẢI từ dưới lên (46–61, như bản đã duyệt).
+# Đầu cảnh A TRƯỢT về đúng OA = 2R (câu c không dùng I nên không lo trường hợp đặc biệt). Lúc dựng sơ đồ hình THU NHỎ
+# (dựng hình thứ hai bán kính R_S rồi Transform, như lúc A trượt — không scale vì HinhSang/GocSang dựng sẵn theo tọa độ).
 VIS3 = [k for k in VE_CANH1 if k not in ("AM", "M")] + ["vuong_H"]      # hình cuối Cảnh 3
+VIS4 = VIS3 + ["AM", "MK", "vuong_K", "M", "K"]                          # hình câu c (đủ nét phụ)
+
+
+def nut(*ct, ly=None, vang=0, co=27):
+    """Nút sơ đồ: công thức (MathTex, phần `vang` = đại lượng cần tìm tô vàng) + dòng lý do nhỏ nghiêng ngay dưới."""
+    f = MathTex(*ct, font_size=co, color=WHITE)
+    if vang is not None:
+        f[vang].set_color(VANG_DE)
+    if not ly:
+        return VGroup(f)
+    l = Tex(r"\textit{" + ly + "}", font_size=co * 0.7, color=WHITE).set_opacity(0.78)
+    l.next_to(f, DOWN, buff=0.06)
+    return VGroup(f, l)
+
+
+def mui(con, cha, **kw):
+    """Mũi tên hướng LÊN từ nút con (dưới) tới nút cha (trên)."""
+    a = con.get_top() + UP * 0.03
+    b = cha.get_bottom() + DOWN * 0.03
+    return Arrow(a, b, buff=0, stroke_width=2.2, tip_length=0.11, max_tip_length_to_length_ratio=0.3,
+                 max_stroke_width_to_length_ratio=20, color=WHITE, **kw).set_opacity(0.85)
+
+
+def so_do(x0, x1, tren, day):
+    """Dựng 9 tầng nút (chưa add). Trả (n: dict nút, m: dict mũi tên, cao: hệ số thu)."""
+    n = {
+        "AM": nut("AM^2", "= AK^2 + MK^2", ly=r"$\triangle AKM$ vuông tại $K$"),
+        "AK": nut("AK", "= AB - BK", ly=r"$K\in AB$"),
+        "MK": nut("MK", "= BE", ly=r"$BEMK$ hình chữ nhật"),
+        "BK": nut("BK", "= EM = \\tfrac{1}{2}CE", ly=r"$M$ trung điểm $CE$"),
+        "BE": nut("BE", "= BD - DE", ly=r"$E\in BD$"),
+        "CE": nut("CE", "= \\dfrac{AC\\cdot CD}{AO}", ly=r"câu b"),
+        "DE": nut("DE", "= \\dfrac{CD^2}{BD}", ly=r"hệ thức lượng"),
+        "CD": nut("CD^2", "= BD^2 - BC^2", ly=r"$\triangle BCD$ vuông tại $C$"),
+        "BC": nut("BC", "= 2BH", ly=r"$H$ trung điểm $BC$"),
+        "BH": nut("BH", "\\cdot OA = OB\\cdot AB", ly=r"hệ thức lượng $\triangle OBA$"),
+        "AB": nut("AB^2", "= OA^2 - OB^2", ly=r"$\triangle OBA$ vuông tại $B$"),
+        "DK": nut("OA = 2R,\\ OB = R,\\ BD = 2R", vang=None),
+    }
+    n["DK"] = VGroup(n["DK"][0], SurroundingRectangle(n["DK"][0], color=VANG_DE, buff=0.08, stroke_width=1.6,
+                                                      corner_radius=0.05))
+    tang = [["AM"], ["AK", "MK"], ["BK", "BE"], ["CE", "DE"], ["CD"], ["BC"], ["BH"], ["AB"], ["DK"]]
+    LANE = x0 + 0.07                                     # làn mũi tên dài AB → AK (mép trái)
+    L = x0 + 0.24
+    rong = x1 - L
+    # thu cả sơ đồ nếu cao/rộng quá
+    cao_t = [max(n[k].height for k in t) for t in tang]
+    k_thu = min(1.0, (tren - day - 0.3 * (len(tang) - 1)) / sum(cao_t),     # khe tầng ≥ 0,3: mũi tên đứng, không cắt chữ
+                rong / max(n["BK"].width + n["BE"].width + 0.3, n["CE"].width + n["DE"].width + 0.3,
+                           n["AK"].width + n["MK"].width + 0.3))
+    if k_thu < 1:
+        for v in n.values():
+            v.scale(k_thu)
+        cao_t = [c * k_thu for c in cao_t]
+        print(f"[kiem] sơ đồ thu {k_thu:.2f}")
+    khe = (tren - day - sum(cao_t)) / (len(tang) - 1)
+    xm = (L + x1) / 2
+    y = tren
+    for t, c in zip(tang, cao_t):
+        yc = y - c / 2
+        for k in t:
+            n[k].set_y(yc)
+        y -= c + khe
+    # cột: trái (AK, AB) sát làn; phải (MK, BE, DE) sát mép phải; giữa (AM, CD, BC, BH, DK)
+    n["AK"].align_to([L, 0, 0], LEFT)
+    n["AB"].align_to([L, 0, 0], LEFT)
+    for k in ["MK", "BE", "DE"]:
+        n[k].align_to([x1, 0, 0], RIGHT)
+    n["BK"].align_to([L + 0.5, 0, 0], LEFT)
+    n["CE"].set_x(n["BK"].get_x())
+    for k in ["AM", "CD", "BC", "BH"]:
+        n[k].set_x(xm + 0.25)
+    n["DK"].set_x(n["AB"].get_x())
+    if n["AB"].get_right()[0] > n["BH"].get_left()[0] - 0.1 and n["DK"].get_left()[0] < L:
+        n["DK"].align_to([L, 0, 0], LEFT)
+    m = {}
+    for con, cha in [("AK", "AM"), ("MK", "AM"), ("BK", "AK"), ("BE", "MK"), ("CE", "BK"), ("DE", "BE"),
+                     ("CD", "CE"), ("CD", "DE"), ("BC", "CD"), ("BH", "BC"), ("AB", "BH"), ("DK", "AB")]:
+        m[con + ">" + cha] = mui(n[con], n[cha])
+    # mũi tên dài AB → AK theo làn trái (gấp khúc, đầu mũi tên vào cạnh trái AK)
+    yA, yK = n["AB"].get_y(), n["AK"].get_y()
+    lan = VMobject(stroke_width=2.2, stroke_color=WHITE, stroke_opacity=0.85, fill_opacity=0).set_points_as_corners(
+        [[L - 0.03, yA, 0], [LANE, yA, 0], [LANE, yK, 0], [L - 0.14, yK, 0]])
+    dau = ArrowTriangleFilledTip(length=0.11, width=0.11, color=WHITE).set_opacity(0.85)
+    dau.move_to([L - 0.085, yK, 0])
+    m["AB>AK"] = VGroup(lan, dau)
+    return n, m
 
 
 class Canh4(Scene):
@@ -796,6 +885,12 @@ class Canh4(Scene):
         o_c = np.array([X0 + 0.15 + R_C, YG1 - 0.45 - bh_c, 0.0])
         h = hinh(o_c - P_O, k=2.0, r=R_C)
         y_dau_c = o_c[1] - bh_c - 0.62
+        # hình NHỎ lúc dựng sơ đồ (0,75), căn giữa bề ngang
+        R_S = 1.2
+        bh_s = R_S * np.sqrt(3) / 2
+        o_s = np.array([(X0 + X1) / 2 - R_S / 2 - 0.1, YG1 - 0.42 - bh_s, 0.0])
+        hs = hinh(o_s - P_O, k=2.0, r=R_S)
+        y_sd = o_s[1] - bh_s - 0.5                      # mép trên vùng sơ đồ
         # ---- trạng thái cuối Cảnh 3 (dựng lại y hệt)
         s.add(*[h1[k] for k in VIS3], h1["cung_AOC"], h1["cung_D"])
         y_dau = YG1 - 2 * R_I - 0.1 - 0.2
@@ -815,17 +910,11 @@ class Canh4(Scene):
                   dong(r"Vậy ", r"$AC\cdot CD$", r"$\;=\;$", r"$CE\cdot AO$", r".", khung=True, mau={1: VANG, 3: DO_})]:
             cu.them(m)
         s.add(dau_b, gach, *cu.dong)
-        # ---- câu c
-        O, A, B, C, H, D, E, M, K = (h[k] for k in "OABCHDEMK")
-        (AB, AC, OB, OA, BC, BD, CD, CE, AM, BH, HC, BE, EM, MC, BK, AK, MK, DE) = (h[k] for k in [
-            "AB", "AC", "OB", "OA", "BC", "BD", "CD", "CE", "AM", "BH", "HC", "BE", "EM", "MC", "BK", "AK", "MK", "ED"])
-        tB, tBCD = (h["tgB"], "vang"), (h["tgBCD"], "ngoc")
+        # ---- câu c: đề mục
         dau = dong(r"\textbf{c)}", r" Gọi $M$ là trung điểm của $CE$. Tính $AM$ theo $R$, biết $OA = 2R$.", nhan=True)
         dau.align_to([X0, 0, 0], LEFT).align_to([0, y_dau_c, 0], UP)
         gach_c = gach.copy().next_to(dau, DOWN, buff=0.06).align_to([X0, 0, 0], LEFT)
         trang = Trang(gach_c.get_y() - 0.18, YG0)
-        pp = dong(r"\textbf{Phương pháp:}", r" tính các đoạn bằng định lí Pythagore, hệ thức lượng;"
-                  r" đưa $AM$ vào \textbf{tam giác vuông}.", nhan=True, khung="ngoc")
 
         def mo_cau_c():
             return ([FadeOut(VGroup(dau_b, *cu.dong), shift=UP * 0.2), FadeOut(h1["cung_AOC"]), FadeOut(h1["cung_D"]),
@@ -836,117 +925,226 @@ class Canh4(Scene):
             s.add(*[h[k] for k in VIS3])
             return [hien(dau)]
 
-        # 37 "Câu xê. Với o a bằng hai rờ, ta tính lần lượt các đoạn cần dùng, rồi đưa a mờ vào một tam giác vuông."
+        tam = []
+
+        def doi(tu, sang_, ds):
+            """Đổi bộ hình (tu → sang_) các khóa ds: Transform BẢN SAO (giữ nguyên tu để còn đổi ngược lại),
+            chot_doi() thay bản sao bằng vật thật. Gọi SAU khi đã tắt hết chỗ sáng (toi(s))."""
+            tam.clear()
+            a = []
+            for k in ds:
+                c = tu[k].copy()
+                s.remove(tu[k])
+                s.add(c)
+                tam.append(c)
+                a.append(Transform(c, sang_[k]))
+            return a
+
+        def chot_doi(tu, sang_, ds):
+            s.remove(*tam)
+            s.add(*[sang_[k] for k in ds])
+            return []
+
+        # ======== (1) VẼ ĐỦ HÌNH
+        # 37 "Câu xê. Trước hết, ta vẽ đủ hình với o a bằng hai rờ."
         doc_t(s, 37,
               (None, mo_cau_c, 1.4),
               (None, doi_hinh, 0.8),
-              ("o a bằng", lambda: toi(s, OA), 0.4),
-              ("tính lần lượt", lambda: toi(s) + trang.them(pp), 0.8),
-              ("a mờ", lambda: toi(s, AM, ve=[AM], ra=[M]), 0.6),
-              (None, lambda: toi(s), 0.3))
-        # 38 "Xét tam giác o bê a vuông tại bê, ta có a bê bình phương bằng o a bình phương trừ o bê bình phương, bằng ba rờ bình phương."
+              ("o a bằng hai rờ", lambda: toi(s, (h["OA"], "vang")), 0.4))
+        # 38 "Mờ là trung điểm của xê e, nối a mờ. Kẻ thêm mờ ca vuông góc với a bê tại ca."
         doc_t(s, 38,
-              (None, lambda: trang.them(dong(r"$AB^2 = OA^2 - OB^2 = 4R^2 - R^2 = 3R^2$")), 0.8),
+              (None, lambda: toi(s), 0.3),
+              ("trung điểm", lambda: toi(s, h["EM"], h["MC"], ra=[h["M"]]), 0.5),
+              ("nối a mờ", lambda: toi(s, h["AM"], ve=[h["AM"]]), 0.6),
+              ("kẻ thêm mờ ca", lambda: toi(s, h["MK"], ve=[h["MK"]], ra=[h["K"]]), 0.7),
+              ("tại ca", lambda: toi(s, h["MK"], h["K"], ve=[h["vuong_K"]]), 0.4),
+              (None, lambda: toi(s), 0.3))
+
+        # ======== (2) SƠ ĐỒ TƯ DUY (hình nhỏ hs)
+        tieu = dong(r"\textbf{Sơ đồ phân tích}", nhan=True)
+        tieu.align_to([X0, 0, 0], LEFT).align_to([0, y_sd, 0], UP)
+        n, mt = so_do(X0, X1, tieu.get_bottom()[1] - 0.2, YG0 + 0.05)
+        O, A, B, C, H, D, E, M, K = (hs[k] for k in "OABCHDEMK")
+        (AB, AC, OB, OA, BC, BD, CD, CE, AM, BH, HC, BE, EM, MC, BK, AK, MK, DE) = (hs[k] for k in [
+            "AB", "AC", "OB", "OA", "BC", "BD", "CD", "CE", "AM", "BH", "HC", "BE", "EM", "MC", "BK", "AK", "MK", "ED"])
+        tB, tBCD, tT, tQ = (hs["tgB"], "vang"), (hs["tgBCD"], "ngoc"), (hs["tgAKM"], "vang"), (hs["tgBEMK"], "ngoc")
+
+        def vao_so_do():
+            return doi(h, hs, VIS4) + [FadeOut(VGroup(dau, gach), shift=UP * 0.2)]
+
+        def hien_nut(*ks, mui_=()):
+            return [hien(n[k]) for k in ks] + [GrowArrow(mt[x]) if isinstance(mt[x], Arrow) else Create(mt[x])
+                                               for x in mui_]
+
+        # 39 "Để tính a mờ, ta xét tam giác a ca mờ vuông tại ca: a mờ bình phương bằng a ca bình phương cộng mờ ca bình phương. Vậy ta cần tính a ca và mờ ca."
+        doc_t(s, 39,
+              (None, lambda: toi(s), 0.2),
+              (None, vao_so_do, 0.9),
+              (None, lambda: chot_doi(h, hs, VIS4) + [hien(tieu)], 0.6),
+              ("để tính a mờ", lambda: toi(s, (AM, "vang")) + hien_nut("AM"), 0.6),
+              ("tam giác a ca mờ", lambda: toi(s, tT), 0.4),
+              ("a ca bình", lambda: toi(s, tT, AK), 0.3),
+              ("mờ ca bình", lambda: toi(s, tT, AK, MK), 0.3),
+              ("vậy ta cần tính", lambda: toi(s, AK, MK), 0.3))
+        # 40 "A ca bằng a bê trừ bê ca. Tứ giác bê e mờ ca là hình chữ nhật, nên mờ ca bằng bê e."
+        doc_t(s, 40,
+              (None, lambda: toi(s, AK) + hien_nut("AK", mui_=["AK>AM"]), 0.6),
+              ("a bê trừ bê ca", lambda: toi(s, AK, AB, BK), 0.35),
+              ("tứ giác", lambda: toi(s, tQ) + hien_nut("MK", mui_=["MK>AM"]), 0.6),
+              ("mờ ca bằng bê e", lambda: toi(s, (MK, "vang"), (BE, "vang")), 0.35))
+        # 41 "Bê ca bằng e mờ, mà mờ là trung điểm của xê e, nên bê ca bằng một phần hai xê e. Còn bê e bằng bê đê trừ đê e."
+        doc_t(s, 41,
+              (None, lambda: toi(s, (BK, "ngoc"), (EM, "ngoc")) + hien_nut("BK", mui_=["BK>AK"]), 0.6),
+              ("trung điểm", lambda: toi(s, EM, MC, M), 0.35),
+              ("còn bê e", lambda: toi(s, BE) + hien_nut("BE", mui_=["BE>MK"]), 0.6),
+              ("bê đê trừ", lambda: toi(s, BD, DE), 0.35))
+        # 42 "Theo câu bê, xê e bằng a xê nhân xê đê chia a o. Còn đê e bằng xê đê bình phương chia bê đê, hệ thức lượng trong tam giác vuông bê xê đê. Cả hai đều cần xê đê."
+        doc_t(s, 42,
+              (None, lambda: toi(s, CE) + hien_nut("CE", mui_=["CE>BK"]), 0.6),
+              ("a xê nhân", lambda: toi(s, CE, (AC, "vang"), (CD, "vang"), (OA, "ngoc")), 0.35),
+              ("còn đê e", lambda: toi(s, DE) + hien_nut("DE", mui_=["DE>BE"]), 0.6),
+              ("tam giác vuông bê xê đê", lambda: toi(s, tBCD, DE), 0.35),
+              ("cả hai đều cần", lambda: toi(s, (CD, "vang")), 0.35))
+        # 43 "Tam giác bê xê đê vuông tại xê, nên xê đê bình phương bằng bê đê bình phương trừ bê xê bình phương. Mà hát là trung điểm bê xê, nên bê xê bằng hai lần bê hát."
+        doc_t(s, 43,
+              (None, lambda: toi(s, tBCD) + hien_nut("CD", mui_=["CD>CE", "CD>DE"]), 0.7),
+              ("xê đê bình", lambda: toi(s, tBCD, CD), 0.3),
+              ("bê đê bình", lambda: toi(s, tBCD, CD, BD), 0.3),
+              ("bê xê bình", lambda: toi(s, tBCD, CD, BD, BC), 0.3),
+              ("mà hát", lambda: toi(s, BH, HC, H) + hien_nut("BC", mui_=["BC>CD"]), 0.6),
+              ("hai lần bê hát", lambda: toi(s, BH), 0.3))
+        # 44 "Trong tam giác vuông o bê a, đường cao bê hát cho ta bê hát nhân o a bằng o bê nhân a bê. Còn a bê tính ngay từ o a bằng hai rờ và o bê bằng rờ; a bê cũng dùng để tính a ca."
+        doc_t(s, 44,
+              (None, lambda: toi(s, tB) + hien_nut("BH", mui_=["BH>BC"]), 0.6),
+              ("đường cao bê hát", lambda: toi(s, tB, BH), 0.3),
+              ("còn a bê", lambda: toi(s, (AB, "vang")) + hien_nut("AB", mui_=["AB>BH"]), 0.6),
+              ("o a bằng hai rờ", lambda: toi(s, (AB, "vang"), OA, OB) + hien_nut("DK", mui_=["DK>AB"]), 0.6),
+              ("cũng dùng để tính", lambda: toi(s, (AB, "vang"), AK) + hien_nut(mui_=["AB>AK"]), 0.7))
+        # 45 "Nhìn vào sơ đồ, đi từ trên xuống giúp ta tìm ra hướng giải, còn đi từ dưới lên là cách ta trình bày."
+        thu_tu = ["AM", "AK", "MK", "BK", "BE", "CE", "DE", "CD", "BC", "BH", "AB", "DK"]
+        len_ = ["DK>AB", "AB>BH", "AB>AK", "BH>BC", "BC>CD", "CD>CE", "CD>DE", "CE>BK", "DE>BE", "BK>AK", "BE>MK",
+                "AK>AM", "MK>AM"]
+        doc_t(s, 45,
+              (None, lambda: toi(s), 0.3),
+              ("từ trên xuống", lambda: [LaggedStart(*[Indicate(n[k][0], color=VANG_DE, scale_factor=1.06)
+                                                        for k in thu_tu], lag_ratio=0.12)], 1.6),
+              ("từ dưới lên", lambda: [LaggedStart(*[ShowPassingFlash(
+                  (mt[x][0] if isinstance(mt[x], VGroup) else mt[x]).copy().set_color(VANG_DE).set_stroke(width=5),
+                  time_width=0.6) for x in len_], lag_ratio=0.15)], 1.8))
+
+        # ======== (3) GIẢI từ dưới lên (hình to h, đề mục c trở lại)
+        O, A, B, C, H, D, E, M, K = (h[k] for k in "OABCHDEMK")
+        (AB, AC, OB, OA, BC, BD, CD, CE, AM, BH, HC, BE, EM, MC, BK, AK, MK, DE) = (h[k] for k in [
+            "AB", "AC", "OB", "OA", "BC", "BD", "CD", "CE", "AM", "BH", "HC", "BE", "EM", "MC", "BK", "AK", "MK", "ED"])
+        tB, tBCD = (h["tgB"], "vang"), (h["tgBCD"], "ngoc")
+        sd = VGroup(tieu, *n.values(), *mt.values())
+
+        def ra_so_do():
+            return doi(hs, h, VIS4) + [FadeOut(sd, shift=DOWN * 0.2), FadeIn(VGroup(dau, gach), shift=DOWN * 0.2)]
+
+        # 46 "Bây giờ ta trình bày từ dưới lên. Xét tam giác o bê a vuông tại bê, ta có a bê bình phương bằng o a bình phương trừ o bê bình phương, bằng ba rờ bình phương."
+        doc_t(s, 46,
+              (None, lambda: toi(s), 0.2),
+              (None, ra_so_do, 1.0),
+              (None, lambda: chot_doi(hs, h, VIS4), 0.05),
+              ("xét", lambda: trang.them(dong(r"$AB^2 = OA^2 - OB^2 = 4R^2 - R^2 = 3R^2$")), 0.8),
               ("tam giác o bê a", lambda: toi(s, tB), 0.4),
               ("a bê bình", lambda: toi(s, tB, AB), 0.3),
               ("o a bình", lambda: toi(s, tB, AB, OA), 0.3),
               ("o bê bình", lambda: toi(s, tB, AB, OA, OB), 0.3))
-        # 39 "Suy ra a bê bằng a xê bằng rờ căn ba."
-        doc_t(s, 39,
+        # 47 "Suy ra a bê bằng a xê bằng rờ căn ba."
+        doc_t(s, 47,
               (None, lambda: toi(s) + trang.them(dong(r"$\Rightarrow AB = AC = R\sqrt{3}$")), 0.7),
               ("a bê bằng", lambda: toi(s, (AB, "vang")), 0.3),
               ("a xê", lambda: toi(s, (AB, "vang"), (AC, "vang")), 0.3))
-        # 40 "Trong tam giác o bê a có đường cao bê hát, ta có bê hát nhân o a bằng o bê nhân a bê."
-        doc_t(s, 40,
+        # 48 "Trong tam giác o bê a có đường cao bê hát, ta có bê hát nhân o a bằng o bê nhân a bê."
+        doc_t(s, 48,
               (None, lambda: toi(s) + trang.them(dong(r"$BH\cdot OA = OB\cdot AB$")), 0.7),
               ("tam giác o bê a", lambda: toi(s, tB), 0.4),
               ("đường cao bê hát", lambda: toi(s, tB, BH), 0.4),
               ("bê hát nhân", lambda: toi(s, BH, OA), 0.3),
               ("o bê nhân", lambda: toi(s, BH, OA, OB, AB), 0.3))
-        # 41 "Suy ra bê hát bằng rờ căn ba trên hai."
-        doc_t(s, 41,
+        # 49 "Suy ra bê hát bằng rờ căn ba trên hai."
+        doc_t(s, 49,
               (None, lambda: toi(s) + trang.them(dong(r"$\Rightarrow BH = \dfrac{R\sqrt{3}}{2}$")), 0.7),
               ("bê hát bằng", lambda: toi(s, BH), 0.35))
-        # 42 "Mà hát là trung điểm của bê xê, nên bê xê bằng rờ căn ba."
-        doc_t(s, 42,
+        # 50 "Mà hát là trung điểm của bê xê, nên bê xê bằng rờ căn ba."
+        doc_t(s, 50,
               (None, lambda: toi(s) + trang.them(dong(r"$\Rightarrow BC = 2BH = R\sqrt{3}$")), 0.7),
               ("trung điểm", lambda: toi(s, BH, HC, H, ve=[h["vach_BH"]]), 0.45),
               ("bê xê bằng", lambda: toi(s, BC), 0.35),
               (None, lambda: toi(s), 0.3))
-        # 43 "Xét tam giác bê xê đê vuông tại xê, ta có xê đê bình phương bằng bê đê bình phương trừ bê xê bình phương, bằng rờ bình phương."
-        doc_t(s, 43,
+        # 51 "Xét tam giác bê xê đê vuông tại xê, ta có xê đê bình phương bằng bê đê bình phương trừ bê xê bình phương, bằng rờ bình phương."
+        doc_t(s, 51,
               (None, lambda: trang.lat() + trang.them(dong(r"$CD^2 = BD^2 - BC^2 = 4R^2 - 3R^2 = R^2$")), 0.8),
               ("tam giác bê xê đê", lambda: toi(s, tBCD), 0.4),
               ("xê đê bình", lambda: toi(s, tBCD, CD), 0.3),
               ("bê đê bình", lambda: toi(s, tBCD, CD, BD), 0.3),
               ("bê xê bình", lambda: toi(s, tBCD, CD, BD, BC), 0.3))
-        # 44 "Suy ra xê đê bằng rờ."
-        doc_t(s, 44,
+        # 52 "Suy ra xê đê bằng rờ."
+        doc_t(s, 52,
               (None, lambda: toi(s) + trang.them(dong(r"$\Rightarrow CD = R$")), 0.6),
               ("xê đê bằng", lambda: toi(s, CD), 0.35))
-        # 45 "Theo câu bê, xê e bằng a xê nhân xê đê chia a o, bằng rờ căn ba trên hai."
-        doc_t(s, 45,
+        # 53 "Theo câu bê, xê e bằng a xê nhân xê đê chia a o, bằng rờ căn ba trên hai."
+        doc_t(s, 53,
               (None, lambda: toi(s) + trang.them(dong(r"$CE = \dfrac{AC\cdot CD}{AO} = \dfrac{R\sqrt{3}}{2}$")), 0.7),
               ("xê e bằng", lambda: toi(s, CE), 0.3),
               ("a xê nhân", lambda: toi(s, CE, (AC, "vang"), (CD, "vang")), 0.35),
               ("chia a o", lambda: toi(s, CE, (AC, "vang"), (CD, "vang"), (OA, "ngoc")), 0.35))
-        # 46 "Suy ra e mờ bằng một phần hai xê e, bằng rờ căn ba trên bốn."
-        doc_t(s, 46,
+        # 54 "Suy ra e mờ bằng một phần hai xê e, bằng rờ căn ba trên bốn."
+        doc_t(s, 54,
               (None, lambda: toi(s) + trang.them(dong(r"$\Rightarrow EM = \dfrac{1}{2}CE = \dfrac{R\sqrt{3}}{4}$")), 0.7),
               ("e mờ bằng", lambda: toi(s, EM, ve=[h["vach_EM"]]), 0.4),
               ("xê e", lambda: toi(s, EM, MC), 0.35))
-        # 47 "Cũng trong tam giác bê xê đê, xê đê bình phương bằng đê e nhân đê bê, nên đê e bằng rờ trên hai."
-        doc_t(s, 47,
+        # 55 "Cũng trong tam giác bê xê đê, xê đê bình phương bằng đê e nhân đê bê, nên đê e bằng rờ trên hai."
+        doc_t(s, 55,
               (None, lambda: toi(s) + trang.them(dong(r"$CD^2 = DE\cdot DB \Rightarrow DE = \dfrac{R}{2}$")), 0.7),
               ("tam giác bê xê đê", lambda: toi(s, tBCD), 0.4),
               ("xê đê bình", lambda: toi(s, tBCD, CD), 0.3),
               ("đê e nhân", lambda: toi(s, CD, DE, BD), 0.35),
               ("đê e bằng", lambda: toi(s, DE), 0.3))
-        # 48 "Suy ra bê e bằng bê đê trừ đê e, bằng ba rờ trên hai."
-        doc_t(s, 48,
+        # 56 "Suy ra bê e bằng bê đê trừ đê e, bằng ba rờ trên hai."
+        doc_t(s, 56,
               (None, lambda: toi(s) + trang.them(dong(r"$\Rightarrow BE = BD - DE = \dfrac{3R}{2}$")), 0.7),
               ("bê e bằng", lambda: toi(s, BE), 0.35),
               (None, lambda: [], 0.6),
               (None, lambda: toi(s), 0.3))
-        # 49 "Kẻ mờ ca vuông góc với a bê tại ca."
-        doc_t(s, 49,
-              (None, lambda: trang.lat() + trang.them(dong(r"Kẻ $MK \perp AB$ ($K \in AB$)")), 0.8),
-              ("kẻ mờ ca", lambda: toi(s, MK, ve=[MK], ra=[K]), 0.7),
-              ("tại ca", lambda: toi(s, MK, K, ve=[h["vuong_K"]]), 0.4))
-        # 50 "Tứ giác bê e mờ ca có ba góc vuông tại bê, e, ca, nên là hình chữ nhật."
+        # 57 "Tứ giác bê e mờ ca có ba góc vuông tại bê, e, ca, nên là hình chữ nhật."  (MK đã kẻ ở câu 38)
         tQ = (h["tgBEMK"], "ngoc")
-        doc_t(s, 50,
-              (None, lambda: toi(s) + trang.them(dong(r"Tứ giác $BEMK$ có $\widehat{B} = \widehat{E} = \widehat{K} = 90^\circ$",
-                                                      r" $\Rightarrow BEMK$ là hình chữ nhật")), 0.8),
+        doc_t(s, 57,
+              (None, lambda: trang.lat() + trang.them(dong(r"Tứ giác $BEMK$ có $\widehat{B} = \widehat{E} = \widehat{K} = 90^\circ$",
+                                                                   r" $\Rightarrow BEMK$ là hình chữ nhật")), 0.8),
               ("tứ giác", lambda: toi(s, tQ), 0.45),
               ("tại bê", lambda: toi(s, tQ, h["vuong_B"]), 0.3),
               ("e", lambda: toi(s, tQ, h["vuong_B"], h["vuong_E"]), 0.3),
               ("ca", lambda: toi(s, tQ, h["vuong_B"], h["vuong_E"], h["vuong_K"]), 0.3),
               ("hình chữ nhật", lambda: toi(s, tQ), 0.4))
-        d51 = dong(r"$\Rightarrow MK = BE = \dfrac{3R}{2},\ BK = EM = \dfrac{R\sqrt{3}}{4}$")
-        # 51 "Suy ra mờ ca bằng bê e bằng ba rờ trên hai, và bê ca bằng e mờ bằng rờ căn ba trên bốn."
-        doc_t(s, 51,
-              (None, lambda: toi(s) + trang.them(d51), 0.8),
+        d58 = dong(r"$\Rightarrow MK = BE = \dfrac{3R}{2},\ BK = EM = \dfrac{R\sqrt{3}}{4}$")
+        # 58 "Suy ra mờ ca bằng bê e bằng ba rờ trên hai, và bê ca bằng e mờ bằng rờ căn ba trên bốn."
+        doc_t(s, 58,
+              (None, lambda: toi(s) + trang.them(d58), 0.8),
               ("mờ ca bằng", lambda: toi(s, (MK, "vang")), 0.3),
               ("bê e bằng", lambda: toi(s, (MK, "vang"), (BE, "vang")), 0.3),
               ("bê ca bằng", lambda: toi(s, (MK, "vang"), (BE, "vang"), (BK, "ngoc")), 0.3),
               ("e mờ bằng", lambda: toi(s, (MK, "vang"), (BE, "vang"), (BK, "ngoc"), (EM, "ngoc")), 0.3))
-        # 52 "Do đó a ca bằng a bê trừ bê ca, bằng ba rờ căn ba trên bốn."
-        doc_t(s, 52,
-              (None, lambda: toi(s) + trang.lat(giu=[d51]), 0.5),          # lật xong rồi mới thêm (them() đo theo vị trí hiện tại)
+        # 59 "Do đó a ca bằng a bê trừ bê ca, bằng ba rờ căn ba trên bốn."
+        doc_t(s, 59,
+              (None, lambda: toi(s) + trang.lat(giu=[d58]), 0.5),          # lật xong rồi mới thêm (them() đo theo vị trí hiện tại)
               (None, lambda: trang.them(dong(r"$\Rightarrow AK = AB - BK = \dfrac{3R\sqrt{3}}{4}$")), 0.7),
               ("a ca bằng", lambda: toi(s, AK), 0.3),
               ("a bê trừ", lambda: toi(s, AK, (BK, "ngoc")), 0.3))
-        # 53 "Xét tam giác a ca mờ vuông tại ca, a mờ bình phương bằng a ca bình phương cộng mờ ca bình phương, bằng sáu mươi ba rờ bình phương trên mười sáu."
+        # 60 "Xét tam giác a ca mờ vuông tại ca, a mờ bình phương bằng a ca bình phương cộng mờ ca bình phương, bằng sáu mươi ba rờ bình phương trên mười sáu."
+        #    (kịch bản: "= 63R²/16" xuống dòng riêng — bản cũ tự ngắt dòng xấu ở dấu "=")
         tT = (h["tgAKM"], "vang")
-        doc_t(s, 53,
-              (None, lambda: toi(s) + trang.them(dong(r"$AM^2 = AK^2 + MK^2 = \dfrac{27R^2}{16} + \dfrac{36R^2}{16} = \dfrac{63R^2}{16}$")), 0.8),
+        doc_t(s, 60,
+              (None, lambda: toi(s) + trang.them(dong(r"$AM^2 = AK^2 + MK^2 = \dfrac{27R^2}{16} + \dfrac{36R^2}{16}$")), 0.8),
               ("tam giác a ca mờ", lambda: toi(s, tT), 0.45),
               ("a mờ bình", lambda: toi(s, tT, AM), 0.3),
               ("a ca bình", lambda: toi(s, AM, AK), 0.3),
-              ("mờ ca bình", lambda: toi(s, AM, AK, MK), 0.3))
-        # 54 "Vậy a mờ bằng ba rờ căn bảy trên bốn."
-        doc_t(s, 54,
+              ("mờ ca bình", lambda: toi(s, AM, AK, MK), 0.3),
+              ("sáu mươi ba", lambda: trang.them(dong(r"$\phantom{AM^2}\;= \dfrac{63R^2}{16}$")), 0.6))
+        # 61 "Vậy a mờ bằng ba rờ căn bảy trên bốn."
+        doc_t(s, 61,
               (None, lambda: toi(s) + trang.them(dong(r"Vậy $AM = \dfrac{3R\sqrt{7}}{4}$.", khung=True)), 0.8),
               ("a mờ bằng", lambda: toi(s, (AM, "vang")), 0.4),
               (None, lambda: [], 0.8),
