@@ -1,0 +1,16 @@
+# Khu kênh video Toán — chỉ đưa lên git: code, thư viện, kịch bản, lời đọc, audio câu (nhỏ), ghi chú.
+
+# Khóa bí mật — KHÔNG BAO GIỜ đưa lên
+.env
+
+# Video: nặng, dựng lại được từ code (thành phẩm đã đăng YouTube; mẫu chép tay 1 lần qua Drive/USB)
+*.mp4
+*.mov
+mau/
+
+# Bộ cài, rác Python, file tạm
+*.exe
+__pycache__/
+*.pyc
+*.whisper.json
+media/

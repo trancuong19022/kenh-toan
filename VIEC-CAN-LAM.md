@@ -1,0 +1,67 @@
+# Việc cần làm — kênh Toán
+Đọc đầu mỗi session. Cuối session (hoặc khi thầy nói "chốt"): cập nhật các mục dưới.
+Việc dở ghi vào 'Đang làm' đủ chi tiết để máy khác làm tiếp; xong thì chuyển xuống 'Đã xong'.
+Bản cũ (trước khi làm lại từ đầu): VIEC-CAN-LAM-cu-2026-12-10.md — chỉ tra khi thầy bảo.
+
+## Đang làm
+- L9-B16-001 (Video\le\L9\B16-vi-tri-tuong-doi-duong-thang-va-duong-tron\L9-B16-001\, Bài 6: hai tiếp tuyến, AM = 3R√7/4;
+  ngang + Short): lời giải đã kiểm bằng số; kich-ban.md chia 4 cảnh.
+  Cảnh 1: (1) kịch bản thầy DUYỆT (2026-12-10; giữ mặc định: A phải O, sáng điểm/đường khi đọc câu a, mã B16).
+  (2) code l9_b16_001.py Canh1 + loi-doc 01–06, dựng câm -ql 46,5 s → anh-ghep-canh1.png — thầy DUYỆT (2026-12-10).
+  (3) audio canh1.mp3 (32,9 s; thầy lỡ lưu đè lên loi-doc.txt → đã đổi tên + ghi lại loi-doc) → tach_cau --canh 1 → cau_01–06
+  (nghe lại đủ đầu/cuối từng câu) → dựng -ql có tiếng 38,0 s: nhap-canh1-co-tieng.mp4 — CHỜ THẦY DUYỆT NHỊP.
+  2026-12-11: thầy cho thử bản DỌC trong khung TikTok (thu-vien\manim\khung_tiktok.py): l9_b16_001_tiktok.py, dùng chung
+  cau_01–06; vẽ nét nào sáng nét đó rồi tắt; Cảnh 1 vẽ HẾT hình câu a, b, c (BD, CD, CE⊥BD, E, M, AM).
+  Thầy thêm: đọc tới đoạn/điểm/tam giác nào thì cái đó sáng ĐÚNG LÚC đọc → tach_cau.py giờ ghi am-thanh\moc_tu.json
+  (mốc từng chữ); cảnh dùng doc_t(sc, so, ("bê đê", hoạt cảnh, giây), …) + toi() (chuyển chỗ sáng). Đã kiểm khung hình: khớp.
+  Thầy thêm (2026-12-11): đẳng thức hai vế hai màu (AC·CD vàng, CE·AO đỏ — cả cạnh trên hình lẫn chữ trong đề);
+  tiếp tuyến → nối bán kính OB, OC + ký hiệu vuông góc tại tiếp điểm. toi() nhận (vật, "vang").
+  → nhap-tiktok-canh1.mp4 (35,9 s).
+  **Cảnh 1 (bản TikTok l9_b16_001_tiktok.py): ĐÃ CHỐT (2026-12-11).** Thầy dặn lúc -qh: nhãn M né mọi cạnh → đã đổi
+  sang hinh_phang.huong_nhan_trong (tự chọn hướng/xa nhãn xa các nét nhất).
+  Chưa rõ: bản dọc TikTok thay hay đi kèm bản ngang (l9_b16_001.py, Cảnh 1 bản ngang chưa áp các góp ý trên).
+  Cảnh 2 (câu a): (1) kịch bản lần 2 thầy DUYỆT (2026-12-11): trung tuyến ứng cạnh huyền (giữa HK1), I trung điểm OA;
+  ẩn hẳn phần hình câu b, c (mở lại khi làm b, c); hình vẽ OA = 2,6R (KHÔNG đúng 2R: I sẽ rơi lên (O), trường hợp đặc biệt)
+  → Cảnh 1 cũng đổi theo (A xa hơn) khi -qh; màu △OBA vàng / △OCA ngọc, AB = AC vàng / OB = OC đỏ.
+  Bố cục theo mẫu tgnt (mau\tgnt-3.mp4, to9-tgnt.mp4): hình TRÊN CÙNG → đề mục "a) …" gạch chân → khung Phương pháp
+  (viền ngọc) → lời giải, tự lật trang (class Trang). loi-doc 07–22 đã thêm.
+  Thầy sửa thêm (2026-12-11): nhắc tam giác → tô KÍN (HinhSang to=0.42) suốt lúc xét; ý 2 (OA ⊥ BC) chứng minh bằng
+  ĐƯỜNG TRUNG TRỰC (A, O cùng thuộc trung trực BC), xóa đường tròn (I)/BI/CI/I của ý 1, khung Phương pháp trước.
+  Ý 2 rút gọn (thầy): OB = OC, AB = AC ⇒ trung trực ⇒ vuông góc. loi-doc Cảnh 2 = câu 07–23.
+  (2) code Canh2 + dựng câm -ql 94 s → anh-ghep-tiktok-canh2.png.
+  (3) audio canh2.mp3 (giọng Vbee, có câu quảng cáo "Nội dung audio được sản xuất bởi Vbee.vn" ở 61–64 s → tach_cau.py
+  nay TỰ BỎ quảng cáo, hàm bo_quang_cao) → cau_07–23 + moc_tu.json → nhap-tiktok-canh2.mp4 (-ql có tiếng, 78,7 s)
+  Thầy (2026-12-11): BẮT ĐẦU GIẢI thì tên kênh xuống góc dưới trái (khung_tiktok.ten_xuong_day), hình lên sát thanh
+  trên, lời giải dùng vung_giai() (đáy −4,12 thay −3,32). Áp cho Cảnh 2 trở đi (Cảnh 3, 4 cũng vậy).
+  Cảnh 2: ĐÃ CHỐT (2026-12-11). Cảnh 3 (câu b): kịch bản NHÁP câu 24–38 trong kich-ban.md (△BCD vuông: góc nội tiếp chắn nửa đường tròn — thầy chọn; OA ∥ CD;
+  △ACO ∽ △CED g.g) — thầy bảo code luôn; bước tam giác cân tách 3 dòng (Xét △OCD có OC = OD = R ⇒ cân ⇒ góc = góc)
+  → loi-doc Cảnh 3 = câu 24–40; Canh3 code + dựng câm -ql 91 s
+  → anh-ghep-tiktok-canh3.png, nhap-tiktok-canh3.mp4 — thầy DUYỆT ảnh ghép (2026-12-11). Audio canh3.mp3 → cau_24–40 (quảng cáo Vbee kiểu mới "Nền tảng chuyển đổi
+  văn bản thành giọng nói Vbee.vn" ở 60–63 s đã bỏ; bo_quang_cao nay bắt mọi câu kết thúc "Vbee") → nhap-tiktok-canh3.mp4
+  (-ql có tiếng, 77,3 s). Thầy sửa: bước đồng dạng KHÔNG tô hai tam giác, chỉ tô cặp góc (góc vuông ngọc, ∠AOC = ∠CDE
+  vàng, chữ cùng màu); câu 39 hai dòng: "⇒ AC/CE = CO/ED = AO/CD (tỉ số đồng dạng)" → xuống dòng "⇒ AC/CE = AO/CD" (tỉ lệ cần
+  tìm) → câu 40 tích (lời đọc giữ nguyên, không ghi âm lại). Ký hiệu góc vuông thu nhỏ 0,2 → 0,14 (A_VUONG, áp cả
+  hình Cảnh 1, 2 khi -qh). Ký hiệu góc bằng nhau (cung + quạt sáng) 0,42 → 0,28 (R_GOC_B), cung trắng giữ trên hình
+  trùng khít cung sáng. Đề xuất chưa làm: góc sáng to/đặc hơn + làm mờ phần hình không liên quan.
+  Cảnh 3: thầy MỞ LẠI (2026-12-11): ∠AOC = ∠CDE bằng góc nội tiếp + góc ở tâm (cùng = ½∠BOC) (+ nêu lý do OA phân giác trước) thay 8 câu cũ → loi-doc
+  Cảnh 3 = 24–36; audio 24–26, 31–36 giữ (đã đổi tên file); audio canh3b.mp3 → cau_27–30 (đủ chữ) → nhap-tiktok-canh3.mp4 (-ql có tiếng, 64,8 s). Cảnh 3: ĐÃ CHỐT (2026-12-14). Cảnh 4 (câu c): kịch bản NHÁP câu 37–54 trong kich-ban.md (Pythagore + hệ thức lượng → kẻ MK ⊥ AB, BEMK hình
+  chữ nhật → AM = 3√7R/4) — thầy DUYỆT (2026-12-14); loi-doc 37–54 đã thêm; Canh4 code: A trượt về OA = 2R + hình phóng to
+  (hinh(dich, k, r), diem_hinh), K/MK/BEMK; dựng câm -ql 108 s → anh-ghep-tiktok-canh4.png, nhap-tiktok-canh4.mp4
+  — CHỜ THẦY DUYỆT ảnh ghép, rồi audio câu 37–54 (canh4.mp3).
+  ĐANG LÀM (tạm dừng 2026-12-14): thầy ra quy tắc MỚI cho MỌI câu c: vẽ hình trước → SƠ ĐỒ TƯ DUY (phân tích ngược,
+  mũi tên hướng lên) → rồi mới giải. Cảnh 4 phải viết lại kịch bản theo thứ tự đó (nháp dự kiến: 37–38 vẽ hình,
+  39–45 sơ đồ AM ← AK, MK ← AB, BK = EM, BE ← CE, DE ← CD ← BC ← BH, 46–61 giải như cũ) → thầy duyệt → sửa code
+  Canh4 (code hiện tại vẫn bản cũ chưa có sơ đồ). Loi-doc 37–54 hiện là bản cũ, sẽ thay.
+  toi() nay đổi màu được (vd AC vàng → ngọc); hinh() thêm OD, ED, góc/tam giác câu b, cung_goc.
+  Ứng viên đưa vào thư viện: doc_t, toi, moc_cau (đang ở trong l9_b16_001_tiktok.py).
+  tach_cau.py sửa 2026-12-10: bỏ initial_prompt (whisper bịa chữ đầu file), chia từ chưa khớp theo khoảng lặng dài nhất.
+  Giọng: thầy gửi audio → tach_cau.py.
+
+## Việc tiếp theo
+(trống)
+
+## Công cụ máy
+Phiên bản từng máy: xem ghi-chu\may.md.
+
+## Đã xong gần đây
+(trống)
