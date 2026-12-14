@@ -17,7 +17,7 @@ rồi `git add -A` → commit (message tiếng Việt, ngắn) → `git push`. R
 - loi-doc.txt (mọi loại video): chữ cái/biến viết theo cách đọc ngay khi soạn (n → nờ, q → quy, S → ét, m → mờ), không để đến lúc tạo giọng.
 - Nhịp giảng, câu cuối đoạn, lời nói khớp hình, thứ tự vẽ/nhãn: theo skill manim-toan-tqh. Ở đây: loi_doc.doc() tự tính nghỉ,
   cuối cảnh nghi_canh(self); câu dẫn hình mới → [nghi:2.5] cuối dòng loi-doc.txt (không đọc, sửa không tốn credit); câu xoay → render.ps1 -giua N.
-- Lệnh chạy Manim từng máy: xem ghi-chu\may.md. Giọng (từ 2026-12-10, KHÔNG dùng ElevenLabs/tao_giong.py): thầy gửi MỘT file audio cả bài/cảnh (giọng AI khác, chưa có API) → `tach_cau.py` tách thành cau_NN.mp3 (xem ghi-chu\giong.md), mỗi câu 1 bản. Vùng an toàn: chừa 20% đáy; ngang chỉ x ∈ [−3,0 ; 2,5] quanh tâm camera (máy màn dài cắt hai bên + cột nút phải; hằng TAM_X, RONG_AN_TOAN).
+- Lệnh chạy Manim từng máy: xem ghi-chu\may.md. Giọng (từ 2026-12-14): API SaydiVoice, giọng HN - Minh Quân, TỪNG CÂU — `tao_giong_saydi.py` → `kiem_giong.py` (kiểm đọc sót + moc_tu.json), xem ghi-chu\giong.md; mỗi câu 1 bản. Vùng an toàn: chừa 20% đáy; ngang chỉ x ∈ [−3,0 ; 2,5] quanh tâm camera (máy màn dài cắt hai bên + cột nút phải; hằng TAM_X, RONG_AN_TOAN).
   Vùng an toàn LUÔN lấy theo dòng này; khối bàn giao không quy định (có ghi số khác thì bỏ qua).
 
 ## Một tập

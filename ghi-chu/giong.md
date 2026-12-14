@@ -1,6 +1,19 @@
 # Giọng đọc (đọc khi tạo giọng gặp lỗi, hoặc đổi giọng/gói)
 
-## CÔNG CỤ GIỌNG (thầy chốt 2026-12-14): SaydiVoice THAY Vbee
+## HIỆN DÙNG (từ 2026-12-14): API SaydiVoice, TỪNG CÂU — tao_giong_saydi.py + kiem_giong.py
+- Khóa SAYDI_API_KEY trong kenh-toan\.env (gitignore; máy nào thiếu → thầy tự dán, KHÔNG gửi khóa qua chat). Không in khóa.
+- Trong thư mục video (`..\..\..\..\..\` = gốc kenh-toan với video\le\L9\B…\L9-B…-001):
+  `py -3.11 ..\..\..\..\..\tao_giong_saydi.py --cau 37-61` (--thu xem trước, --canh N, --ghi-de tạo lại câu đã có)
+  → `py -3.11 ..\..\..\..\..\kiem_giong.py --cau 37-61`: whisper nghe từng file, báo câu nghi ĐỌC SÓT (tốc độ bất thường),
+  đồng thời ghi am-thanh\moc_tu.json (mốc từng chữ cho doc_t). Câu ⚠ → `--cau N --ghi-de` tạo lại câu đó.
+- Mỗi câu 1 file → KHÔNG cần tach_cau.py. Giọng vi-hn-minh-quan, tts-1-hd, tốc độ 1.0, mp3 (~32–64 kbps, 24 kHz mono).
+- Tốc độ đọc đo 2026-12-14 (25 câu L9-B16-001 Cảnh 4): ~20,3 ký tự/giây (nhanh hơn Đất/ElevenLabs 14,3).
+- Đường dẫn thư mục video ≥ 260 ký tự (máy "No folder") → Windows không chạy được chương trình trong đó: tạo junction ngắn
+  trỏ vào kenh-toan rồi chạy qua junction.
+
+## Trang web Saydi (dự phòng khi không dùng được API)
+- Bài học 2026-12-14: dán CẢ ĐOẠN (~1.000–2.000 ký tự) thì giọng ĐỌC SÓT cụm chữ (đầu/cuối câu, cả câu 47) → nếu buộc
+  dùng web, tạo từng câu. Bản đoạn cũ: am-thanh\canh4a.mp3, canh4b.mp3 (KHÔNG dùng).
 - Trang: https://voice.saydi.ai/vi/studio/tts/ — thầy tự đăng nhập (Claude không nhập mật khẩu); Claude dán lời đọc,
   chọn giọng, bấm "Tạo giọng nói", tải mp3 (hỏi thầy trước mỗi lần tải) → am-thanh\ → tach_cau.py như dưới.
 - Mỗi lần tạo tối đa 2.000 ký tự → cảnh dài chia vài đoạn, mỗi đoạn trọn câu, ghi rõ câu đầu–cuối (--cau).
@@ -10,7 +23,7 @@
 - Saydi có MCP ("Dùng SaydiVoice trong agent", voice.saydi.ai/vi/mcp/) — chưa cài; nếu cài thì Claude tạo giọng không cần trình duyệt.
 - Vbee (canh2.mp3, canh3.mp3) chèn câu quảng cáo "…Vbee.vn" → tach_cau.bo_quang_cao; với Saydi chưa biết có chèn không: lần đầu chạy --thu kiểm.
 
-## HIỆN DÙNG (từ 2026-12-10): audio thầy gửi + tach_cau.py
+## CŨ (2026-12-10 → 12-14): audio thầy gửi + tach_cau.py (còn dùng khi có file audio cả bài từ nguồn khác)
 - Thầy bỏ ElevenLabs, chuyển sang giọng AI khác nhưng CHƯA có API → thầy tạo giọng ở công cụ đó, gửi MỘT file cả bài
   (hoặc cả cảnh), đọc đúng thứ tự loi-doc.txt. Claude tách bằng kenh-toan\tach_cau.py (chạy trong thư mục video):
   - `py -3.11 ..\..\tach_cau.py bai.mp3 --thu`  in bảng câu ↔ giây + % khớp, chưa ghi file → xem trước
