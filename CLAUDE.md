@@ -159,6 +159,11 @@ Phong cách (ghi đè nền/tiêu đề của skill; vẫn giữ Tex vietnam, la
   sáng, đúng lúc nhắc — không bỏ sót (vd "Xét △KBD và △FCD có" → sáng hai tam giác; "Ta có OB = OC" → sáng OB, OC).
   Hết hoạt cảnh của dòng/bước đó → tat() trả hình về bình thường rồi mới sang dòng sau.
 - Lời đọc video ôn thi Toán 9 (đường tròn, tứ giác nội tiếp…): ĐỌC ghi-chu\giang-on-thi-9.md trước khi viết loi-doc.txt.
+- Lớp 9 (giữa HK1), 4 điểm cùng thuộc đường tròn: dùng TRUNG TUYẾN ỨNG VỚI CẠNH HUYỀN (hai tam giác vuông chung cạnh huyền,
+  I trung điểm → IA = IB = IO = IC), KHÔNG dùng "nhìn dưới góc vuông"/"đường tròn đường kính" như có sẵn (thầy chốt 2026-12-11).
+  Góc vuông đỉnh trên đường tròn chắn đường kính thì dùng "góc nội tiếp chắn nửa đường tròn". Bài dạy thời điểm khác: hỏi tôi.
+- MỌI câu c (thầy chốt 2026-12-14): vẽ đủ hình trước (cả đường phụ) → SƠ ĐỒ TƯ DUY phân tích ngược từ điều cần tìm về dữ kiện
+  (dựng từng tầng, mũi tên hướng LÊN, không khoanh, không ngoặc) → rồi mới giải (đi theo sơ đồ từ dưới lên).
 - TOÀN BỘ bài lớp 9 (thầy chốt 2026-12-10): video chính KHỔ NGANG 1920×1080 (bố cục ngang như 3D: đề trên, lời giải trái,
   hình phải; vùng an toàn ngang) + một Short dọc dẫn link về video chính (theo mục "Short giới thiệu + thumbnail").
   Lưu như video lẻ: video\le\L9\B{bài}-{ten-bai}\L9-B{bài}-{stt}\ (SGK KNTT); 5 video mẫu dọc trong mau\ chỉ để học cách dùng từ.
