@@ -1,5 +1,7 @@
 # Khu kênh video Toán
-Mỗi session: đọc VIEC-CAN-LAM.md trước tiên; 'chốt' = cập nhật file đó (việc dở → 'Đang làm' đủ để máy kia làm tiếp; xong → 'Đã xong').
+Mỗi session: `git pull` rồi đọc VIEC-CAN-LAM.md trước tiên; 'chốt' = cập nhật file đó (việc dở → 'Đang làm' đủ để máy kia làm tiếp; xong → 'Đã xong')
+rồi `git add -A` → commit (message tiếng Việt, ngắn) → `git push`. Repo: github.com/trancuong19022/kenh-toan (private, nhánh main).
+.gitignore bỏ .env, *.mp4, mau\, *.exe — mỗi máy tự chép .env và mau\. Không sửa cùng một file trên hai máy cùng lúc; pull báo xung đột → dừng, hỏi tôi.
 
 ## Chung
 - Video dọc 1080×1920 (trừ kiểu khong-gian-ngang, xem mục 3D), 60 fps cả chuỗi: thành phẩm luôn -qh; -ql (15 fps) chỉ dựng câm/kiểm, không xuất ra xuat\. Toán cấp 2–3, tiếng Việt.
