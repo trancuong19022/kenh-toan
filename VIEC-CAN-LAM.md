@@ -48,10 +48,15 @@ Bản cũ (trước khi làm lại từ đầu): VIEC-CAN-LAM-cu-2026-12-10.md �
   chữ nhật → AM = 3√7R/4) — thầy DUYỆT (2026-12-14); loi-doc 37–54 đã thêm; Canh4 code: A trượt về OA = 2R + hình phóng to
   (hinh(dich, k, r), diem_hinh), K/MK/BEMK; dựng câm -ql 108 s → anh-ghep-tiktok-canh4.png, nhap-tiktok-canh4.mp4
   — CHỜ THẦY DUYỆT ảnh ghép, rồi audio câu 37–54 (canh4.mp3).
-  ĐANG LÀM (tạm dừng 2026-12-14): thầy ra quy tắc MỚI cho MỌI câu c: vẽ hình trước → SƠ ĐỒ TƯ DUY (phân tích ngược,
-  mũi tên hướng lên) → rồi mới giải. Cảnh 4 phải viết lại kịch bản theo thứ tự đó (nháp dự kiến: 37–38 vẽ hình,
-  39–45 sơ đồ AM ← AK, MK ← AB, BK = EM, BE ← CE, DE ← CD ← BC ← BH, 46–61 giải như cũ) → thầy duyệt → sửa code
-  Canh4 (code hiện tại vẫn bản cũ chưa có sơ đồ). Loi-doc 37–54 hiện là bản cũ, sẽ thay.
+  Quy tắc MỚI cho MỌI câu c (thầy 2026-12-14): vẽ hình trước → SƠ ĐỒ TƯ DUY (phân tích ngược, mũi tên hướng lên) → giải.
+  Cảnh 4: (1) kịch bản lần 2 thầy DUYỆT (2026-12-14): 37–38 vẽ hình (M, AM, MK ⊥ AB), 39–45 sơ đồ 9 tầng — mỗi nút ghi
+  CÔNG THỨC + dòng LÝ DO nhỏ (thầy: "ghi rõ hơn"), 46–61 giải như bản cũ; loi-doc 37–61 đã thay.
+  Audio (giọng MỚI: SaydiVoice, HN - Minh Quân, ghi-chu\giong.md): am-thanh\canh4a.mp3 = câu 37–45 (50,9 s),
+  canh4b.mp3 = câu 46–61 (69,9 s) — chưa tách.
+  TIẾP (máy có Manim + faster-whisper; PC "No folder" 2026-12-14 chưa cài):
+  `tach_cau.py am-thanh\canh4a.mp3 --cau 37-45 --thu` (lần đầu giọng Saydi: xem bảng khớp, có chèn quảng cáo không)
+  → bỏ --thu; tương tự canh4b --cau 46-61 → SỬA CODE Canh4 theo kịch bản mới (code hiện vẫn bản cũ, chưa có sơ đồ;
+  hình thu nhỏ ~0,75 khi dựng sơ đồ) → dựng -ql -canh 4 có tiếng → thầy duyệt.
   toi() nay đổi màu được (vd AC vàng → ngọc); hinh() thêm OD, ED, góc/tam giác câu b, cung_goc.
   Ứng viên đưa vào thư viện: doc_t, toi, moc_cau (đang ở trong l9_b16_001_tiktok.py).
   tach_cau.py sửa 2026-12-10: bỏ initial_prompt (whisper bịa chữ đầu file), chia từ chưa khớp theo khoảng lặng dài nhất.

@@ -1,5 +1,15 @@
 # Giọng đọc (đọc khi tạo giọng gặp lỗi, hoặc đổi giọng/gói)
 
+## CÔNG CỤ GIỌNG (thầy chốt 2026-12-14): SaydiVoice THAY Vbee
+- Trang: https://voice.saydi.ai/vi/studio/tts/ — thầy tự đăng nhập (Claude không nhập mật khẩu); Claude dán lời đọc,
+  chọn giọng, bấm "Tạo giọng nói", tải mp3 (hỏi thầy trước mỗi lần tải) → am-thanh\ → tach_cau.py như dưới.
+- Mỗi lần tạo tối đa 2.000 ký tự → cảnh dài chia vài đoạn, mỗi đoạn trọn câu, ghi rõ câu đầu–cuối (--cau).
+- Chưa đăng nhập: không tải được audio. Đăng nhập bằng tài khoản của thầy trong trình duyệt tích hợp (phiên được lưu).
+- GIỌNG KÊNH (thầy chốt 2026-12-14): **HN - Minh Quân** (nam, miền Bắc) — cùng tên giọng Vbee đã dùng cho Cảnh 2, 3.
+  Cài đặt: tốc độ 1.00×, MP3, ngắt nghỉ mặc định (dấu chấm 0,25 s · xuống dòng 0,35 s). Không đổi giữa chừng một video.
+- Saydi có MCP ("Dùng SaydiVoice trong agent", voice.saydi.ai/vi/mcp/) — chưa cài; nếu cài thì Claude tạo giọng không cần trình duyệt.
+- Vbee (canh2.mp3, canh3.mp3) chèn câu quảng cáo "…Vbee.vn" → tach_cau.bo_quang_cao; với Saydi chưa biết có chèn không: lần đầu chạy --thu kiểm.
+
 ## HIỆN DÙNG (từ 2026-12-10): audio thầy gửi + tach_cau.py
 - Thầy bỏ ElevenLabs, chuyển sang giọng AI khác nhưng CHƯA có API → thầy tạo giọng ở công cụ đó, gửi MỘT file cả bài
   (hoặc cả cảnh), đọc đúng thứ tự loi-doc.txt. Claude tách bằng kenh-toan\tach_cau.py (chạy trong thư mục video):

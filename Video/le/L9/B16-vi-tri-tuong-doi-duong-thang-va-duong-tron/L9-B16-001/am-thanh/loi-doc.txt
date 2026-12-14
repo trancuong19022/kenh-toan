@@ -36,21 +36,29 @@
 34 | Suy ra tam giác a xê o đồng dạng với tam giác xê e đê, theo trường hợp góc góc.
 35 | Suy ra a xê trên xê e bằng a o trên xê đê.
 36 | Vậy a xê nhân xê đê bằng xê e nhân a o. [nghi:2.5]
-37 | Câu xê. Với o a bằng hai rờ, ta tính lần lượt các đoạn cần dùng, rồi đưa a mờ vào một tam giác vuông. [nghi:2.5]
-38 | Xét tam giác o bê a vuông tại bê, ta có a bê bình phương bằng o a bình phương trừ o bê bình phương, bằng ba rờ bình phương.
-39 | Suy ra a bê bằng a xê bằng rờ căn ba.
-40 | Trong tam giác o bê a có đường cao bê hát, ta có bê hát nhân o a bằng o bê nhân a bê.
-41 | Suy ra bê hát bằng rờ căn ba trên hai.
-42 | Mà hát là trung điểm của bê xê, nên bê xê bằng rờ căn ba.
-43 | Xét tam giác bê xê đê vuông tại xê, ta có xê đê bình phương bằng bê đê bình phương trừ bê xê bình phương, bằng rờ bình phương.
-44 | Suy ra xê đê bằng rờ.
-45 | Theo câu bê, xê e bằng a xê nhân xê đê chia a o, bằng rờ căn ba trên hai.
-46 | Suy ra e mờ bằng một phần hai xê e, bằng rờ căn ba trên bốn.
-47 | Cũng trong tam giác bê xê đê, xê đê bình phương bằng đê e nhân đê bê, nên đê e bằng rờ trên hai.
-48 | Suy ra bê e bằng bê đê trừ đê e, bằng ba rờ trên hai. [nghi:2.5]
-49 | Kẻ mờ ca vuông góc với a bê tại ca.
-50 | Tứ giác bê e mờ ca có ba góc vuông tại bê, e, ca, nên là hình chữ nhật.
-51 | Suy ra mờ ca bằng bê e bằng ba rờ trên hai, và bê ca bằng e mờ bằng rờ căn ba trên bốn.
-52 | Do đó a ca bằng a bê trừ bê ca, bằng ba rờ căn ba trên bốn.
-53 | Xét tam giác a ca mờ vuông tại ca, a mờ bình phương bằng a ca bình phương cộng mờ ca bình phương, bằng sáu mươi ba rờ bình phương trên mười sáu.
-54 | Vậy a mờ bằng ba rờ căn bảy trên bốn. [nghi:2.5]
+# Cảnh 4 (câu c: vẽ hình 37–38 → sơ đồ tư duy 39–45 → giải 46–61), duyệt 2026-12-14.
+37 | Câu xê. Trước hết, ta vẽ đủ hình với o a bằng hai rờ.
+38 | Mờ là trung điểm của xê e, nối a mờ. Kẻ thêm mờ ca vuông góc với a bê tại ca. [nghi:2.5]
+39 | Để tính a mờ, ta xét tam giác a ca mờ vuông tại ca: a mờ bình phương bằng a ca bình phương cộng mờ ca bình phương. Vậy ta cần tính a ca và mờ ca.
+40 | A ca bằng a bê trừ bê ca. Tứ giác bê e mờ ca là hình chữ nhật, nên mờ ca bằng bê e.
+41 | Bê ca bằng e mờ, mà mờ là trung điểm của xê e, nên bê ca bằng một phần hai xê e. Còn bê e bằng bê đê trừ đê e.
+42 | Theo câu bê, xê e bằng a xê nhân xê đê chia a o. Còn đê e bằng xê đê bình phương chia bê đê, hệ thức lượng trong tam giác vuông bê xê đê. Cả hai đều cần xê đê.
+43 | Tam giác bê xê đê vuông tại xê, nên xê đê bình phương bằng bê đê bình phương trừ bê xê bình phương. Mà hát là trung điểm bê xê, nên bê xê bằng hai lần bê hát.
+44 | Trong tam giác vuông o bê a, đường cao bê hát cho ta bê hát nhân o a bằng o bê nhân a bê. Còn a bê tính ngay từ o a bằng hai rờ và o bê bằng rờ; a bê cũng dùng để tính a ca.
+45 | Nhìn vào sơ đồ, đi từ trên xuống giúp ta tìm ra hướng giải, còn đi từ dưới lên là cách ta trình bày. [nghi:2.5]
+46 | Bây giờ ta trình bày từ dưới lên. Xét tam giác o bê a vuông tại bê, ta có a bê bình phương bằng o a bình phương trừ o bê bình phương, bằng ba rờ bình phương.
+47 | Suy ra a bê bằng a xê bằng rờ căn ba.
+48 | Trong tam giác o bê a có đường cao bê hát, ta có bê hát nhân o a bằng o bê nhân a bê.
+49 | Suy ra bê hát bằng rờ căn ba trên hai.
+50 | Mà hát là trung điểm của bê xê, nên bê xê bằng rờ căn ba.
+51 | Xét tam giác bê xê đê vuông tại xê, ta có xê đê bình phương bằng bê đê bình phương trừ bê xê bình phương, bằng rờ bình phương.
+52 | Suy ra xê đê bằng rờ.
+53 | Theo câu bê, xê e bằng a xê nhân xê đê chia a o, bằng rờ căn ba trên hai.
+54 | Suy ra e mờ bằng một phần hai xê e, bằng rờ căn ba trên bốn.
+55 | Cũng trong tam giác bê xê đê, xê đê bình phương bằng đê e nhân đê bê, nên đê e bằng rờ trên hai.
+56 | Suy ra bê e bằng bê đê trừ đê e, bằng ba rờ trên hai. [nghi:2.5]
+57 | Tứ giác bê e mờ ca có ba góc vuông tại bê, e, ca, nên là hình chữ nhật.
+58 | Suy ra mờ ca bằng bê e bằng ba rờ trên hai, và bê ca bằng e mờ bằng rờ căn ba trên bốn.
+59 | Do đó a ca bằng a bê trừ bê ca, bằng ba rờ căn ba trên bốn.
+60 | Xét tam giác a ca mờ vuông tại ca, a mờ bình phương bằng a ca bình phương cộng mờ ca bình phương, bằng sáu mươi ba rờ bình phương trên mười sáu.
+61 | Vậy a mờ bằng ba rờ căn bảy trên bốn. [nghi:2.5]

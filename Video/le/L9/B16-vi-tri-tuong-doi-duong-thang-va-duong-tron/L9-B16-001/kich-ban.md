@@ -1,5 +1,5 @@
 Loại: chua-bai (lớp 9, hình phẳng; đang làm bản DỌC khung TikTok l9_b16_001_tiktok.py — bản ngang l9_b16_001.py để sau)
-Trạng thái: Cảnh 1 ĐÃ CHỐT (bản TikTok, 2026-12-11). Cảnh 2 ĐÃ CHỐT (2026-12-11). Cảnh 3 ĐÃ CHỐT (bản góc nội tiếp + góc ở tâm, 2026-12-14). Cảnh 4 kịch bản DUYỆT (2026-12-14), đã code + dựng câm — chờ duyệt ảnh ghép.
+Trạng thái: Cảnh 1 ĐÃ CHỐT (bản TikTok, 2026-12-11). Cảnh 2 ĐÃ CHỐT (2026-12-11). Cảnh 3 ĐÃ CHỐT (bản góc nội tiếp + góc ở tâm, 2026-12-14). Cảnh 4 kịch bản DUYỆT (lần 2, 2026-12-14: vẽ hình → sơ đồ tư duy → giải); code Canh4 còn bản cũ.
 
 # L9-B16-001 — Hai tiếp tuyến cắt nhau, đường kính BD, AM = 3R√7/4
 Nguồn: de-goc.webp (Bài 6, 3,0 điểm). Mã tạm theo Bài 16 KNTT (Vị trí tương đối của đường thẳng và đường tròn —
@@ -34,7 +34,7 @@ c) △OBA vuông tại B: AB = √(OA² − OB²) = √(4R² − R²) = R√3; c
 | Canh1 | Đọc đề + dựng hình tới H | 01–06 |
 | Canh2 | Câu a: hướng làm → trung tuyến ứng cạnh huyền (I trung điểm OA) → OA ⊥ BC | 07–22 |
 | Canh3 | Câu b: dựng BD, CE → phân tích đi ngược (sơ đồ) → trình bày OA ∥ DC → đồng dạng | 16–30 |
-| Canh4 | Câu c: AB, góc 60° → △OCD đều → CE ∥ AB, hình chữ nhật BEMF → AM | 31–44 |
+| Canh4 | Câu c: vẽ đủ hình (M, AM, MK) → sơ đồ tư duy → giải: Pythagore + hệ thức lượng → hình chữ nhật BEMK → AM | 37–61 |
 Không có cảnh Ghi nhớ (video ôn thi 9 kết bằng "Vậy …"). Short + thumbnail làm sau khi video chính xong.
 
 ## Bố cục chung (ngang, mẫu 5 + màu chữ mẫu 6)
@@ -92,37 +92,86 @@ Chữ 3 trang: 24–26 (phân tích), 27–30 (góc bằng nhau), 31–36 (đồ
 | 35 | Suy ra a xê trên xê e bằng a o trên xê đê. | $\Rightarrow \dfrac{AC}{CE} = \dfrac{AO}{CD}$ | AC, CE rồi AO, CD sáng. |
 | 36 | Vậy a xê nhân xê đê bằng xê e nhân a o. [nghi:2.5] | Vậy $AC\cdot CD = CE\cdot AO$ (khung; AC·CD vàng, CE·AO đỏ) | AC, CD vàng; CE, AO đỏ. Hết: tắt. |
 
-## Cảnh 4 — Câu c — kịch bản DUYỆT (2026-12-14), bản TikTok dọc
-Cách làm (chương 4 lớp 9: Pythagore + hệ thức lượng trong tam giác vuông; dùng lại câu a, b):
-AB = R√3 → BH = R√3/2 → BC = R√3 → CD = R → CE = AC·CD/AO = R√3/2 (câu b) → EM = R√3/4; DE = CD²/BD = R/2 → BE = 3R/2.
-Kẻ MK ⊥ AB: BEMK hình chữ nhật (3 góc vuông) → MK = BE = 3R/2, BK = EM = R√3/4 → AK = 3√3R/4
-→ AM² = AK² + MK² = 63R²/16 → AM = 3√7R/4 (≈ 1,98R).
-Đã tính kiểm bằng tọa độ (R = 1): mọi đoạn khớp; K nằm giữa A và B.
-Bố cục như Cảnh 3: trang mới, đề mục "c) Gọi M là trung điểm CE. Tính AM theo R, biết OA = 2R."; hình hiện lại AM, M;
-dựng thêm K, MK, ô vuông K. Chữ 3 trang: 37–42 (AB, BH, BC), 43–48 (CD, CE, EM, DE, BE), 49–54 (hình chữ nhật → AM).
+## Cảnh 4 — Câu c — DUYỆT lần 2 (2026-12-14, theo quy tắc mọi câu c: vẽ hình → sơ đồ tư duy → giải), bản TikTok dọc
+Thứ tự: (1) VẼ ĐỦ HÌNH (37–38: A trượt về OA = 2R, hiện M, AM; kẻ MK ⊥ AB) → (2) SƠ ĐỒ TƯ DUY phân tích ngược từ AM
+về dữ kiện (39–45, dựng từng tầng, mũi tên hướng LÊN, không khoanh, không ngoặc) → (3) GIẢI đi theo sơ đồ từ dưới lên
+(46–61, giữ lời giải đã duyệt: Pythagore + hệ thức lượng → BEMK hình chữ nhật → AM = 3√7R/4).
+Đã tính kiểm bằng tọa độ (R = 1): AB = 1,7321; BH = 0,866; BC = 1,7321; CD = 1; CE = 0,866; EM = 0,433; DE = 0,5;
+BE = 1,5; MK = 1,5; BK = 0,433; AK = 1,299; AM = 1,9843 = 3√7/4; K nằm trên đoạn AB.
+Không còn khung Phương pháp riêng: sơ đồ chính là phương pháp (đề mục "Sơ đồ phân tích" thay khung).
+
+### Sơ đồ (trên xuống = tư duy; dưới lên = trình bày)
+Mỗi nút ghi RÕ (thầy 2026-12-14): CÔNG THỨC liên hệ (trắng, đại lượng cần tìm của nút tô vàng) + dòng LÝ DO nhỏ
+ngay dưới (chữ nghiêng, xám sáng, cỡ ~0,7). Mũi tên từ nút dưới đi LÊN nút cần nó.
+```
+Tầng 1                     AM² = AK² + MK²
+                           △AKM vuông tại K
+                          ↗               ↖
+Tầng 2          AK = AB − BK              MK = BE
+                K thuộc đoạn AB           BEMK là hình chữ nhật
+                ↑       ↖                   ↑
+Tầng 3          │     BK = EM = ½CE       BE = BD − DE
+                │     BEMK là hcn; M trung điểm CE
+                │          ↑                ↑
+Tầng 4          │   CE = AC·CD/AO         DE = CD²/BD
+                │   câu b; AC = AB        hệ thức lượng △BCD
+                │              ↖         ↗
+Tầng 5          │          CD² = BD² − BC²
+                │          △BCD vuông tại C (góc nội tiếp chắn nửa đường tròn)
+                │                 ↑
+Tầng 6          │            BC = 2BH
+                │            H trung điểm BC (câu a)
+                │                 ↑
+Tầng 7          │          BH·OA = OB·AB
+                │          hệ thức lượng △OBA, đường cao BH
+                │               ↗
+Tầng 8          AB² = OA² − OB² ┘
+                △OBA vuông tại B
+                  ↑
+Tầng 9     Dữ kiện: OA = 2R, OB = R, BD = 2R   (khung VANG mảnh, đáy sơ đồ)
+```
+AB đặt ở tầng 8 (tính thẳng từ dữ kiện) để mọi mũi tên đều hướng lên: AB → BH và một mũi tên dài cột trái AB → AK.
+Màu: nút đang dựng sáng (đại lượng cần tìm vàng), tầng đã dựng giữ trắng; đoạn tương ứng trên hình sáng đúng lúc đọc.
+Chỗ đặt: vùng chữ dưới hình; 9 tầng nên lúc dựng sơ đồ hình THU NHỎ (~0,75) lấy chỗ, vào phần giải thì phóng lại
+(chỗ chính xác đo bằng kiem_chong lúc code).
 
 | # | Lời đọc (viết theo cách đọc) | Chữ trên màn | Hình |
 |---|---|---|---|
-| 37 | Câu xê. Với o a bằng hai rờ, ta tính lần lượt các đoạn cần dùng, rồi đưa a mờ vào một tam giác vuông. [nghi:2.5] | Đề mục c) + khung **Phương pháp:** tính các đoạn bằng Py-ta-go, hệ thức lượng; đưa $AM$ vào tam giác vuông. | Hiện lại M (+ nhãn), AM sáng khi vẽ. |
-| 38 | Xét tam giác o bê a vuông tại bê, ta có a bê bình phương bằng o a bình phương trừ o bê bình phương, bằng ba rờ bình phương. | $AB^2 = OA^2 - OB^2 = 4R^2 - R^2 = 3R^2$ | △OBA tô kín; OA, OB sáng theo lời. |
-| 39 | Suy ra a bê bằng a xê bằng rờ căn ba. | $\Rightarrow AB = AC = R\sqrt{3}$ | AB, AC sáng vàng. |
-| 40 | Trong tam giác o bê a có đường cao bê hát, ta có bê hát nhân o a bằng o bê nhân a bê. | $BH\cdot OA = OB\cdot AB$ | △OBA; BH sáng. |
-| 41 | Suy ra bê hát bằng rờ căn ba trên hai. | $\Rightarrow BH = \dfrac{R\sqrt{3}}{2}$ | BH sáng. |
-| 42 | Mà hát là trung điểm của bê xê, nên bê xê bằng rờ căn ba. | $\Rightarrow BC = 2BH = R\sqrt{3}$ | BH, HC sáng (vạch bằng), rồi BC. |
-| 43 | Xét tam giác bê xê đê vuông tại xê, ta có xê đê bình phương bằng bê đê bình phương trừ bê xê bình phương, bằng rờ bình phương. | $CD^2 = BD^2 - BC^2 = 4R^2 - 3R^2 = R^2$ | △BCD tô kín; BD, BC sáng. |
-| 44 | Suy ra xê đê bằng rờ. | $\Rightarrow CD = R$ | CD sáng. |
-| 45 | Theo câu bê, xê e bằng a xê nhân xê đê chia a o, bằng rờ căn ba trên hai. | $CE = \dfrac{AC\cdot CD}{AO} = \dfrac{R\sqrt{3}}{2}$ | AC, CD vàng; AO đỏ; CE sáng. |
-| 46 | Suy ra e mờ bằng một phần hai xê e, bằng rờ căn ba trên bốn. | $\Rightarrow EM = \dfrac{1}{2}CE = \dfrac{R\sqrt{3}}{4}$ | EM, MC sáng (vạch bằng). |
-| 47 | Cũng trong tam giác bê xê đê, xê đê bình phương bằng đê e nhân đê bê, nên đê e bằng rờ trên hai. | $CD^2 = DE\cdot DB \Rightarrow DE = \dfrac{R}{2}$ | △BCD; DE sáng. |
-| 48 | Suy ra bê e bằng bê đê trừ đê e, bằng ba rờ trên hai. [nghi:2.5] | $\Rightarrow BE = BD - DE = \dfrac{3R}{2}$ | BE sáng. |
-| 49 | Kẻ mờ ca vuông góc với a bê tại ca. | Kẻ $MK \perp AB$ ($K \in AB$) | Chấm K + nhãn; MK vẽ ra (sáng khi vẽ); ô vuông tại K. |
-| 50 | Tứ giác bê e mờ ca có ba góc vuông tại bê, e, ca, nên là hình chữ nhật. | Tứ giác $BEMK$ có $\widehat{B} = \widehat{E} = \widehat{K} = 90^\circ$ $\Rightarrow$ hình chữ nhật | Tứ giác BEMK tô kín; ba ô vuông sáng lần lượt. |
-| 51 | Suy ra mờ ca bằng bê e bằng ba rờ trên hai, và bê ca bằng e mờ bằng rờ căn ba trên bốn. | $\Rightarrow MK = BE = \dfrac{3R}{2},\ BK = EM = \dfrac{R\sqrt{3}}{4}$ | MK, BE cùng màu; BK, EM cùng màu khác. |
-| 52 | Do đó a ca bằng a bê trừ bê ca, bằng ba rờ căn ba trên bốn. | $\Rightarrow AK = AB - BK = \dfrac{3R\sqrt{3}}{4}$ | AK sáng. |
-| 53 | Xét tam giác a ca mờ vuông tại ca, a mờ bình phương bằng a ca bình phương cộng mờ ca bình phương, bằng sáu mươi ba rờ bình phương trên mười sáu. | $AM^2 = AK^2 + MK^2 = \dfrac{27R^2}{16} + \dfrac{36R^2}{16} = \dfrac{63R^2}{16}$ | △AKM tô kín; AK, MK, AM sáng theo lời. |
-| 54 | Vậy a mờ bằng ba rờ căn bảy trên bốn. [nghi:2.5] | Vậy $AM = \dfrac{3R\sqrt{7}}{4}$ (khung vàng, dòng riêng) | AM sáng vàng. Hết: tắt. |
+| 37 | Câu xê. Trước hết, ta vẽ đủ hình với o a bằng hai rờ. | Đề mục "c) Gọi $M$ là trung điểm $CE$. Tính $AM$ theo $R$, biết $OA = 2R$." gạch chân | A trượt về OA = 2R, hình phóng to (r 1,35 → 1,6). |
+| 38 | Mờ là trung điểm của xê e, nối a mờ. Kẻ thêm mờ ca vuông góc với a bê tại ca. [nghi:2.5] | (chưa có chữ) | Chấm M + nhãn, AM vẽ ra (sáng khi vẽ); chấm K + nhãn, MK vẽ ra, ô vuông K. Hết câu: tắt. |
+| 39 | Để tính a mờ, ta xét tam giác a ca mờ vuông tại ca: a mờ bình phương bằng a ca bình phương cộng mờ ca bình phương. Vậy ta cần tính a ca và mờ ca. | Đề mục "Sơ đồ phân tích"; tầng 1: $AM^2 = AK^2 + MK^2$ / △AKM vuông tại K | Hình thu nhỏ. △AKM tô kín; AM, rồi AK, MK sáng theo lời. |
+| 40 | A ca bằng a bê trừ bê ca. Tứ giác bê e mờ ca là hình chữ nhật, nên mờ ca bằng bê e. | Tầng 2: $AK = AB - BK$ / K thuộc đoạn AB; $MK = BE$ / BEMK là hình chữ nhật; mũi tên lên tầng 1 | AK, BK sáng; BEMK tô kín; MK, BE cùng màu. |
+| 41 | Bê ca bằng e mờ, mà mờ là trung điểm của xê e, nên bê ca bằng một phần hai xê e. Còn bê e bằng bê đê trừ đê e. | Tầng 3: $BK = EM = \dfrac{1}{2}CE$ / BEMK là hcn; M trung điểm CE; $BE = BD - DE$ | BK, EM cùng màu, rồi CE; BD, DE sáng. |
+| 42 | Theo câu bê, xê e bằng a xê nhân xê đê chia a o. Còn đê e bằng xê đê bình phương chia bê đê, hệ thức lượng trong tam giác vuông bê xê đê. Cả hai đều cần xê đê. | Tầng 4: $CE = \dfrac{AC\cdot CD}{AO}$ / câu b; AC = AB; $DE = \dfrac{CD^2}{BD}$ / hệ thức lượng △BCD | AC, CD vàng, AO đỏ; △BCD tô kín, DE sáng. |
+| 43 | Tam giác bê xê đê vuông tại xê, nên xê đê bình phương bằng bê đê bình phương trừ bê xê bình phương. Mà hát là trung điểm bê xê, nên bê xê bằng hai lần bê hát. | Tầng 5: $CD^2 = BD^2 - BC^2$ / △BCD vuông tại C; tầng 6: $BC = 2BH$ / H trung điểm BC (câu a) | △BCD; CD, BD, BC sáng; rồi BH, HC (vạch bằng). |
+| 44 | Trong tam giác vuông o bê a, đường cao bê hát cho ta bê hát nhân o a bằng o bê nhân a bê. Còn a bê tính ngay từ o a bằng hai rờ và o bê bằng rờ; a bê cũng dùng để tính a ca. | Tầng 7: $BH\cdot OA = OB\cdot AB$ / hệ thức lượng △OBA; tầng 8: $AB^2 = OA^2 - OB^2$ / △OBA vuông tại B (mũi tên lên BH + mũi tên dài cột trái lên AK); tầng 9: khung dữ kiện $OA = 2R,\ OB = R,\ BD = 2R$ | △OBA tô kín; BH, rồi AB, rồi OA, OB sáng. |
+| 45 | Nhìn vào sơ đồ, đi từ trên xuống giúp ta tìm ra hướng giải, còn đi từ dưới lên là cách ta trình bày. [nghi:2.5] | Cả sơ đồ; một vệt sáng chạy theo mũi tên từ dữ kiện lên AM | Hình bình thường. Hết: sơ đồ mờ đi, hình phóng lại. |
+| 46 | Bây giờ ta trình bày từ dưới lên. Xét tam giác o bê a vuông tại bê, ta có a bê bình phương bằng o a bình phương trừ o bê bình phương, bằng ba rờ bình phương. | $AB^2 = OA^2 - OB^2 = 4R^2 - R^2 = 3R^2$ | △OBA tô kín; OA, OB sáng theo lời. |
+| 47 | Suy ra a bê bằng a xê bằng rờ căn ba. | $\Rightarrow AB = AC = R\sqrt{3}$ | AB, AC sáng vàng. |
+| 48 | Trong tam giác o bê a có đường cao bê hát, ta có bê hát nhân o a bằng o bê nhân a bê. | $BH\cdot OA = OB\cdot AB$ | △OBA; BH sáng. |
+| 49 | Suy ra bê hát bằng rờ căn ba trên hai. | $\Rightarrow BH = \dfrac{R\sqrt{3}}{2}$ | BH sáng. |
+| 50 | Mà hát là trung điểm của bê xê, nên bê xê bằng rờ căn ba. | $\Rightarrow BC = 2BH = R\sqrt{3}$ | BH, HC sáng (vạch bằng), rồi BC. |
+| 51 | Xét tam giác bê xê đê vuông tại xê, ta có xê đê bình phương bằng bê đê bình phương trừ bê xê bình phương, bằng rờ bình phương. | $CD^2 = BD^2 - BC^2 = 4R^2 - 3R^2 = R^2$ | △BCD tô kín; BD, BC sáng. |
+| 52 | Suy ra xê đê bằng rờ. | $\Rightarrow CD = R$ | CD sáng. |
+| 53 | Theo câu bê, xê e bằng a xê nhân xê đê chia a o, bằng rờ căn ba trên hai. | $CE = \dfrac{AC\cdot CD}{AO} = \dfrac{R\sqrt{3}}{2}$ | AC, CD vàng; AO đỏ; CE sáng. |
+| 54 | Suy ra e mờ bằng một phần hai xê e, bằng rờ căn ba trên bốn. | $\Rightarrow EM = \dfrac{1}{2}CE = \dfrac{R\sqrt{3}}{4}$ | EM, MC sáng (vạch bằng). |
+| 55 | Cũng trong tam giác bê xê đê, xê đê bình phương bằng đê e nhân đê bê, nên đê e bằng rờ trên hai. | $CD^2 = DE\cdot DB \Rightarrow DE = \dfrac{R}{2}$ | △BCD; DE sáng. |
+| 56 | Suy ra bê e bằng bê đê trừ đê e, bằng ba rờ trên hai. [nghi:2.5] | $\Rightarrow BE = BD - DE = \dfrac{3R}{2}$ | BE sáng. |
+| 57 | Tứ giác bê e mờ ca có ba góc vuông tại bê, e, ca, nên là hình chữ nhật. | Tứ giác $BEMK$ có $\widehat{B} = \widehat{E} = \widehat{K} = 90^\circ$ $\Rightarrow$ hình chữ nhật | Tứ giác BEMK tô kín; ba ô vuông sáng lần lượt. |
+| 58 | Suy ra mờ ca bằng bê e bằng ba rờ trên hai, và bê ca bằng e mờ bằng rờ căn ba trên bốn. | $\Rightarrow MK = BE = \dfrac{3R}{2},\ BK = EM = \dfrac{R\sqrt{3}}{4}$ | MK, BE cùng màu; BK, EM cùng màu khác. |
+| 59 | Do đó a ca bằng a bê trừ bê ca, bằng ba rờ căn ba trên bốn. | $\Rightarrow AK = AB - BK = \dfrac{3R\sqrt{3}}{4}$ | AK sáng. |
+| 60 | Xét tam giác a ca mờ vuông tại ca, a mờ bình phương bằng a ca bình phương cộng mờ ca bình phương, bằng sáu mươi ba rờ bình phương trên mười sáu. | $AM^2 = AK^2 + MK^2 = \dfrac{27R^2}{16} + \dfrac{36R^2}{16}$ xuống dòng $= \dfrac{63R^2}{16}$ (bản cũ tự ngắt dòng xấu ở dấu "=") | △AKM tô kín; AK, MK, AM sáng theo lời. |
+| 61 | Vậy a mờ bằng ba rờ căn bảy trên bốn. [nghi:2.5] | Vậy $AM = \dfrac{3R\sqrt{7}}{4}$ (khung vàng, dòng riêng) | AM sáng vàng. Hết: tắt. |
 
-Hình câu c: đầu cảnh A TRƯỢT về đúng OA = 2R, hình phóng to (r 1,35 → 1,6) cho đầy bề ngang; câu b đổi thành câu c ở đề mục.
+Chữ phần giải 3 trang: 46–50 (AB, BH, BC), 51–56 (CD, CE, EM, DE, BE), 57–61 (hình chữ nhật → AM).
+So với bản đã duyệt: lời giải giữ nguyên (đánh số lại 38–54 → 46–61); bỏ câu 37 cũ (khung Phương pháp) và câu 49 cũ
+("Kẻ MK ⊥ AB" — nay kẻ ở bước vẽ hình 38); thêm 37–45 (vẽ hình + sơ đồ); câu 46 thêm "Bây giờ ta trình bày từ dưới lên."
+Audio: chưa ghi âm câu nào của Cảnh 4 → thầy ghi một lần cả 37–61 sau khi duyệt.
+
+Câu hỏi cho thầy (Cảnh 4):
+1. Sơ đồ 9 tầng (AB xuống tầng 8 để mọi mũi tên hướng lên) — được không, hay gộp chuỗi CD ← BC ← BH thành một nút cho gọn?
+2. Nút CE còn cần AC (= AB) và AO: em không vẽ thêm mũi tên AB → CE cho đỡ rối, chỉ nói "theo câu b" — được không?
+3. Lúc dựng sơ đồ thu nhỏ hình (~0,75) để đủ chỗ — được không, hay ẩn hình hẳn trong lúc dựng sơ đồ?
 
 Câu hỏi cho thầy (Cảnh 1):
 1. Vị trí hình: A bên phải O, B trên, C dưới, OA nằm ngang (giống hình SGK thường gặp) — được không, hay thầy có hình riêng?
