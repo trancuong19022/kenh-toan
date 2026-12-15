@@ -72,6 +72,12 @@ Bản cũ (trước khi làm lại từ đầu): VIEC-CAN-LAM-cu-2026-12-10.md �
   tach_cau.py sửa 2026-12-10: bỏ initial_prompt (whisper bịa chữ đầu file), chia từ chưa khớp theo khoảng lặng dài nhất.
   Giọng: thầy gửi audio → tach_cau.py.
 
+- L9-B16-002 (Video\le\L9\B16-…\L9-B16-002\, Câu 6: OA = 3R, AD cắt (O) tại E; dọc TikTok như 001): kịch bản thầy DUYỆT
+  (2026-12-15; câu b dùng GÓC NỘI TIẾP chắn nửa đường tròn + hệ thức lượng; câu c sơ đồ 2 nhánh chu vi | diện tích,
+  tứ giác "EBCD" = tứ giác lồi B, E, C, D). Giọng API cau_01–58 (sơ đồ 38–44 tốc độ 0.85), kiểm đủ chữ, moc_tu.json có.
+  Code l9_b16_002_tiktok.py (import hàm chung từ L9-B16-001; Canh1–4) → nháp -ql cả bài 5:25: nhap-ca-bai.mp4,
+  anh-ghep-canh2.png, anh-ghep-canh4.png — CHỜ THẦY DUYỆT. Sau đó: -qh → xuat\L9-B16-002.mp4, youtube.txt, thumbnail.
+
 ## Việc tiếp theo
 (trống)
 

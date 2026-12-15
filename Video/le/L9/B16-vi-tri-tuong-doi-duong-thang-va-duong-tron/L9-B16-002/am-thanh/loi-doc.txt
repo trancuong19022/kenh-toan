@@ -1,0 +1,63 @@
+# L9-B16-002 — lời đọc (viết theo cách đọc). Kịch bản: kich-ban.md (thầy duyệt 2026-12-15).
+# Cảnh 1 (đề): 01–05.
+01 | Đề bài như sau. Cho đường tròn tâm o, bán kính rờ, và điểm a nằm ngoài đường tròn sao cho o a bằng ba rờ.
+02 | Từ a vẽ hai tiếp tuyến a bê, a xê đến đường tròn, bê và xê là hai tiếp điểm. Gọi hát là giao điểm của o a và bê xê. [nghi:2.5]
+03 | Câu a, chứng minh bốn điểm a, bê, o, xê cùng thuộc một đường tròn, và o a vuông góc với bê xê tại hát.
+04 | Câu bê, vẽ đường kính bê đê, đường thẳng a đê cắt đường tròn tại điểm thứ hai là e. Chứng minh a bê bình phương bằng a e nhân a đê, và xê đê song song với o a.
+05 | Câu xê, tính theo rờ chu vi tam giác bê xê đê và diện tích tứ giác e bê xê đê. [nghi:2.5]
+# Cảnh 2 (câu a): 06–22.
+06 | Câu a. Để chứng minh bốn điểm a, bê, o, xê cùng thuộc một đường tròn, ta sẽ tạo ra hai tam giác vuông có chung cạnh huyền từ bốn điểm này.
+07 | Khi đó, tâm đường tròn đi qua bốn điểm chính là trung điểm của cạnh huyền.
+08 | Đó chính là tam giác o bê a và tam giác o xê a, với cạnh huyền chung là o a. [nghi:2.5]
+09 | Gọi i là trung điểm của o a.
+10 | Xét tam giác o bê a vuông tại bê, vì a bê là tiếp tuyến của đường tròn o, có:
+11 | bê i là đường trung tuyến ứng với cạnh huyền o a.
+12 | Suy ra bê i bằng i o bằng i a bằng một phần hai o a.
+13 | Tương tự, xét tam giác o xê a vuông tại xê, vì a xê là tiếp tuyến của đường tròn o, có:
+14 | xê i là đường trung tuyến ứng với cạnh huyền o a.
+15 | Suy ra xê i bằng i o bằng i a bằng một phần hai o a.
+16 | Từ một và hai, suy ra i a bằng i bê bằng i o bằng i xê.
+17 | Vậy bốn điểm a, bê, o, xê cùng thuộc đường tròn tâm i, bán kính một phần hai o a. [nghi:2.5]
+18 | Ý tiếp theo, để chứng minh o a vuông góc với bê xê, ta chứng minh o a là đường trung trực của bê xê.
+19 | Ta có o bê bằng o xê, cùng bằng bán kính.
+20 | a bê bằng a xê, tính chất hai tiếp tuyến cắt nhau.
+21 | Suy ra o a là đường trung trực của bê xê.
+22 | Vậy o a vuông góc với bê xê tại hát. [nghi:2.5]
+# Cảnh 3 (câu b, góc nội tiếp): 23–33.
+23 | Câu bê. Ý thứ nhất, để chứng minh a bê bình phương bằng a e nhân a đê, ta đưa về hệ thức lượng trong tam giác vuông.
+24 | Ta có góc bê e đê bằng chín mươi độ, vì là góc nội tiếp chắn nửa đường tròn.
+25 | Suy ra bê e vuông góc với a đê.
+26 | Mà a bê vuông góc với bê đê, vì a bê là tiếp tuyến tại bê.
+27 | Xét tam giác a bê đê vuông tại bê, có bê e là đường cao.
+28 | Suy ra a bê bình phương bằng a e nhân a đê, hệ thức lượng trong tam giác vuông. [nghi:2.5]
+29 | Ý thứ hai, để chứng minh xê đê song song với o a, ta chứng minh hai đường thẳng này cùng vuông góc với bê xê.
+30 | Ta có góc bê xê đê bằng chín mươi độ, góc nội tiếp chắn nửa đường tròn.
+31 | Suy ra xê đê vuông góc với bê xê.
+32 | Mà o a vuông góc với bê xê, chứng minh ở câu a.
+33 | Vậy xê đê song song với o a. [nghi:2.5]
+# Cảnh 4 (câu c: vẽ hình 34 → thử làm 35 → hướng ý tưởng 36–37 → sơ đồ 38–44, đọc chậm 0.85 → giải 45–58).
+34 | Câu xê. Trước hết, ta vẽ đủ hình, nối e với xê để có tứ giác e bê xê đê.
+35 | Thử làm trước khi xem sơ đồ nhé. [nghi:4]
+36 | Chu vi tam giác bê xê đê cần ba cạnh. Bê đê bằng hai rờ có ngay, bê xê bằng hai lần bê hát, còn xê đê thì ta nhận ra o hát là đường trung bình của tam giác bê xê đê.
+37 | Với tứ giác, đường chéo e đê chia nó thành tam giác bê e đê vuông tại e, và tam giác xê e đê có chung đáy e đê với tam giác xê a đê. [nghi:2.5]
+38 | Nhánh thứ nhất, chu vi bằng bê đê cộng bê xê cộng xê đê.
+39 | Bê xê bằng hai lần bê hát, còn xê đê bằng hai lần o hát, đường trung bình của tam giác bê xê đê.
+40 | Bê hát và o hát đều tính từ tam giác vuông o bê a nhờ hệ thức lượng, khi biết a bê.
+41 | Nhánh thứ hai, diện tích tứ giác bằng diện tích tam giác bê e đê cộng diện tích tam giác xê e đê.
+42 | Tam giác bê e đê vuông tại e, cần bê e và e đê; hai đoạn này tính từ tam giác vuông a bê đê, khi biết a đê và a e.
+43 | Tam giác xê e đê bằng một phần ba tam giác xê a đê vì e đê bằng một phần ba a đê, còn tam giác xê a đê có đáy xê đê và chiều cao bằng xê hát, do xê đê song song với o a.
+44 | Nhìn vào sơ đồ, đi từ trên xuống giúp ta tìm ra hướng giải, còn đi từ dưới lên là cách ta trình bày. [nghi:2.5]
+45 | Bây giờ ta trình bày từ dưới lên. Xét tam giác o bê a vuông tại bê, a bê bình phương bằng o a bình phương trừ o bê bình phương, bằng tám rờ bình phương, nên a bê bằng hai rờ căn hai.
+46 | Theo hệ thức lượng, o bê bình phương bằng o hát nhân o a, nên o hát bằng rờ trên ba.
+47 | Và bê hát nhân o a bằng o bê nhân a bê, nên bê hát bằng hai rờ căn hai trên ba.
+48 | Hát là trung điểm của bê xê, nên bê xê bằng hai lần bê hát, bằng bốn rờ căn hai trên ba.
+49 | O hát là đường trung bình của tam giác bê xê đê, nên xê đê bằng hai lần o hát, bằng hai rờ trên ba.
+50 | Vậy chu vi tam giác bê xê đê bằng hai rờ cộng bốn rờ căn hai trên ba cộng hai rờ trên ba, bằng tám cộng bốn căn hai, tất cả nhân rờ, trên ba. [nghi:2.5]
+51 | Xét tam giác a bê đê vuông tại bê, a đê bình phương bằng a bê bình phương cộng bê đê bình phương, bằng mười hai rờ bình phương, nên a đê bằng hai rờ căn ba.
+52 | Theo câu bê, a e bằng a bê bình phương chia a đê, bằng bốn rờ căn ba trên ba, suy ra e đê bằng a đê trừ a e, bằng hai rờ căn ba trên ba.
+53 | Lại có bê e nhân a đê bằng a bê nhân bê đê, nên bê e bằng hai rờ căn sáu trên ba.
+54 | Diện tích tam giác bê e đê bằng một phần hai bê e nhân e đê, bằng hai rờ bình phương căn hai trên ba.
+55 | Vì xê đê song song với o a, khoảng cách từ a đến xê đê bằng xê hát, bằng hai rờ căn hai trên ba.
+56 | Nên diện tích tam giác xê a đê bằng một phần hai xê đê nhân xê hát, bằng hai rờ bình phương căn hai trên chín.
+57 | Mà e đê bằng một phần ba a đê, nên diện tích tam giác xê e đê bằng một phần ba diện tích tam giác xê a đê, bằng hai rờ bình phương căn hai trên hai mươi bảy.
+58 | Vậy diện tích tứ giác e bê xê đê bằng hai mươi rờ bình phương căn hai trên hai mươi bảy. [nghi:2.5]
