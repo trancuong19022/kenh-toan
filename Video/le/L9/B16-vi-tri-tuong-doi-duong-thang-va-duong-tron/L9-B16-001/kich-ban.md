@@ -1,5 +1,5 @@
 Loại: chua-bai (lớp 9, hình phẳng; đang làm bản DỌC khung TikTok l9_b16_001_tiktok.py — bản ngang l9_b16_001.py để sau)
-Trạng thái: Cảnh 1 ĐÃ CHỐT (bản TikTok, 2026-12-11). Cảnh 2 ĐÃ CHỐT (2026-12-11). Cảnh 3 ĐÃ CHỐT (bản góc nội tiếp + góc ở tâm, 2026-12-14). Cảnh 4 (lần 3, 2026-12-14: vẽ hình → thử làm → hướng ý tưởng → sơ đồ → giải, câu 37–64) đã code + dựng nháp có tiếng — chờ thầy duyệt.
+Trạng thái: Cảnh 1 ĐÃ CHỐT (bản TikTok, 2026-12-11). Cảnh 2 ĐÃ CHỐT (2026-12-11). Cảnh 3 ĐÃ CHỐT (bản góc nội tiếp + góc ở tâm, 2026-12-14). Cảnh 4 (lần 3, 2026-12-14: vẽ hình → thử làm → hướng ý tưởng → sơ đồ → giải, câu 37–64) ĐÃ CHỐT (2026-12-15); -qh: xuat\L9-B16-001.mp4.
 
 # L9-B16-001 — Hai tiếp tuyến cắt nhau, đường kính BD, AM = 3R√7/4
 Nguồn: de-goc.webp (Bài 6, 3,0 điểm). Mã tạm theo Bài 16 KNTT (Vị trí tương đối của đường thẳng và đường tròn —

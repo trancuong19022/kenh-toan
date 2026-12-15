@@ -55,7 +55,12 @@ Bản cũ (trước khi làm lại từ đầu): VIEC-CAN-LAM-cu-2026-12-10.md �
   (~20,3 ký tự/s), moc_tu.json đã có 37–61. (canh4a/b.mp3 = bản web cả đoạn, Saydi đọc sót ở câu 39, 40, 44, 47, 48 → bỏ.)
   Code Canh4 MỚI (2026-12-14, PC "No folder": Manim 0.22.1 cài cho py -3.11): vẽ hình 37–38 → sơ đồ 9 tầng (so_do/nut/mui,
   hình nhỏ hs R 1,2 khi dựng sơ đồ, Transform bản sao) → giải 46–61. Dòng lý do rút gọn cho vừa bề ngang (K ∈ AB, E ∈ BD…).
-  Dựng -ql có tiếng 136 s → anh-ghep-tiktok-canh4.png, nhap-tiktok-canh4.mp4 — CHỜ THẦY DUYỆT ảnh ghép + nhịp.
+  Thầy sửa (2026-12-14): CHƯA kẻ MK lúc đầu → 39 "Thử làm trước khi xem sơ đồ nhé." (nghỉ 4 s) → 40–41 HƯỚNG Ý TƯỞNG
+  (khung "Hướng làm" lớn dần; MK kẻ ở 41) → sơ đồ 42–48 đọc chậm 0.85 → giải 49–64 (câu 39–61 cũ đánh số lại +3).
+  **Cảnh 4: ĐÃ CHỐT (2026-12-15).** -qh cả 4 cảnh + ghép: xuat\L9-B16-001.mp4 (1080×1920, 60 fps, 5:47, 41,8 MB).
+  CÒN (video L9-B16-001): youtube.txt (mốc chương: render.ps1 -chuong), Short dọc dẫn link + thumbnail (mục "Short giới
+  thiệu + thumbnail" CLAUDE.md), dòng trong video\le\MUC-LUC-LE.md, NHAT-KY. Giọng Cảnh 1–3 = audio cũ (Vbee), Cảnh 4 =
+  Saydi Minh Quân — thầy nghe liền xem có cần tạo lại 01–36 bằng API cho đồng giọng không.
   kiem_render.py: Path(a.file).absolute() thay resolve() (chạy qua junction ngắn khi đường dẫn ≥ 260 ký tự).
   toi() nay đổi màu được (vd AC vàng → ngọc); hinh() thêm OD, ED, góc/tam giác câu b, cung_goc.
   Ứng viên đưa vào thư viện: doc_t, toi, moc_cau (đang ở trong l9_b16_001_tiktok.py).
