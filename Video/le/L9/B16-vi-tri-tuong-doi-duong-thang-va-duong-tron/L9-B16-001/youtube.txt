@@ -1,0 +1,34 @@
+TIÊU ĐỀ (≤ 100 ký tự)
+Toán 9 – Bài 16: Vị trí tương đối của đường thẳng và đường tròn | Hai tiếp tuyến cắt nhau #shorts
+
+MÔ TẢ
+📘 Toán 9 – Bài 16: Vị trí tương đối của đường thẳng và đường tròn (SGK Kết nối tri thức)
+🧩 Dạng: hai tiếp tuyến cắt nhau – bốn điểm cùng thuộc đường tròn, chứng minh đẳng thức tích, tính độ dài
+📈 Mức: thông hiểu (câu a, b) → vận dụng (câu c) · dạng bài 3 điểm ôn thi vào lớp 10
+
+Đề tóm tắt: Từ A ngoài (O; R) kẻ hai tiếp tuyến AB, AC; kẻ đường kính BD, đường cao CE của △BCD, M là trung điểm CE —
+chứng minh A, B, O, C cùng thuộc một đường tròn, AC·CD = CE·AO và tính AM khi OA = 2R.
+
+🔑 Mấu chốt:
+• Câu a: hai tam giác vuông chung cạnh huyền OA → trung tuyến ứng với cạnh huyền; OA là trung trực của BC.
+• Câu b: đưa đẳng thức tích về tỉ lệ thức → △ACO ∽ △CED (góc nội tiếp – góc ở tâm cùng chắn cung BC).
+• Câu c: AM chưa nằm trong tam giác vuông nào; CE ∥ AB (cùng ⊥ BD) → kẻ MK ⊥ AB, BEMK là hình chữ nhật,
+  rồi đi theo sơ đồ phân tích ngược: Pythagore + hệ thức lượng.
+
+💪 Thử sức: giữ nguyên đề, nhưng cho OA = 3R. Khi đó AM bằng bao nhiêu theo R? Viết đáp án của bạn ở phần bình luận nhé!
+
+⏱️ Mục lục
+0:00 Đề bài và hình vẽ
+0:36 Câu a – Bốn điểm cùng thuộc một đường tròn, OA ⊥ BC
+1:54 Câu b – Chứng minh AC·CD = CE·AO
+3:00 Câu c – Vẽ đủ hình
+3:06 Thử làm và hướng ý tưởng: vì sao kẻ MK ⊥ AB
+3:32 Sơ đồ phân tích ngược
+4:33 Trình bày lời giải – AM = 3R√7/4
+
+#toan9 #onthivao10 #tieptuyen #duongtron #hethucluong #hinhhoc9 #ketnoitrithuc #shorts
+
+GHI CHÚ (không đăng)
+- Mốc chương: Canh1–3 đo từ bản -qh (1920p60\CanhK.mp4); trong Cảnh 4 lấy mốc thật câu 38/41/48 (bản -ql cùng nhịp) + 180 s.
+  render.ps1 -chuong báo 00:00 với file khổ dọc TikTok (tìm sai thư mục) — cần sửa moc_chuong.py.
+- Video dài 5:47 (> 3 phút) nên YouTube KHÔNG xếp vào Shorts dù có #shorts; giữ theo mẫu tiêu đề của kênh, thầy bỏ nếu muốn.
