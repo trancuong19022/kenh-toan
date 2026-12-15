@@ -1,0 +1,9 @@
+# Short L9-B16-001 — lời đọc (viết theo cách đọc). Kịch bản: short\kich-ban-short.md (thầy duyệt 2026-12-15).
+01 | Hai tiếp tuyến cắt nhau, thêm một đường cao. Liệu bạn có tính được đoạn a mờ theo rờ?
+02 | Từ điểm a nằm ngoài đường tròn tâm o, bán kính rờ, kẻ hai tiếp tuyến a bê và a xê, với o a bằng hai rờ.
+03 | Kẻ đường kính bê đê, đường cao xê e của tam giác bê xê đê, và gọi mờ là trung điểm của xê e.
+04 | Đề hỏi: tính độ dài a mờ theo rờ. [nghi:1.5]
+05 | Gợi ý: xê e và a bê cùng vuông góc với bê đê, nên chúng song song với nhau.
+06 | Hãy thử kẻ mờ ca vuông góc với a bê, để đưa a mờ vào một tam giác vuông.
+07 | Bạn tính ra a mờ bằng bao nhiêu? Bình luận đáp án của bạn nhé. [nghi:0.5]
+08 | Lời giải chi tiết, kèm sơ đồ tư duy, ở video liên kết bên dưới. [nghi:1.5]
