@@ -118,7 +118,8 @@
 - nhan_diem(chu, p, huong=UP, xa=XA_NHAN2, mau=TRANG) — Nhãn điểm máy chữ, nét thường. Hỗ trợ dấu phẩy (A', A'') và chỉ số (O_1, O_2):
 - Diem(ten, p, huong=UP, phu=False, xa=XA_NHAN2, mau=MAU_CHAM2, an_nhan=False, **kw) — Điểm = quầng nhẹ + chấm cam + nhãn. Thuộc tính: .p (tọa độ), .cham, .quang_nhe, .nhan. · .dat_nhan, .nhan_tranh()
 - huong_nhan_trong(p, net, rong, cao, khe=0.12, xa_min=XA_NHAN2) — (hướng, xa) đặt nhãn rộng×cao quanh điểm p sao cho KHUNG nhãn xa mọi nét nhất (thử 72 hướng × 4 mức xa).
-- dat_nhan_toi_uu(diem, vat, khe=0.1, xa_min=XA_NHAN2, so_huong=48) — Đặt nhãn MỌI điểm cho không chạm nét nào (thầy 2026-12-16: "điểm không bị đè lên các đoạn").
+- giao_khong_ten(vat, diem, ban_kinh=0.12) — Giao điểm giữa các ĐOẠN thẳng trong vat (Line/DashedLine) mà KHÔNG trùng điểm có tên nào (cách > ban_kinh).
+- dat_nhan_toi_uu(diem, vat, khe=0.1, xa_min=XA_NHAN2, so_huong=96) — Đặt nhãn MỌI điểm cho không chạm nét nào (thầy 2026-12-16: "điểm không bị đè lên các đoạn").
 - kiem_nhan(diem, vat, khe=0.08) — In nhãn nào chạm/sát (< khe) nét, chấm điểm khác hoặc nhãn khác. Trả số lỗi.
 - doan(A, B, net=NET2, mau=TRANG, khuat=False) — Đoạn thẳng AB (A, B: Diem hoặc tọa độ). khuat=True → nét đứt mảnh.
 - duong_thang(A, B, keo=1.0, net=NET2, mau=TRANG) — Đường thẳng qua A, B, kéo dài thêm `keo` (đơn vị) về hai phía.

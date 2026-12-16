@@ -200,6 +200,31 @@ def _kc_hop(c, nua, pts):
     return float(np.sqrt((d ** 2).sum(axis=1)).min())
 
 
+def giao_khong_ten(vat, diem, ban_kinh=0.12):
+    """Giao điểm giữa các ĐOẠN thẳng trong vat (Line/DashedLine) mà KHÔNG trùng điểm có tên nào (cách > ban_kinh).
+    Nhãn đặt gần những chỗ này dễ bị hiểu nhầm là tên của giao điểm (thầy 2026-12-16: "tưởng H là giao của BE với OA")."""
+    doan_ = []
+    for v in vat:
+        if isinstance(v, (Line, DashedLine)) and not isinstance(v, Arrow):
+            doan_.append((np.asarray(v.get_start())[:2], np.asarray(v.get_end())[:2]))
+    ten = [d.p[:2] for d in diem]
+    kq = []
+    for i in range(len(doan_)):
+        for j in range(i + 1, len(doan_)):
+            (a, b), (c, d) = doan_[i], doan_[j]
+            r, s_ = b - a, d - c
+            den = r[0] * s_[1] - r[1] * s_[0]
+            if abs(den) < 1e-9:
+                continue
+            t = ((c - a)[0] * s_[1] - (c - a)[1] * s_[0]) / den
+            u = ((c - a)[0] * r[1] - (c - a)[1] * r[0]) / den
+            if -1e-6 <= t <= 1 + 1e-6 and -1e-6 <= u <= 1 + 1e-6:
+                p = a + t * r
+                if all(np.linalg.norm(p - q) > ban_kinh for q in ten) and all(np.linalg.norm(p - q) > 0.02 for q in kq):
+                    kq.append(p)
+    return kq
+
+
 def _kc_hai_hop(c1, n1, c2, n2):
     d = np.maximum(np.abs(c1[:2] - c2[:2]) - (n1 + n2), 0.0)
     return float(np.sqrt((d ** 2).sum()))
@@ -211,6 +236,7 @@ def dat_nhan_toi_uu(diem, vat, khe=0.1, xa_min=XA_NHAN2, so_huong=96):
     Né thêm chấm của điểm khác và nhãn đã đặt. Điểm bị vây kín nhất đặt trước. Mỗi nhãn: vị trí GẦN điểm nhất có khoảng hở
     ≥ khe tới mọi thứ; không có thì vị trí hở lớn nhất. Trả list (tên, khoảng hở) để kiểm."""
     pts = _mau_net(vat)
+    an_ = giao_khong_ten(vat, diem)
     co = [d for d in diem if len(d.nhan)]
     cham = {id(d): (d.p[:2], getattr(d.cham, "width", 0.09) / 2) for d in diem}
     huong = [np.array([np.cos(g), np.sin(g), 0.0]) for g in np.linspace(0, 2 * PI, so_huong, endpoint=False)]
@@ -235,8 +261,9 @@ def dat_nhan_toi_uu(diem, vat, khe=0.1, xa_min=XA_NHAN2, so_huong=96):
     def _ro_cua(c, nua, d):
         """Nhãn phải RÕ LÀ CỦA điểm d: khung nhãn gần d hơn hẳn mọi điểm khác (≥ 1,3 lần) — không chạy sang chỗ điểm khác."""
         mine = _kc_hop(c, nua, d.p[None, :2])
-        khac = min([_kc_hop(c, nua, d2.p[None, :2]) for d2 in diem if d2 is not d] + [9.0])
-        return khac >= 1.3 * mine + 0.04
+        khac = min([_kc_hop(c, nua, d2.p[None, :2]) for d2 in diem if d2 is not d] +
+                   [_kc_hop(c, nua, q[None, :]) for q in an_] + [9.0])
+        return khac >= 1.2 * mine + 0.03
 
     # thứ tự: điểm ít chỗ trống nhất (đếm vị trí đạt khe khi chưa có nhãn nào) đặt trước
     def so_cho(d):
@@ -245,25 +272,37 @@ def dat_nhan_toi_uu(diem, vat, khe=0.1, xa_min=XA_NHAN2, so_huong=96):
 
     da_dat, bao_cao = [], []
     for d in sorted(co, key=so_cho):
-        kq, nua = ung_vien(d, da_dat)
-        ro = [x for x in kq if x[3]] or kq
-        # bậc 1: hở ≥ khe, gần nhất · bậc 2: hở ≥ 0,6·khe (vẫn không chạm), gần nhất · bậc 3: hở lớn nhất (vẫn rõ của điểm)
-        for nguong in (khe, 0.6 * khe):
-            dat = [x for x in ro if x[0] >= nguong]
-            if dat:
-                g, xa, c, _ = min(dat, key=lambda x: (x[1], -x[0]))
+        # chữ co giãn theo chỗ trống (thầy 2026-12-16): cỡ chuẩn trước; điểm bị vây kín thì thu 88% → 78% để vẫn sát điểm
+        goc_rong = d.nhan.width
+        chon = None
+        for k in (1.0, 0.88, 0.78):
+            d.nhan.scale_to_fit_width(goc_rong * k)
+            kq, nua = ung_vien(d, da_dat)
+            ro = [x for x in kq if x[3]]
+            # bậc 1: hở ≥ khe, gần nhất · bậc 2: hở ≥ 0,5·khe (≈7 px ở 1080p, vẫn thấy khe), gần nhất
+            for nguong in (khe, 0.5 * khe):
+                dat = [x for x in ro if x[0] >= nguong]
+                if dat:
+                    chon = min(dat, key=lambda x: (x[1], -x[0])) + (k,)
+                    break
+            if chon:
                 break
-        else:
-            g, xa, c, _ = max(ro, key=lambda x: x[0] - 0.1 * x[1])
+        if not chon:                                     # bậc 3: cỡ nhỏ nhất, hở lớn nhất (ưu tiên vị trí rõ của điểm)
+            ro = [x for x in kq if x[3]] or kq
+            chon = max(ro, key=lambda x: x[0] - 0.1 * x[1]) + (0.78,)
+        g, xa, c, _, k = chon
+        d.nhan.scale_to_fit_width(goc_rong * k)
+        nua = np.array([d.nhan.width / 2, d.nhan.height / 2])
         d.nhan.move_to(c)
         da_dat.append((c, nua))
-        bao_cao.append((getattr(d, "ten", "?"), round(g, 3)))
+        bao_cao.append((getattr(d, "ten", "?"), round(float(g), 3)) + (() if k == 1.0 else (f"chữ {int(k * 100)}%",)))
     return bao_cao
 
 
 def kiem_nhan(diem, vat, khe=0.08):
     """In nhãn nào chạm/sát (< khe) nét, chấm điểm khác hoặc nhãn khác. Trả số lỗi."""
     pts = _mau_net(vat)
+    an_ = giao_khong_ten(vat, diem)
     co = [d for d in diem if len(d.nhan)]
     loi = 0
     for d in co:
@@ -279,9 +318,13 @@ def kiem_nhan(diem, vat, khe=0.08):
             print(f"[kiem_nhan] nhãn {getattr(d, 'ten', '?')} hở {g:.3f} < {khe}")
         mine = _kc_hop(c, nua, d.p[None, :2])
         for d2 in diem:
-            if d2 is not d and _kc_hop(c, nua, d2.p[None, :2]) < 1.3 * mine + 0.04:
+            if d2 is not d and _kc_hop(c, nua, d2.p[None, :2]) < 1.2 * mine + 0.03:
                 loi += 1
                 print(f"[kiem_nhan] nhãn {getattr(d, 'ten', '?')} gần điểm {getattr(d2, 'ten', '?')} quá (dễ nhầm)")
+        for q in an_:
+            if _kc_hop(c, nua, q[None, :]) < 1.2 * mine + 0.03:
+                loi += 1
+                print(f"[kiem_nhan] nhãn {getattr(d, 'ten', '?')} dễ nhầm là GIAO ĐIỂM của hai nét tại {np.round(q, 2)}")
     return loi
 
 

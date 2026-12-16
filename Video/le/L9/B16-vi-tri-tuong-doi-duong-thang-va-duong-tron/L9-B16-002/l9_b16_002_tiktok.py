@@ -37,9 +37,9 @@ _b1._MOC = None                                  # mốc từng chữ đọc l�
 
 # ---------------------------------------------------------------- hình (OA = 3R, vẽ ĐÚNG tỉ lệ)
 K_OA = 3.0
-R_ = 1.2
+R_ = 1.3                                         # thầy 2026-12-16: hình TO hết mức (OA vẫn nằm ngang)
 R_I = K_OA * R_ / 2
-P_O = np.array([X0 + 0.15 + R_, Y0 + 0.1 + R_I, 0.0])       # đáy đường tròn (I) sát đáy vùng (Cảnh 1)
+P_O = np.array([X0 + 0.05 + R_, Y0 + 0.1 + R_I, 0.0])       # đáy đường tròn (I) sát đáy vùng (Cảnh 1)
 
 
 def diem(pO, r, k=K_OA):
@@ -75,7 +75,7 @@ def hinh(pO=P_O, r=R_, nhan_cho="ab"):
         h[t] = doan(h[t[0]], h[t[1]])
     h["vuong_B"] = goc_vuong(h["B"], h["O"], h["A"], a=A_VUONG)
     h["vuong_C"] = goc_vuong(h["C"], h["O"], h["A"], a=A_VUONG)
-    h["vuong_H"] = goc_vuong(h["H"], h["O"], h["B"], a=A_VUONG)          # góc OHB (thầy 2026-12-16: chừa góc BHA cho nhãn H)
+    h["vuong_H"] = goc_vuong(h["H"], h["O"], h["C"], a=A_VUONG)          # góc OHC: chừa góc OHB/BHA cho nhãn H (không lẫn giao BE∩OA)
     h["vuong_E"] = goc_vuong(h["E"], h["B"], h["D"], a=A_VUONG)          # ∠BED = 90° (câu b)
     h["vuong_BCD"] = goc_vuong(h["C"], h["B"], h["D"], a=A_VUONG)        # ∠BCD = 90° (câu b)
     # câu a
@@ -600,10 +600,9 @@ class Canh4(Scene):
         o4 = np.array([P_O[0], YG1 - 0.45 - bh, 0.0])
         h = hinh(o4, nhan_cho="c")
         y_dau = o4[1] - bh - 0.55
-        # hình NHỎ lúc dựng sơ đồ
-        R_S = 1.0
-        bh_s = R_S * np.sqrt(1 - 1 / K_OA ** 2)
-        o_s = np.array([(X0 + X1) / 2 - R_S - 0.15, YG1 - 0.38 - bh_s, 0.0])
+        # thầy 2026-12-16 "phóng to được, nhiều trang cũng được, quan trọng là dễ nhìn": KHÔNG thu nhỏ hình lúc làm sơ đồ nữa —
+        # giữ hình to, sơ đồ đặt dưới (đo: trang chu vi cỡ 30, trang diện tích thu 0,93). hs = cùng chỗ, cùng cỡ với h.
+        R_S, bh_s, o_s = R_, bh, o4.copy()
         hs = hinh(o_s, R_S, nhan_cho="c")
         y_sd = o_s[1] - bh_s - 0.45
         # ---- trạng thái cuối Cảnh 3

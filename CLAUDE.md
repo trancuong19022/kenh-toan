@@ -175,6 +175,10 @@ Phong cách (ghi đè nền/tiêu đề của skill; vẫn giữ Tex vietnam, la
   ĐỦ MỌI NÉT có thể hiện ở giai đoạn đó — đoạn, đường tròn, nét đứt, ô vuông góc, vạch bằng); giai đoạn khác nét (câu a có (I),
   câu c có đường phụ) thì dựng hình riêng với bộ nét riêng. Trước khi dựng: chạy kiem_nhan (vd kiem_nhan_002.py) phải
   0 lỗi, rồi soát lại trên ảnh ghép. KHÔNG đặt hướng nhãn bằng tay, không dùng nhan_tranh với danh sách nét thiếu.
+  Nhãn còn phải RÕ LÀ CỦA điểm mình: không gần điểm khác, không gần GIAO ĐIỂM KHÔNG TÊN của hai nét (thầy: "tưởng H là giao
+  của BE với OA") — dat_nhan_toi_uu/kiem_nhan đã tính cả giao điểm không tên; chỗ quá chật thì chữ nhãn tự thu 88%/78%.
+- Ưu tiên DỄ NHÌN (thầy 2026-12-16): hình TO hết mức trong vùng an toàn (không xoay hình khác đề, vd OA vẫn nằm ngang);
+  không thu nhỏ hình khi dựng sơ đồ nếu sơ đồ đặt dưới vẫn vừa (đo trước); chữ lời giải/sơ đồ chia NHIỀU TRANG thoải mái.
 - MỌI câu c (thầy chốt 2026-12-14): vẽ đủ hình trước (cả đường phụ) → SƠ ĐỒ TƯ DUY phân tích ngược từ điều cần tìm về dữ kiện
   (dựng từng tầng, mũi tên hướng LÊN, không khoanh, không ngoặc) → rồi mới giải (đi theo sơ đồ từ dưới lên).
 - TOÀN BỘ bài lớp 9 (thầy chốt 2026-12-10): video chính KHỔ NGANG 1920×1080 (bố cục ngang như 3D: đề trên, lời giải trái,
