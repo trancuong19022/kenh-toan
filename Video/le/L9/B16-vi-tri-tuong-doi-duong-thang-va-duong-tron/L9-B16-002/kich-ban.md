@@ -1,5 +1,5 @@
 Loại: chua-bai (lớp 9, hình phẳng; bản DỌC khung TikTok như L9-B16-001)
-Trạng thái: NHÁP (2026-12-15) — chờ thầy duyệt cả 4 cảnh rồi mới tạo giọng + code.
+Trạng thái: thầy DUYỆT (2026-12-15). Sửa 2026-12-16 (thầy duyệt): S△CED bằng hai đường cao EF, AK + Ta-lét (câu 55–60), hình phóng to lúc tính; câu 37, 43 sửa theo.
 
 # L9-B16-002 — Hai tiếp tuyến, OA = 3R, đường kính BD, AD cắt (O) tại E
 Nguồn: de-goc.png (Câu 6, 3,0 điểm). Mã theo Bài 16 KNTT (tính chất hai tiếp tuyến cắt nhau), như L9-B16-001.
@@ -31,7 +31,7 @@ c) AB = 2√2R; OH = OB²/OA = R/3; BH = OB·AB/OA = 2√2R/3; BC = 2BH = 4√2R
 | Canh1 | Đọc đề + vẽ hết hình (cả AD, E, BE; chưa EC) | 01–05 |
 | Canh2 | Câu a: trung tuyến ứng cạnh huyền → trung trực | 06–22 |
 | Canh3 | Câu b: góc nội tiếp chắn nửa đường tròn → hệ thức lượng; → CD ∥ OA | 23–33 |
-| Canh4 | Câu c: vẽ đủ hình → THỬ LÀM → HƯỚNG Ý TƯỞNG → SƠ ĐỒ (đọc chậm 0.85) → GIẢI | 34–58 |
+| Canh4 | Câu c: vẽ đủ hình → THỬ LÀM → HƯỚNG Ý TƯỞNG → SƠ ĐỒ (đọc chậm 0.85) → GIẢI | 34–60 |
 Hình vẽ ĐÚNG OA = 3R (I trung điểm OA nằm ngoài (O), không rơi trường hợp đặc biệt như OA = 2R).
 
 ## Cảnh 1 — Đề + vẽ hình
@@ -86,13 +86,13 @@ Hình/màu như L9-B16-001 Cảnh 2 (△OBA vàng, △OCA ngọc, tô kín khi x
 | 34 | Câu xê. Trước hết, ta vẽ đủ hình, nối e với xê để có tứ giác e bê xê đê. | Đề mục c); EC vẽ ra; tứ giác BECD tô mờ, △BCD viền. |
 | 35 | Thử làm trước khi xem sơ đồ nhé. [nghi:4] | Chữ vàng "Thử làm trước khi xem sơ đồ nhé!" |
 | 36 | Chu vi tam giác bê xê đê cần ba cạnh. Bê đê bằng hai rờ có ngay, bê xê bằng hai lần bê hát, còn xê đê thì ta nhận ra o hát là đường trung bình của tam giác bê xê đê. | Khung "Hướng làm" dòng 1–2; OH, CD sáng (O, H trung điểm). |
-| 37 | Với tứ giác, đường chéo e đê chia nó thành tam giác bê e đê vuông tại e, và tam giác xê e đê có chung đáy e đê với tam giác xê a đê. [nghi:2.5] | Dòng 3; ED sáng; △BED, △CED tô hai màu. |
+| 37 | Với tứ giác, đường chéo e đê chia nó thành tam giác bê e đê vuông tại e, và tam giác xê e đê có đáy xê đê, chiều cao kẻ từ e. [nghi:2.5] | Dòng 3; ED sáng; △BED, △CED tô hai màu. |
 | 38 | Nhánh thứ nhất, chu vi bằng bê đê cộng bê xê cộng xê đê. | SƠ ĐỒ (hình nhỏ), đọc chậm 0.85. Nút: $P = BD + BC + CD$. |
 | 39 | Bê xê bằng hai lần bê hát, còn xê đê bằng hai lần o hát, đường trung bình của tam giác bê xê đê. | Nút $BC = 2BH$ / $H$ trung điểm $BC$; $CD = 2OH$ / đường trung bình. |
 | 40 | Bê hát và o hát đều tính từ tam giác vuông o bê a nhờ hệ thức lượng, khi biết a bê. | Nút $BH\cdot OA = OB\cdot AB$; $OB^2 = OH\cdot OA$; $AB^2 = OA^2 - OB^2$. |
 | 41 | Nhánh thứ hai, diện tích tứ giác bằng diện tích tam giác bê e đê cộng diện tích tam giác xê e đê. | Nút $S = S_{BED} + S_{CED}$. |
 | 42 | Tam giác bê e đê vuông tại e, cần bê e và e đê; hai đoạn này tính từ tam giác vuông a bê đê, khi biết a đê và a e. | Nút $S_{BED} = \tfrac12 BE\cdot ED$; $AE = \dfrac{AB^2}{AD}$ / câu b; $AD^2 = AB^2 + BD^2$. |
-| 43 | Tam giác xê e đê bằng một phần ba tam giác xê a đê vì e đê bằng một phần ba a đê, còn tam giác xê a đê có đáy xê đê và chiều cao bằng xê hát, do xê đê song song với o a. | Nút $S_{CED} = \tfrac13 S_{CAD}$; $S_{CAD} = \tfrac12 CD\cdot CH$ / $CD\parallel OA$. Đáy: dữ kiện $OA = 3R$, $OB = R$, $BD = 2R$. |
+| 43 | Tam giác xê e đê có đáy xê đê, chiều cao e ép bằng một phần ba a ca theo định lí Ta-lét, còn a ca bằng xê hát vì tứ giác hát xê ca a là hình chữ nhật. | Nút $S_{CED} = \tfrac12 CD\cdot EF$; $EF = \tfrac13 AK$ / Ta-lét; $AK = CH$ / $HCKA$ hình chữ nhật. Đáy: dữ kiện. |
 | 44 | Nhìn vào sơ đồ, đi từ trên xuống giúp ta tìm ra hướng giải, còn đi từ dưới lên là cách ta trình bày. [nghi:2.5] | Vệt sáng chạy theo mũi tên từ dữ kiện lên. |
 | 45 | Bây giờ ta trình bày từ dưới lên. Xét tam giác o bê a vuông tại bê, a bê bình phương bằng o a bình phương trừ o bê bình phương, bằng tám rờ bình phương, nên a bê bằng hai rờ căn hai. | $AB^2 = OA^2 - OB^2 = 8R^2 \Rightarrow AB = 2\sqrt2R$ |
 | 46 | Theo hệ thức lượng, o bê bình phương bằng o hát nhân o a, nên o hát bằng rờ trên ba. | $OB^2 = OH\cdot OA \Rightarrow OH = \dfrac R3$ |
@@ -104,10 +104,12 @@ Hình/màu như L9-B16-001 Cảnh 2 (△OBA vàng, △OCA ngọc, tô kín khi x
 | 52 | Theo câu bê, a e bằng a bê bình phương chia a đê, bằng bốn rờ căn ba trên ba, suy ra e đê bằng a đê trừ a e, bằng hai rờ căn ba trên ba. | $AE = \dfrac{AB^2}{AD} = \dfrac{4\sqrt3R}{3} \Rightarrow ED = \dfrac{2\sqrt3R}{3}$ |
 | 53 | Lại có bê e nhân a đê bằng a bê nhân bê đê, nên bê e bằng hai rờ căn sáu trên ba. | $BE\cdot AD = AB\cdot BD \Rightarrow BE = \dfrac{2\sqrt6R}{3}$ |
 | 54 | Diện tích tam giác bê e đê bằng một phần hai bê e nhân e đê, bằng hai rờ bình phương căn hai trên ba. | $S_{BED} = \tfrac12 BE\cdot ED = \dfrac{2\sqrt2R^2}{3}$ |
-| 55 | Vì xê đê song song với o a, khoảng cách từ a đến xê đê bằng xê hát, bằng hai rờ căn hai trên ba. | $CD\parallel OA \Rightarrow d(A, CD) = CH = \dfrac{2\sqrt2R}{3}$ |
-| 56 | Nên diện tích tam giác xê a đê bằng một phần hai xê đê nhân xê hát, bằng hai rờ bình phương căn hai trên chín. | $S_{CAD} = \tfrac12 CD\cdot CH = \dfrac{2\sqrt2R^2}{9}$ |
-| 57 | Mà e đê bằng một phần ba a đê, nên diện tích tam giác xê e đê bằng một phần ba diện tích tam giác xê a đê, bằng hai rờ bình phương căn hai trên hai mươi bảy. | $ED = \tfrac13 AD \Rightarrow S_{CED} = \tfrac13 S_{CAD} = \dfrac{2\sqrt2R^2}{27}$ |
-| 58 | Vậy diện tích tứ giác e bê xê đê bằng hai mươi rờ bình phương căn hai trên hai mươi bảy. [nghi:2.5] | Vậy $S_{EBCD} = \dfrac{20\sqrt2R^2}{27}$ (khung vàng) |
+| 55 | Kẻ e ép và a ca cùng vuông góc với đường thẳng xê đê, ép và ca thuộc xê đê. | Kẻ $EF\perp CD$, $AK\perp CD$ ($F, K\in CD$). HÌNH PHÓNG TO ~1,3× (ẩn đường tròn, B, các nét không dùng; giữ dải O–A–K–D); kéo dài DC tới K, EF, AK đứt nét, ô vuông F, K |
+| 56 | Tứ giác hát xê ca a có ba góc vuông nên là hình chữ nhật, suy ra a ca bằng xê hát, bằng hai rờ căn hai trên ba. | $HCKA$ là hình chữ nhật $\Rightarrow AK = CH = \dfrac{2\sqrt2R}{3}$; HCKA tô mờ, ba ô vuông lần lượt |
+| 57 | E ép song song với a ca vì cùng vuông góc với xê đê. Theo định lí Ta-lét trong tam giác đê a ca, e ép trên a ca bằng đê e trên đê a, bằng một phần ba. | $EF\parallel AK \Rightarrow \dfrac{EF}{AK} = \dfrac{DE}{DA} = \dfrac13$ (Ta-lét); △DAK tô mờ; EF, AK ngọc; DE, DA vàng. Đầu trang giữ dòng AD, ED |
+| 58 | Suy ra e ép bằng một phần ba a ca, bằng hai rờ căn hai trên chín. | $\Rightarrow EF = \dfrac{2\sqrt2R}{9}$ |
+| 59 | Diện tích tam giác xê e đê bằng một phần hai xê đê nhân e ép, bằng hai rờ bình phương căn hai trên hai mươi bảy. | $S_{CED} = \tfrac12 CD\cdot EF = \dfrac{2\sqrt2R^2}{27}$; △CED tô kín |
+| 60 | Vậy diện tích tứ giác e bê xê đê bằng hai mươi rờ bình phương căn hai trên hai mươi bảy. [nghi:2.5] | Hình về cỡ thường; Vậy $S_{EBCD} = \dfrac{20\sqrt2R^2}{27}$ (khung vàng) |
 
 Câu hỏi cho thầy:
 1. Câu c có hai yêu cầu → sơ đồ HAI NHÁNH (chu vi, diện tích) cùng một lượt (38–44), rồi giải chu vi trước, diện tích sau. Hay thầy muốn tách: sơ đồ + giải chu vi, rồi sơ đồ + giải diện tích?

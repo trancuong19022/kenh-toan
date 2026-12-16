@@ -3,7 +3,8 @@ Mục lục (câu đọc → am-thanh\loi-doc.txt; kịch bản: kich-ban.md, th
   Canh1  đề + vẽ hình                         01–05
   Canh2  câu a (trung tuyến ứng cạnh huyền)   06–22
   Canh3  câu b (góc nội tiếp chắn nửa đ.tròn) 23–33
-  Canh4  câu c (vẽ hình → thử làm → hướng ý tưởng → sơ đồ 2 nhánh, đọc chậm → giải)  34–58
+  Canh4  câu c (vẽ hình → thử làm → hướng ý tưởng → sơ đồ 2 nhánh, đọc chậm → giải)  34–60
+         (sửa 2026-12-16: S△CED = ½·CD·EF, EF = ⅓AK theo Ta-lét, AK = CH vì HCKA hình chữ nhật; hình phóng to lúc tính)
 Lệnh (trong thư mục này qua junction ngắn, R = ..\..\..\..\..\render.ps1):  R l9_b16_002_tiktok.py -ql -canh 1
 Dùng lại hàm chung của L9-B16-001 (doc_t, toi, dong, Trang, nut, mui) — import CHỌN TÊN, không kéo các cảnh của bài kia.
 """
@@ -101,6 +102,21 @@ def hinh(pO=P_O, r=R_):
     h["tgOBA"] = h["tgB"]
     # tứ giác "EBCD" của đề = tứ giác LỒI có đỉnh theo thứ tự trên đường tròn B, E, C, D
     h["tuGiac"] = HinhSang(h["B"], h["E"], h["C"], h["D"], canh=[h["BE"], h["EC"], h["CD"], h["BD"]], to=0.3)
+    # câu c (sửa 2026-12-16): hai đường cao EF, AK xuống đường thẳng CD → Ta-lét trong △DAK
+    u = normalize(pD - pC)
+    pF, pK = (pC + np.dot(p - pC, u) * u for p in (pE, pA))
+    h["F"] = Diem("F", pF, DOWN)
+    h["K"] = Diem("K", pK, DOWN)
+    h["CK"] = doan(h["C"], h["K"], khuat=True)
+    h["EF"] = doan(h["E"], h["F"], khuat=True)
+    h["AK"] = doan(h["A"], h["K"], khuat=True)
+    h["HA"] = doan(h["H"], h["A"])
+    h["vuong_F"] = goc_vuong(h["F"], h["E"], h["C"], a=A_VUONG)
+    h["vuong_K"] = goc_vuong(h["K"], h["A"], h["C"], a=A_VUONG)
+    h["vuong_HCK"] = goc_vuong(h["C"], h["H"], h["K"], a=A_VUONG)
+    h["vuong_AHC"] = goc_vuong(h["H"], h["A"], h["C"], a=A_VUONG)
+    h["tgDAK"] = HinhSang(h["D"], h["A"], h["K"], canh=[h["AD"], h["AK"], h["CD"], h["CK"]], to=0.3)
+    h["hcn"] = HinhSang(h["H"], h["C"], h["K"], h["A"], canh=[h["HC"], h["CK"], h["AK"], h["HA"]], to=0.3)
     h["gocBED"] = GocSang(h["B"], h["E"], h["D"])
     h["gocBCD"] = GocSang(h["B"], h["C"], h["D"])
     return h
@@ -495,9 +511,9 @@ def so_do2(x0, x1, tren, day):
         "P3": nut_n(("BH", "= \\dfrac{OB\\cdot AB}{OA}"), ("OH", "= \\dfrac{OB^2}{OA}"), ly=r"hệ thức lượng $\triangle OBA$"),
         "AB": nut_n(("AB^2", "= OA^2 - OB^2"), ly=r"$\triangle OBA$ vuông tại $B$"),
         "S": nut_n(("S", "= S_{BED} + S_{CED}"),),
-        "S2": nut_n(("S_{BED}", "= \\tfrac12 BE\\cdot ED"), ("S_{CED}", "= \\tfrac13 S_{CAD}"), ly=r"$ED = \tfrac13 AD$"),
-        "S3": nut_n(("BE", "= \\dfrac{AB\\cdot BD}{AD}"), ("ED", "= AD - AE"), ("S_{CAD}", "= \\tfrac12 CD\\cdot CH"),
-                    ly=r"$CD\parallel OA$"),
+        "S2": nut_n(("S_{BED}", "= \\tfrac12 BE\\cdot ED"), ("S_{CED}", "= \\tfrac12 CD\\cdot EF"), ly=r"$EF\perp CD$"),
+        "S3": nut_n(("BE", "= \\dfrac{AB\\cdot BD}{AD}"), ("ED", "= AD - AE"), ("EF", "= \\tfrac13 AK"),
+                    ly=r"Ta-lét; $AK = CH$ ($HCKA$ hình chữ nhật)"),
         "S4": nut_n(("AE", "= \\dfrac{AB^2}{AD}"), ("AD^2", "= AB^2 + BD^2"), ly=r"câu b; $\triangle ABD$ vuông"),
     }
     dk = MathTex(r"OA = 3R,\ OB = R,\ BD = 2R", font_size=24, color=WHITE)
@@ -527,9 +543,10 @@ def so_do2(x0, x1, tren, day):
     # AB dùng chung cho nhánh phải: mũi tên ngang AB → (AE, AD)
     m["AB>S4"] = Arrow(n["AB"].get_right(), n["S4"].get_left(), buff=0.06, stroke_width=2.2, tip_length=0.11,
                        max_tip_length_to_length_ratio=0.3, color=WHITE).set_opacity(0.85)
-    # CD (nhánh trái) dùng cho S_CAD: mũi tên chéo P2 → S3
-    m["P2>S3"] = Arrow(n["P2"].get_right() + DOWN * 0.1, n["S3"].get_left() + UP * 0.1, buff=0.06, stroke_width=2.0,
-                       tip_length=0.1, max_tip_length_to_length_ratio=0.3, color=WHITE).set_opacity(0.6)
+    # nhánh trái dùng cho nhánh phải: CD → S_CED (P2 → S2), BH = CH → AK (P3 → S3)
+    for a, b in [("P2", "S2"), ("P3", "S3")]:
+        m[a + ">" + b] = Arrow(n[a].get_right(), n[b].get_left(), buff=0.06, stroke_width=2.0, tip_length=0.1,
+                               max_tip_length_to_length_ratio=0.3, color=WHITE).set_opacity(0.6)
     return n, m
 
 
@@ -602,7 +619,7 @@ class Canh4(Scene):
         huong = dong(r"\textbf{Hướng làm:}", nhan=True)
         y1 = dong(r"Chu vi: $BD = 2R$; $BC = 2BH$; ", r"$OH$ là đường trung bình", r" $\Rightarrow CD = 2OH$.", mau={1: VANG})
         y2 = dong(r"Diện tích: đường chéo $ED$ chia thành ", r"$\triangle BED$", r" vuông tại $E$ và ", r"$\triangle CED$",
-                  r" (chung đáy $ED$ với $\triangle CAD$).", mau={1: VANG, 3: NGOC})
+                  r" có đáy $CD$, chiều cao kẻ từ $E$.", mau={1: VANG, 3: NGOC})
         hop = VGroup(huong, y1, y2).arrange(DOWN, buff=0.14, aligned_edge=LEFT)
         hop.align_to([X0 + 0.06, 0, 0], LEFT).align_to([0, gach_c.get_y() - 0.37, 0], UP)
 
@@ -628,7 +645,7 @@ class Canh4(Scene):
               ("đường chéo e đê", lambda: toi(s, h["ED"]), 0.4),
               ("tam giác bê e đê", lambda: toi(s, (h["tgBED"], "vang")), 0.4),
               ("tam giác xê e đê", lambda: toi(s, (h["tgBED"], "vang"), (h["tgCED"], "ngoc")), 0.4),
-              ("tam giác xê a đê", lambda: toi(s, (h["tgCAD"], "ngoc")), 0.4))
+              ("đáy xê đê", lambda: toi(s, (h["tgCED"], "ngoc"), (h["CD"], "vang")), 0.4))
         # ======== (2) SƠ ĐỒ HAI NHÁNH (hình nhỏ hs), đọc chậm 0.85
         tieu = dong(r"\textbf{Sơ đồ phân tích}", nhan=True)
         tieu.align_to([X0, 0, 0], LEFT).align_to([0, y_sd, 0], UP)
@@ -663,17 +680,16 @@ class Canh4(Scene):
               ("cần bê e", lambda: toi(s, hs["BE"], hs["ED"]) + hn("S3", mui_=["S3>S2"]), 0.6),
               ("tam giác vuông a bê đê", lambda: toi(s, (hs["tgABD"], "vang")), 0.4),
               ("khi biết a đê", lambda: toi(s, hs["AD"], hs["AE"]) + hn("S4", mui_=["S4>S3", "AB>S4"]), 0.6))
-        # 43 "Tam giác xê e đê bằng một phần ba tam giác xê a đê vì e đê bằng một phần ba a đê, còn tam giác xê a đê có đáy xê đê và chiều cao bằng xê hát, do xê đê song song với o a."
+        # 43 "Tam giác xê e đê có đáy xê đê, chiều cao e ép bằng một phần ba a ca theo định lí Ta-lét, còn a ca bằng xê hát vì tứ giác hát xê ca a là hình chữ nhật."
         doc_t(s, 43,
               (None, lambda: toi(s, (hs["tgCED"], "ngoc")), 0.3),
-              ("tam giác xê a đê", lambda: toi(s, (hs["tgCAD"], "ngoc")), 0.4),
-              ("e đê bằng", lambda: toi(s, hs["ED"], hs["AD"]), 0.4),
-              ("đáy xê đê", lambda: toi(s, (hs["CD"], "vang")) + [GrowArrow(mt["P2>S3"])], 0.5),
-              ("chiều cao", lambda: toi(s, (hs["CD"], "vang"), hs["HC"]), 0.4),
-              ("song song", lambda: toi(s, (hs["CD"], "ngoc"), (hs["OA"], "ngoc")), 0.4))
+              ("đáy xê đê", lambda: toi(s, (hs["tgCED"], "ngoc"), (hs["CD"], "vang")) + [GrowArrow(mt["P2>S2"])], 0.5),
+              ("định lí ta-lét", lambda: toi(s, hs["ED"], hs["AD"]), 0.4),
+              ("bằng xê hát", lambda: toi(s, (hs["HC"], "vang")) + [GrowArrow(mt["P3>S3"])], 0.5),
+              ("hình chữ nhật", lambda: toi(s, (hs["HC"], "vang"), (hs["CD"], "ngoc"), (hs["OA"], "ngoc")), 0.4))
         # 44 "Nhìn vào sơ đồ, đi từ trên xuống giúp ta tìm ra hướng giải, còn đi từ dưới lên là cách ta trình bày."
         thu_tu = ["P", "S", "P2", "S2", "P3", "S3", "AB", "S4", "DK"]
-        len_ = ["DK>AB", "DK>S4", "AB>S4", "AB>P3", "S4>S3", "P3>P2", "P2>S3", "S3>S2", "P2>P", "S2>S"]
+        len_ = ["DK>AB", "DK>S4", "AB>S4", "AB>P3", "S4>S3", "P3>P2", "P3>S3", "P2>S2", "S3>S2", "P2>P", "S2>S"]
         doc_t(s, 44,
               (None, lambda: toi(s) + hn("DK", mui_=["DK>AB", "DK>S4"]), 0.7),
               ("từ trên xuống", lambda: [LaggedStart(*[Indicate(n[k][0], color=VANG_DE, scale_factor=1.05)
@@ -687,6 +703,8 @@ class Canh4(Scene):
         tB, tABD, tBED, tCED, tCAD = ((h["tgB"], "vang"), (h["tgABD"], "vang"), (h["tgBED"], "vang"),
                                       (h["tgCED"], "ngoc"), (h["tgCAD"], "ngoc"))
         sd = VGroup(tieu, *n.values(), *mt.values())
+        d_AD = dong(r"$\Rightarrow AD = 2\sqrt3R$")
+        d_ED = dong(r"$\Rightarrow ED = AD - AE = \dfrac{2\sqrt3R}{3}$")
         # 45 "Bây giờ ta trình bày từ dưới lên. Xét tam giác o bê a vuông tại bê, a bê bình phương bằng o a bình phương trừ o bê bình phương, bằng tám rờ bình phương, nên a bê bằng hai rờ căn hai."
         doc_t(s, 45,
               (None, lambda: toi(s), 0.2),
@@ -732,12 +750,12 @@ class Canh4(Scene):
               ("a đê bình", lambda: toi(s, tABD, AD), 0.3),
               ("a bê bình", lambda: toi(s, tABD, AD, AB), 0.3),
               ("bê đê bình", lambda: toi(s, tABD, AD, AB, BD), 0.3),
-              ("nên a đê", lambda: toi(s, (AD, "vang")) + trang.them(dong(r"$\Rightarrow AD = 2\sqrt3R$")), 0.5))
+              ("nên a đê", lambda: toi(s, (AD, "vang")) + trang.them(d_AD), 0.5))
         # 52 "Theo câu bê, a e bằng a bê bình phương chia a đê, bằng bốn rờ căn ba trên ba, suy ra e đê bằng a đê trừ a e, bằng hai rờ căn ba trên ba."
         doc_t(s, 52,
               (None, lambda: toi(s) + trang.them(dong(r"$AE = \dfrac{AB^2}{AD} = \dfrac{4\sqrt3R}{3}$")), 0.8),
               ("a e bằng", lambda: toi(s, (AE, "vang")), 0.3),
-              ("e đê bằng", lambda: toi(s, (ED, "vang")) + trang.them(dong(r"$\Rightarrow ED = AD - AE = \dfrac{2\sqrt3R}{3}$")), 0.5))
+              ("e đê bằng", lambda: toi(s, (ED, "vang")) + trang.them(d_ED), 0.5))
         # 53 "Lại có bê e nhân a đê bằng a bê nhân bê đê, nên bê e bằng hai rờ căn sáu trên ba."
         doc_t(s, 53,
               (None, lambda: toi(s) + trang.them(dong(r"$BE\cdot AD = AB\cdot BD \Rightarrow BE = \dfrac{2\sqrt6R}{3}$")), 0.7),
@@ -748,24 +766,52 @@ class Canh4(Scene):
         doc_t(s, 54,
               (None, lambda: toi(s, tBED) + trang.them(dong(r"$S_{BED} = \tfrac12 BE\cdot ED = \dfrac{2\sqrt2R^2}{3}$")), 0.7),
               ("bê e nhân", lambda: toi(s, tBED, BE, ED), 0.35))
-        # 55 "Vì xê đê song song với o a, khoảng cách từ a đến xê đê bằng xê hát, bằng hai rờ căn hai trên ba."
+        # ---- 55–59: PHÓNG TO dải O–A–K–D (ẩn đường tròn, B và nét không dùng), đáy CD giữ nguyên chỗ
+        R5 = 1.5
+        o5 = np.array([X0 + 0.05 + R5 / K_OA, o4[1] - bh + R5 * np.sqrt(1 - 1 / K_OA ** 2), 0.0])
+        h5 = hinh(o5, R5)
+        for p in "ECH":
+            h5[p].nhan_tranh(*[h5[k] for k in ["OA", "HC", "CD", "CK", "AD", "EF", "AK", "vuong_F", "vuong_AHC"]])
+        CHUNG = ["OA", "CD", "AD", "O", "A", "H", "C", "D", "E"]
+        AN = [k for k in VIS4 if k not in CHUNG]
+        THEM5 = ["HC", "CK", "EF", "AK", "F", "K", "vuong_F", "vuong_K", "vuong_AHC", "vuong_HCK"]
+        EF5, AK5, CK5, HC5, CD5, ED5, AD5 = (h5[k] for k in ["EF", "AK", "CK", "HC", "CD", "ED", "AD"])
+        tCED5, tDAK5, hcn5 = (h5["tgCED"], "ngoc"), (h5["tgDAK"], "vang"), (h5["hcn"], "ngoc")
+        # 55 "Kẻ e ép và a ca cùng vuông góc với đường thẳng xê đê, ép và ca thuộc xê đê."
         doc_t(s, 55,
-              (None, lambda: toi(s) + trang.lat() + trang.them(dong(r"$CD\parallel OA \Rightarrow d(A, CD) = CH = \dfrac{2\sqrt2R}{3}$")), 0.8),
-              ("xê đê song song", lambda: toi(s, (CD, "ngoc"), (OA, "ngoc")), 0.35),
-              ("bằng xê hát", lambda: toi(s, (CD, "ngoc"), (OA, "ngoc"), (HC, "vang")), 0.35))
-        # 56 "Nên diện tích tam giác xê a đê bằng một phần hai xê đê nhân xê hát, bằng hai rờ bình phương căn hai trên chín."
+              (None, lambda: toi(s), 0.3),          # tắt sáng TRƯỚC khi đổi hình (tat chạy cùng doi sẽ vẽ lại chấm hình cũ)
+              (None, lambda: trang.lat(giu=[d_AD, d_ED]) + [FadeOut(h[k]) for k in AN + ["vach_BH", "vach_OD"]]
+               + doi(h, h5, CHUNG) + [FadeIn(HC5)], 1.0),
+              (None, lambda: chot(h5, CHUNG) + trang.them(dong(r"Kẻ $EF\perp CD$, $AK\perp CD$ ($F, K\in CD$)")), 0.7),
+              ("kẻ e ép", lambda: toi(s, EF5, ve=[CK5, EF5, h5["vuong_F"]], ra=[h5["F"]]), 0.8),
+              ("và a ca", lambda: toi(s, EF5, AK5, ve=[AK5, h5["vuong_K"]], ra=[h5["K"]]), 0.7),
+              ("đường thẳng xê đê", lambda: toi(s, EF5, AK5, (CD5, "vang"), (CK5, "vang")), 0.4))
+        # 56 "Tứ giác hát xê ca a có ba góc vuông nên là hình chữ nhật, suy ra a ca bằng xê hát, bằng hai rờ căn hai trên ba."
         doc_t(s, 56,
-              (None, lambda: toi(s, tCAD) + trang.them(dong(r"$S_{CAD} = \tfrac12 CD\cdot CH = \dfrac{2\sqrt2R^2}{9}$")), 0.7),
-              ("xê đê nhân", lambda: toi(s, tCAD, CD, HC), 0.35))
-        # 57 "Mà e đê bằng một phần ba a đê, nên diện tích tam giác xê e đê bằng một phần ba diện tích tam giác xê a đê, bằng hai rờ bình phương căn hai trên hai mươi bảy."
+              (None, lambda: toi(s) + trang.them(dong(r"$HCKA$ là hình chữ nhật $\Rightarrow AK = CH = \dfrac{2\sqrt2R}{3}$")), 0.7),
+              ("tứ giác hát", lambda: toi(s, hcn5), 0.4),
+              ("ba góc vuông", lambda: toi(s, hcn5, ve=[h5["vuong_AHC"], h5["vuong_HCK"]]), 0.6),
+              ("a ca bằng", lambda: toi(s, (AK5, "vang"), (HC5, "vang")), 0.4))
+        # 57 "E ép song song với a ca vì cùng vuông góc với xê đê. Theo định lí Ta-lét trong tam giác đê a ca, e ép trên a ca bằng đê e trên đê a, bằng một phần ba."
         doc_t(s, 57,
-              (None, lambda: toi(s) + trang.them(dong(r"$ED = \tfrac13 AD \Rightarrow S_{CED} = \tfrac13 S_{CAD} = \dfrac{2\sqrt2R^2}{27}$")), 0.8),
-              ("e đê bằng", lambda: toi(s, ED, AD), 0.35),
-              ("tam giác xê e đê", lambda: toi(s, tCED), 0.4),
-              ("tam giác xê a đê", lambda: toi(s, tCED, tCAD), 0.4))
-        # 58 "Vậy diện tích tứ giác e bê xê đê bằng hai mươi rờ bình phương căn hai trên hai mươi bảy."
+              (None, lambda: toi(s) + trang.them(dong(r"$EF\parallel AK \Rightarrow \dfrac{EF}{AK} = \dfrac{DE}{DA} = \dfrac13$ (Ta-lét)")), 0.8),
+              ("song song", lambda: toi(s, (EF5, "ngoc"), (AK5, "ngoc")), 0.4),
+              ("tam giác đê a ca", lambda: toi(s, tDAK5), 0.4),
+              ("e ép trên", lambda: toi(s, (EF5, "ngoc"), (AK5, "ngoc")), 0.3),
+              ("đê e trên", lambda: toi(s, (EF5, "ngoc"), (AK5, "ngoc"), (ED5, "vang"), (AD5, "vang")), 0.4))
+        # 58 "Suy ra e ép bằng một phần ba a ca, bằng hai rờ căn hai trên chín."
         doc_t(s, 58,
-              (None, lambda: toi(s, (h["tuGiac"], "vang")) + trang.them(
+              (None, lambda: toi(s) + trang.them(dong(r"$\Rightarrow EF = \dfrac13 AK = \dfrac{2\sqrt2R}{9}$")), 0.7),
+              ("e ép bằng", lambda: toi(s, (EF5, "vang")), 0.35))
+        # 59 "Diện tích tam giác xê e đê bằng một phần hai xê đê nhân e ép, bằng hai rờ bình phương căn hai trên hai mươi bảy."
+        doc_t(s, 59,
+              (None, lambda: toi(s, tCED5) + trang.them(dong(r"$S_{CED} = \tfrac12 CD\cdot EF = \dfrac{2\sqrt2R^2}{27}$")), 0.7),
+              ("xê đê nhân", lambda: toi(s, tCED5, CD5, EF5), 0.35))
+        # 60 "Vậy diện tích tứ giác e bê xê đê bằng hai mươi rờ bình phương căn hai trên hai mươi bảy."  (hình về cỡ thường)
+        doc_t(s, 60,
+              (None, lambda: toi(s), 0.3),
+              (None, lambda: [FadeOut(h5[k]) for k in THEM5] + doi(h5, h, CHUNG) + [FadeIn(h[k]) for k in AN], 1.0),
+              (None, lambda: chot(h, CHUNG) + toi(s, (h["tuGiac"], "vang")) + trang.them(
                   dong(r"Vậy $S_{EBCD} = S_{BED} + S_{CED} = \dfrac{20\sqrt2R^2}{27}$.", khung=True)), 0.8),
               (None, lambda: [], 0.8),
               (None, lambda: toi(s), 0.5))
