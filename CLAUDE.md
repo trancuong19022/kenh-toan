@@ -164,6 +164,9 @@ Phong cách (ghi đè nền/tiêu đề của skill; vẫn giữ Tex vietnam, la
 - Lớp 9 (giữa HK1), 4 điểm cùng thuộc đường tròn: dùng TRUNG TUYẾN ỨNG VỚI CẠNH HUYỀN (hai tam giác vuông chung cạnh huyền,
   I trung điểm → IA = IB = IO = IC), KHÔNG dùng "nhìn dưới góc vuông"/"đường tròn đường kính" như có sẵn (thầy chốt 2026-12-11).
   Góc vuông đỉnh trên đường tròn chắn đường kính thì dùng "góc nội tiếp chắn nửa đường tròn". Bài dạy thời điểm khác: hỏi tôi.
+- Lớp 9: HS CHƯA HỌC HỆ THỨC LƯỢNG trong tam giác vuông (thầy chốt 2026-12-16) → không dùng AB² = AE·AD, BH·OA = OB·AB… như
+  có sẵn; chứng minh hai tam giác đồng dạng (g.g: góc chung + góc vuông) → tỉ số → suy ra đẳng thức. Xét đồng dạng: chỉ sáng
+  CẶP GÓC (góc chung vàng, góc vuông ngọc), không tô hai tam giác. Pythagore vẫn dùng bình thường.
 - MỌI câu c (thầy chốt 2026-12-14): vẽ đủ hình trước (cả đường phụ) → SƠ ĐỒ TƯ DUY phân tích ngược từ điều cần tìm về dữ kiện
   (dựng từng tầng, mũi tên hướng LÊN, không khoanh, không ngoặc) → rồi mới giải (đi theo sơ đồ từ dưới lên).
 - TOÀN BỘ bài lớp 9 (thầy chốt 2026-12-10): video chính KHỔ NGANG 1920×1080 (bố cục ngang như 3D: đề trên, lời giải trái,

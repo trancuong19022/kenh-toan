@@ -81,8 +81,12 @@ Bản cũ (trước khi làm lại từ đầu): VIEC-CAN-LAM-cu-2026-12-10.md �
   (EF = ⅓AK, AK = CH vì HCKA hình chữ nhật) → lời đọc 37, 43 sửa, 55–58 cũ thành 55–60 mới; sơ đồ nút S2/S3 + mũi tên
   P2→S2, P3→S3; thầy chọn kẻ NGAY TRÊN HÌNH BAN ĐẦU (không phóng to): lúc tính (55–59) nét không dùng mờ đi, 60 hiện lại.
   Dựng câm -ql Cảnh 4 (190 s, câu mới chưa có tiếng) → nhap-canh4.mp4, anh-ghep-canh4.png — CHỜ THẦY DUYỆT.
-  CÒN: giọng Saydi câu 37, 43, 55, 56, 57, 58, 59, 60 (máy PC KHÔNG có khóa → làm ở máy kia:
-  tao_giong_saydi.py --cau 37,43,55-60 rồi kiem_giong.py cùng câu) → dựng lại -ql -canh 4 có tiếng → duyệt nhịp.
+  2026-12-16 (thầy): HS CHƯA HỌC HỆ THỨC LƯỢNG → thay bằng tam giác đồng dạng: △AEB ∽ △ABD (câu b 27–28, dùng lại
+  cho BE câu 53), △OHB ∽ △OBA (OH, BH câu 46–47); sơ đồ ghi lý do đồng dạng (40, 42); câu 23 phương pháp "đồng dạng".
+  Lật trang chủ động ở 27 (giữ BE ⊥ AD, AB ⊥ BD) và 48 (giữ OH, BH). Nháp câm mới: nhap-canh3.mp4, nhap-canh4.mp4 + ảnh ghép.
+  CÒN: giọng Saydi 16 câu 23, 27, 28, 37, 40, 42, 43, 46, 47, 53, 55, 56, 57, 58, 59, 60 (máy PC KHÔNG có khóa → máy kia:
+  tao_giong_saydi.py --cau 23,27,28,37,40,42,43,46,47,53,55-60 rồi kiem_giong.py cùng câu) → dựng lại -ql -canh 3, 4 có
+  tiếng → thầy duyệt nhịp.
 
 ## Việc tiếp theo
 (trống)

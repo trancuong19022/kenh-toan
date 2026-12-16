@@ -1,5 +1,7 @@
 Loại: chua-bai (lớp 9, hình phẳng; bản DỌC khung TikTok như L9-B16-001)
 Trạng thái: thầy DUYỆT (2026-12-15). Sửa 2026-12-16 (thầy duyệt): S△CED bằng hai đường cao EF, AK + Ta-lét (câu 55–60), kẻ ngay trên hình ban đầu, nét thừa làm mờ; câu 37, 43 sửa theo.
+Sửa 2026-12-16 (thầy): HS CHƯA HỌC HỆ THỨC LƯỢNG → mọi chỗ dùng hệ thức lượng thay bằng tam giác đồng dạng:
+△AEB ∽ △ABD (câu b, dùng lại cho BE), △OHB ∽ △OBA (OH, BH) — câu 23, 27, 28, 40, 42, 46, 47, 53.
 
 # L9-B16-002 — Hai tiếp tuyến, OA = 3R, đường kính BD, AD cắt (O) tại E
 Nguồn: de-goc.png (Câu 6, 3,0 điểm). Mã theo Bài 16 KNTT (tính chất hai tiếp tuyến cắt nhau), như L9-B16-001.
@@ -68,12 +70,12 @@ Hình/màu như L9-B16-001 Cảnh 2 (△OBA vàng, △OCA ngọc, tô kín khi x
 ## Cảnh 3 — Câu b (GÓC NỘI TIẾP chắn nửa đường tròn — thầy chọn)
 | # | Lời đọc | Chữ trên màn | Hình |
 |---|---|---|---|
-| 23 | Câu bê. Ý thứ nhất, để chứng minh a bê bình phương bằng a e nhân a đê, ta đưa về hệ thức lượng trong tam giác vuông. | Đề mục b) + khung **Phương pháp:** hệ thức lượng trong tam giác vuông. | AB vàng; AE, AD đỏ. |
+| 23 | Câu bê. Ý thứ nhất, để chứng minh a bê bình phương bằng a e nhân a đê, ta chứng minh hai tam giác đồng dạng. | **Phương pháp:** chứng minh hai tam giác **đồng dạng** |
 | 24 | Ta có góc bê e đê bằng chín mươi độ, vì là góc nội tiếp chắn nửa đường tròn. | $\widehat{BED} = 90^\circ$ (góc nội tiếp chắn nửa đường tròn) | BE vẽ ra; ∠BED sáng + ô vuông E; BD sáng (đường kính). |
 | 25 | Suy ra bê e vuông góc với a đê. | $\Rightarrow BE\perp AD$ | BE, AD sáng. |
 | 26 | Mà a bê vuông góc với bê đê, vì a bê là tiếp tuyến tại bê. | Mà $AB\perp BD$ (tiếp tuyến) | AB, BD sáng; ô vuông B. |
-| 27 | Xét tam giác a bê đê vuông tại bê, có bê e là đường cao. | Xét $\triangle ABD$ vuông tại $B$, đường cao $BE$: | △ABD tô kín; BE sáng. |
-| 28 | Suy ra a bê bình phương bằng a e nhân a đê, hệ thức lượng trong tam giác vuông. [nghi:2.5] | $\Rightarrow AB^2 = AE\cdot AD$ (khung) | AB vàng; AE, AD đỏ. |
+| 27 | Xét tam giác a e bê và tam giác a bê đê có góc a chung, và góc a e bê bằng góc a bê đê bằng chín mươi độ. | Xét $\triangle AEB$ và $\triangle ABD$ có: / $\widehat A$ chung (vàng); $\widehat{AEB} = \widehat{ABD} = 90^\circ$ (ngọc) — chỉ sáng cặp góc, không tô tam giác |
+| 28 | Suy ra tam giác a e bê đồng dạng với tam giác a bê đê, nên a e trên a bê bằng a bê trên a đê, hay a bê bình phương bằng a e nhân a đê. [nghi:2.5] | $\Rightarrow \triangle AEB \backsim \triangle ABD$ (g.g) / $\Rightarrow \dfrac{AE}{AB} = \dfrac{AB}{AD}$ / $\Rightarrow AB^2 = AE\cdot AD$ (khung) |
 | 29 | Ý thứ hai, để chứng minh xê đê song song với o a, ta chứng minh hai đường thẳng này cùng vuông góc với bê xê. | Khung **Phương pháp:** cùng vuông góc với $BC$. | CD, OA sáng ngọc; BC sáng. |
 | 30 | Ta có góc bê xê đê bằng chín mươi độ, góc nội tiếp chắn nửa đường tròn. | $\widehat{BCD} = 90^\circ$ (góc nội tiếp chắn nửa đường tròn) | ∠BCD sáng + ô vuông C; BD sáng. |
 | 31 | Suy ra xê đê vuông góc với bê xê. | $\Rightarrow CD\perp BC$ | CD, BC sáng. |
@@ -89,20 +91,20 @@ Hình/màu như L9-B16-001 Cảnh 2 (△OBA vàng, △OCA ngọc, tô kín khi x
 | 37 | Với tứ giác, đường chéo e đê chia nó thành tam giác bê e đê vuông tại e, và tam giác xê e đê có đáy xê đê, chiều cao kẻ từ e. [nghi:2.5] | Dòng 3; ED sáng; △BED, △CED tô hai màu. |
 | 38 | Nhánh thứ nhất, chu vi bằng bê đê cộng bê xê cộng xê đê. | SƠ ĐỒ (hình nhỏ), đọc chậm 0.85. Nút: $P = BD + BC + CD$. |
 | 39 | Bê xê bằng hai lần bê hát, còn xê đê bằng hai lần o hát, đường trung bình của tam giác bê xê đê. | Nút $BC = 2BH$ / $H$ trung điểm $BC$; $CD = 2OH$ / đường trung bình. |
-| 40 | Bê hát và o hát đều tính từ tam giác vuông o bê a nhờ hệ thức lượng, khi biết a bê. | Nút $BH\cdot OA = OB\cdot AB$; $OB^2 = OH\cdot OA$; $AB^2 = OA^2 - OB^2$. |
+| 40 | Bê hát và o hát đều tính được nhờ hai tam giác đồng dạng o hát bê và o bê a, khi biết a bê. | Nút P3 ghi lý do $\triangle OHB \backsim \triangle OBA$; sáng cặp góc O chung + góc vuông H, B |
 | 41 | Nhánh thứ hai, diện tích tứ giác bằng diện tích tam giác bê e đê cộng diện tích tam giác xê e đê. | Nút $S = S_{BED} + S_{CED}$. |
-| 42 | Tam giác bê e đê vuông tại e, cần bê e và e đê; hai đoạn này tính từ tam giác vuông a bê đê, khi biết a đê và a e. | Nút $S_{BED} = \tfrac12 BE\cdot ED$; $AE = \dfrac{AB^2}{AD}$ / câu b; $AD^2 = AB^2 + BD^2$. |
+| 42 | Tam giác bê e đê vuông tại e, cần bê e và e đê; hai đoạn này tính nhờ hai tam giác đồng dạng a e bê và a bê đê ở câu bê, khi biết a đê và a e. | Nút S3 ghi lý do $\triangle AEB\backsim\triangle ABD$; sáng cặp góc A chung + góc vuông E, B |
 | 43 | Tam giác xê e đê có đáy xê đê, chiều cao e ép bằng một phần ba a ca theo định lí Ta-lét, còn a ca bằng xê hát vì tứ giác hát xê ca a là hình chữ nhật. | Nút $S_{CED} = \tfrac12 CD\cdot EF$; $EF = \tfrac13 AK$ / Ta-lét; $AK = CH$ / $HCKA$ hình chữ nhật. Đáy: dữ kiện. |
 | 44 | Nhìn vào sơ đồ, đi từ trên xuống giúp ta tìm ra hướng giải, còn đi từ dưới lên là cách ta trình bày. [nghi:2.5] | Vệt sáng chạy theo mũi tên từ dữ kiện lên. |
 | 45 | Bây giờ ta trình bày từ dưới lên. Xét tam giác o bê a vuông tại bê, a bê bình phương bằng o a bình phương trừ o bê bình phương, bằng tám rờ bình phương, nên a bê bằng hai rờ căn hai. | $AB^2 = OA^2 - OB^2 = 8R^2 \Rightarrow AB = 2\sqrt2R$ |
-| 46 | Theo hệ thức lượng, o bê bình phương bằng o hát nhân o a, nên o hát bằng rờ trên ba. | $OB^2 = OH\cdot OA \Rightarrow OH = \dfrac R3$ |
-| 47 | Và bê hát nhân o a bằng o bê nhân a bê, nên bê hát bằng hai rờ căn hai trên ba. | $BH\cdot OA = OB\cdot AB \Rightarrow BH = \dfrac{2\sqrt2R}{3}$ |
+| 46 | Xét tam giác o hát bê và tam giác o bê a có góc o chung, góc o hát bê bằng góc o bê a bằng chín mươi độ, nên hai tam giác đồng dạng. | $\triangle OHB \backsim \triangle OBA$ (g.g); góc O vàng, góc H, B ngọc |
+| 47 | Suy ra o hát trên o bê bằng bê hát trên a bê bằng o bê trên o a, nên o hát bằng rờ trên ba, và bê hát bằng hai rờ căn hai trên ba. | $\Rightarrow \dfrac{OH}{OB} = \dfrac{BH}{AB} = \dfrac{OB}{OA}$ / $\Rightarrow OH = \dfrac{OB^2}{OA} = \dfrac R3$ / $BH = \dfrac{OB\cdot AB}{OA} = \dfrac{2\sqrt2R}{3}$ |
 | 48 | Hát là trung điểm của bê xê, nên bê xê bằng hai lần bê hát, bằng bốn rờ căn hai trên ba. | $BC = 2BH = \dfrac{4\sqrt2R}{3}$ |
 | 49 | O hát là đường trung bình của tam giác bê xê đê, nên xê đê bằng hai lần o hát, bằng hai rờ trên ba. | $CD = 2OH = \dfrac{2R}{3}$ |
 | 50 | Vậy chu vi tam giác bê xê đê bằng hai rờ cộng bốn rờ căn hai trên ba cộng hai rờ trên ba, bằng tám cộng bốn căn hai, tất cả nhân rờ, trên ba. [nghi:2.5] | Vậy $P_{BCD} = \dfrac{(8+4\sqrt2)R}{3}$ (khung vàng) |
 | 51 | Xét tam giác a bê đê vuông tại bê, a đê bình phương bằng a bê bình phương cộng bê đê bình phương, bằng mười hai rờ bình phương, nên a đê bằng hai rờ căn ba. | $AD^2 = AB^2 + BD^2 = 12R^2 \Rightarrow AD = 2\sqrt3R$ |
 | 52 | Theo câu bê, a e bằng a bê bình phương chia a đê, bằng bốn rờ căn ba trên ba, suy ra e đê bằng a đê trừ a e, bằng hai rờ căn ba trên ba. | $AE = \dfrac{AB^2}{AD} = \dfrac{4\sqrt3R}{3} \Rightarrow ED = \dfrac{2\sqrt3R}{3}$ |
-| 53 | Lại có bê e nhân a đê bằng a bê nhân bê đê, nên bê e bằng hai rờ căn sáu trên ba. | $BE\cdot AD = AB\cdot BD \Rightarrow BE = \dfrac{2\sqrt6R}{3}$ |
+| 53 | Từ tam giác a e bê đồng dạng với tam giác a bê đê ở câu bê, ta có bê e trên bê đê bằng a bê trên a đê, nên bê e bằng hai rờ căn sáu trên ba. | $\triangle AEB \backsim \triangle ABD \Rightarrow \dfrac{BE}{BD} = \dfrac{AB}{AD}$ / $\Rightarrow BE = \dfrac{AB\cdot BD}{AD} = \dfrac{2\sqrt6R}{3}$ |
 | 54 | Diện tích tam giác bê e đê bằng một phần hai bê e nhân e đê, bằng hai rờ bình phương căn hai trên ba. | $S_{BED} = \tfrac12 BE\cdot ED = \dfrac{2\sqrt2R^2}{3}$ |
 | 55 | Kẻ e ép và a ca cùng vuông góc với đường thẳng xê đê, ép và ca thuộc xê đê. | Kẻ $EF\perp CD$, $AK\perp CD$ ($F, K\in CD$). GIỮ HÌNH BAN ĐẦU (thầy 2026-12-16), nét không dùng (đường tròn, AB, AC, BD, BE, EC, B) MỜ đi tới hết câu 59; kéo dài DC tới K, EF, AK đứt nét, ô vuông F, K |
 | 56 | Tứ giác hát xê ca a có ba góc vuông nên là hình chữ nhật, suy ra a ca bằng xê hát, bằng hai rờ căn hai trên ba. | $HCKA$ là hình chữ nhật $\Rightarrow AK = CH = \dfrac{2\sqrt2R}{3}$; HCKA tô mờ, ba ô vuông lần lượt |
