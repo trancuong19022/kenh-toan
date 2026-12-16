@@ -171,7 +171,10 @@ Phong cách (ghi đè nền/tiêu đề của skill; vẫn giữ Tex vietnam, la
   (…⊥…)) → "⇒ △… ∽ △… (g.g)" → tỉ số. Không gộp hai yếu tố chung một dòng, không bỏ bước liệt kê.
 - Sơ đồ tư duy câu c có NHIỀU NHÁNH (vd chu vi + diện tích): MỖI NHÁNH MỘT TRANG (thầy 2026-12-16: hai nhánh chung một
   trang chữ quá nhỏ), chữ nút cỡ ~30, lý do ngắn; nhánh sau ghi rõ đại lượng lấy từ nhánh trước trong khung dữ kiện.
-  Nhãn điểm nằm giữa nhiều nét (vd H giao OA, BC): đặt hướng CỐ ĐỊNH vào góc trống (dat_nhan), kiểm lại trên ảnh ghép.
+- NHÃN ĐIỂM KHÔNG ĐƯỢC CHẠM NÉT (thầy 2026-12-16, rất quan trọng): cuối hàm dựng hình gọi hinh_phang.dat_nhan_toi_uu(điểm,
+  ĐỦ MỌI NÉT có thể hiện ở giai đoạn đó — đoạn, đường tròn, nét đứt, ô vuông góc, vạch bằng); giai đoạn khác nét (câu a có (I),
+  câu c có đường phụ) thì dựng hình riêng với bộ nét riêng. Trước khi dựng: chạy kiem_nhan (vd kiem_nhan_002.py) phải
+  0 lỗi, rồi soát lại trên ảnh ghép. KHÔNG đặt hướng nhãn bằng tay, không dùng nhan_tranh với danh sách nét thiếu.
 - MỌI câu c (thầy chốt 2026-12-14): vẽ đủ hình trước (cả đường phụ) → SƠ ĐỒ TƯ DUY phân tích ngược từ điều cần tìm về dữ kiện
   (dựng từng tầng, mũi tên hướng LÊN, không khoanh, không ngoặc) → rồi mới giải (đi theo sơ đồ từ dưới lên).
 - TOÀN BỘ bài lớp 9 (thầy chốt 2026-12-10): video chính KHỔ NGANG 1920×1080 (bố cục ngang như 3D: đề trên, lời giải trái,

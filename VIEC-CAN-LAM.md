@@ -88,6 +88,9 @@ Bản cũ (trước khi làm lại từ đầu): VIEC-CAN-LAM-cu-2026-12-10.md �
   → dựng -ql có tiếng: nhap-canh3.mp4 (52 s), nhap-canh4.mp4 (184 s) + ảnh ghép — CHỜ THẦY DUYỆT NHỊP Cảnh 3, 4.
   Thầy sửa (2026-12-16): đồng dạng câu 27, 46 mỗi yếu tố một dòng; sơ đồ câu c tách 2 TRANG (chu vi 38–40, diện tích
   41–44, chữ cỡ 30); nhãn H đặt cố định góc trên-phải. Dựng lại -ql → nhap-canh3.mp4, nhap-canh4.mp4 — CHỜ DUYỆT.
+  Thầy (2026-12-16) "điểm không bị đè lên các đoạn": thư viện hinh_phang.dat_nhan_toi_uu + kiem_nhan (né đủ nét, chấm, nhãn;
+  nhãn phải rõ của điểm mình); hinh(..., nhan_cho="a"|"b"|"c") bộ nét theo giai đoạn; ô vuông H chuyển sang góc OHB;
+  kiem_nhan_002.py: 0 lỗi cả 5 biến thể hình. Dựng lại -ql 4 cảnh (nhap-canh1–4.mp4, anh-ghep-canh1–4.png) — CHỜ DUYỆT.
 
 ## Việc tiếp theo
 (trống)

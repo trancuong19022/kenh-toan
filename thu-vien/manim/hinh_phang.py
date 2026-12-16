@@ -176,6 +176,115 @@ def huong_nhan_trong(p, net, rong, cao, khe=0.12, xa_min=XA_NHAN2):
     return tot[1], tot_xa
 
 
+def _mau_net(vat, buoc=0.03):
+    """Lấy mẫu điểm DỌC ĐÚNG đường vẽ của mọi vật (đoạn, đường tròn, nét đứt, ô vuông góc, cung, vạch…), mỗi ~buoc."""
+    from manim.utils.bezier import bezier
+    pts = []
+    for m in vat:
+        for sm in m.family_members_with_points():
+            P = sm.points
+            for i in range(0, len(P) - 3, 4):
+                q = P[i:i + 4]
+                dai = np.linalg.norm(q[3] - q[0]) + 1e-9
+                n = max(2, int(dai / buoc) + 1)
+                f = bezier(q)
+                pts.extend(f(t) for t in np.linspace(0, 1, n))
+    return np.array(pts)[:, :2] if pts else np.zeros((0, 2))
+
+
+def _kc_hop(c, nua, pts):
+    """Khoảng cách nhỏ nhất từ các điểm pts (N×2) tới hình chữ nhật tâm c, nửa kích thước nua (0 = chạm/chồng)."""
+    if len(pts) == 0:
+        return 9.0
+    d = np.maximum(np.abs(pts - c[:2]) - nua, 0.0)
+    return float(np.sqrt((d ** 2).sum(axis=1)).min())
+
+
+def _kc_hai_hop(c1, n1, c2, n2):
+    d = np.maximum(np.abs(c1[:2] - c2[:2]) - (n1 + n2), 0.0)
+    return float(np.sqrt((d ** 2).sum()))
+
+
+def dat_nhan_toi_uu(diem, vat, khe=0.1, xa_min=XA_NHAN2, so_huong=96):
+    """Đặt nhãn MỌI điểm cho không chạm nét nào (thầy 2026-12-16: "điểm không bị đè lên các đoạn").
+    diem: list Diem; vat: list nét (Line, Circle, DashedVMobject, goc_vuong, cung, vạch…) — truyền ĐỦ mọi nét có thể hiện.
+    Né thêm chấm của điểm khác và nhãn đã đặt. Điểm bị vây kín nhất đặt trước. Mỗi nhãn: vị trí GẦN điểm nhất có khoảng hở
+    ≥ khe tới mọi thứ; không có thì vị trí hở lớn nhất. Trả list (tên, khoảng hở) để kiểm."""
+    pts = _mau_net(vat)
+    co = [d for d in diem if len(d.nhan)]
+    cham = {id(d): (d.p[:2], getattr(d.cham, "width", 0.09) / 2) for d in diem}
+    huong = [np.array([np.cos(g), np.sin(g), 0.0]) for g in np.linspace(0, 2 * PI, so_huong, endpoint=False)]
+    muc_xa = [xa_min + x for x in (0.0, 0.03, 0.06, 0.1, 0.14, 0.19, 0.25, 0.32, 0.4, 0.5, 0.6)]
+
+    def ung_vien(d, da_dat):
+        nua = np.array([d.nhan.width / 2, d.nhan.height / 2])
+        kq = []
+        for xa in muc_xa:
+            for h in huong:
+                c = d.p + h * xa
+                g = _kc_hop(c, nua, pts)
+                for d2 in diem:
+                    if d2 is not d:
+                        p2, r2 = cham[id(d2)]
+                        g = min(g, _kc_hop(c, nua, p2[None, :]) - r2)
+                for c2, n2 in da_dat:
+                    g = min(g, _kc_hai_hop(c, nua, c2, n2))
+                kq.append((g, xa, c, _ro_cua(c, nua, d)))
+        return kq, nua
+
+    def _ro_cua(c, nua, d):
+        """Nhãn phải RÕ LÀ CỦA điểm d: khung nhãn gần d hơn hẳn mọi điểm khác (≥ 1,3 lần) — không chạy sang chỗ điểm khác."""
+        mine = _kc_hop(c, nua, d.p[None, :2])
+        khac = min([_kc_hop(c, nua, d2.p[None, :2]) for d2 in diem if d2 is not d] + [9.0])
+        return khac >= 1.3 * mine + 0.04
+
+    # thứ tự: điểm ít chỗ trống nhất (đếm vị trí đạt khe khi chưa có nhãn nào) đặt trước
+    def so_cho(d):
+        kq, _ = ung_vien(d, [])
+        return sum(1 for g, _, _, ro in kq if g >= khe and ro)
+
+    da_dat, bao_cao = [], []
+    for d in sorted(co, key=so_cho):
+        kq, nua = ung_vien(d, da_dat)
+        ro = [x for x in kq if x[3]] or kq
+        # bậc 1: hở ≥ khe, gần nhất · bậc 2: hở ≥ 0,6·khe (vẫn không chạm), gần nhất · bậc 3: hở lớn nhất (vẫn rõ của điểm)
+        for nguong in (khe, 0.6 * khe):
+            dat = [x for x in ro if x[0] >= nguong]
+            if dat:
+                g, xa, c, _ = min(dat, key=lambda x: (x[1], -x[0]))
+                break
+        else:
+            g, xa, c, _ = max(ro, key=lambda x: x[0] - 0.1 * x[1])
+        d.nhan.move_to(c)
+        da_dat.append((c, nua))
+        bao_cao.append((getattr(d, "ten", "?"), round(g, 3)))
+    return bao_cao
+
+
+def kiem_nhan(diem, vat, khe=0.08):
+    """In nhãn nào chạm/sát (< khe) nét, chấm điểm khác hoặc nhãn khác. Trả số lỗi."""
+    pts = _mau_net(vat)
+    co = [d for d in diem if len(d.nhan)]
+    loi = 0
+    for d in co:
+        c, nua = d.nhan.get_center(), np.array([d.nhan.width / 2, d.nhan.height / 2])
+        g = _kc_hop(c, nua, pts)
+        for d2 in diem:
+            if d2 is not d:
+                g = min(g, _kc_hop(c, nua, d2.p[None, :2]) - getattr(d2.cham, "width", 0.09) / 2)
+                if len(d2.nhan):
+                    g = min(g, _kc_hai_hop(c, nua, d2.nhan.get_center(), np.array([d2.nhan.width / 2, d2.nhan.height / 2])))
+        if g < khe:
+            loi += 1
+            print(f"[kiem_nhan] nhãn {getattr(d, 'ten', '?')} hở {g:.3f} < {khe}")
+        mine = _kc_hop(c, nua, d.p[None, :2])
+        for d2 in diem:
+            if d2 is not d and _kc_hop(c, nua, d2.p[None, :2]) < 1.3 * mine + 0.04:
+                loi += 1
+                print(f"[kiem_nhan] nhãn {getattr(d, 'ten', '?')} gần điểm {getattr(d2, 'ten', '?')} quá (dễ nhầm)")
+    return loi
+
+
 # ---------- Nét ----------
 def doan(A, B, net=NET2, mau=TRANG, khuat=False):
     """Đoạn thẳng AB (A, B: Diem hoặc tọa độ). khuat=True → nét đứt mảnh."""

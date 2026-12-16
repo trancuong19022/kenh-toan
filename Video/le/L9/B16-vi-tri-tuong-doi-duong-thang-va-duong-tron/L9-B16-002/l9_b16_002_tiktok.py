@@ -58,7 +58,7 @@ def diem(pO, r, k=K_OA):
     return dict(O=pO, A=pA, B=pB, C=pC, H=pH, D=pD, E=pE, I=(pO + pA) / 2)
 
 
-def hinh(pO=P_O, r=R_):
+def hinh(pO=P_O, r=R_, nhan_cho="ab"):
     P = diem(pO, r)
     pO, pA, pB, pC, pH, pD, pE, pI = (P[c] for c in "OABCHDEI")
     rI = K_OA * r / 2
@@ -75,25 +75,20 @@ def hinh(pO=P_O, r=R_):
         h[t] = doan(h[t[0]], h[t[1]])
     h["vuong_B"] = goc_vuong(h["B"], h["O"], h["A"], a=A_VUONG)
     h["vuong_C"] = goc_vuong(h["C"], h["O"], h["A"], a=A_VUONG)
-    h["vuong_H"] = goc_vuong(h["H"], h["A"], h["B"], a=A_VUONG)
+    h["vuong_H"] = goc_vuong(h["H"], h["O"], h["B"], a=A_VUONG)          # góc OHB (thầy 2026-12-16: chừa góc BHA cho nhãn H)
     h["vuong_E"] = goc_vuong(h["E"], h["B"], h["D"], a=A_VUONG)          # ∠BED = 90° (câu b)
     h["vuong_BCD"] = goc_vuong(h["C"], h["B"], h["D"], a=A_VUONG)        # ∠BCD = 90° (câu b)
     # câu a
     h["BI"], h["CI"] = doan(h["B"], pI), doan(h["C"], pI)
     h["IO"], h["IA"] = doan(pI, h["O"]), doan(pI, h["A"])
     h["(I)"] = duong_tron(pI, rI)
-    h["I"] = Diem("I", pI, DOWN).nhan_tranh(h["OA"], h["BI"], h["CI"], h["(O)"], h["(I)"], h["BC"])
+    h["I"] = Diem("I", pI, DOWN)
     h["(I)dut"] = DashedVMobject(duong_tron(pI, rI), num_dashes=80).set_z_index(h["(O)"].z_index)
     h["vach_OI"] = VGroup(vach_bang(pO, pI, OUT, 1), vach_bang(pI, pA, OUT, 1))
     h["vach_AB"] = VGroup(vach_bang(pA, pB, OUT, 2), vach_bang(pA, pC, OUT, 2))
     h["vach_OB"] = VGroup(vach_bang(pO, pB, OUT, 3), vach_bang(pO, pC, OUT, 3))
     h["vach_BH"] = VGroup(vach_bang(pB, pH, OUT, 1), vach_bang(pH, pC, OUT, 1))
     h["vach_OD"] = VGroup(vach_bang(pB, pO, OUT, 2), vach_bang(pO, pD, OUT, 2))
-    nets = [h[k] for k in ["OA", "BC", "BD", "AD", "CD", "BE", "EC", "(O)", "vuong_H", "BI", "CI"]]
-    for p in "HOE":
-        h[p].nhan_tranh(*nets)
-    # thầy 2026-12-16: nhãn H đè OB, sát O → đặt CỐ ĐỊNH góc trên-phải của H (giữa BC và OA, trên ô vuông góc H)
-    h["H"].dat_nhan(UR, xa=0.34 * r / R_ + 0.04)
     h["tgB"] = HinhSang(h["O"], h["B"], h["A"], canh=[h["OB"], h["AB"], h["OA"]], to=0.42)
     h["tgC"] = HinhSang(h["O"], h["C"], h["A"], canh=[h["OC"], h["AC"], h["OA"]], to=0.42)
     h["tgABD"] = HinhSang(h["A"], h["B"], h["D"], canh=[h["AB"], h["BD"], h["AD"]], to=0.42)
@@ -128,6 +123,27 @@ def hinh(pO=P_O, r=R_):
     h["gocOBA"] = GocSang(h["O"], h["B"], h["A"])
     h["gocBED"] = GocSang(h["B"], h["E"], h["D"])
     h["gocBCD"] = GocSang(h["B"], h["C"], h["D"])
+    # ---- NHÃN ĐIỂM không chạm nét nào (thầy 2026-12-16): đặt một lượt bằng dat_nhan_toi_uu, né ĐỦ mọi nét của giai đoạn
+    #      nhan_cho="ab" (Cảnh 1–3: có (I), BI, CI, vạch) | "c" (Cảnh 4: có EC, EF, AK, CK, ô vuông F, K, C, H)
+    #      đúng nét của TỪNG giai đoạn: "a" Cảnh 1–2 (có (I), BI, CI; chưa có BE) | "b" Cảnh 3 (có BE, ô vuông E, C)
+    #      | "c" Cảnh 4 (có BE, EC, EF, AK, CK, ô vuông F, K, C, H)
+    chung = ["(O)", "AB", "AC", "OB", "OC", "OA", "BC", "BD", "AD", "CD", "vuong_B", "vuong_C", "vuong_H"]
+    if nhan_cho == "c":
+        net_ = chung + ["BE", "EC", "vuong_E", "vuong_BCD", "CK", "EF", "AK", "HA", "vuong_F", "vuong_K", "vuong_HCK",
+                        "vuong_AHC", "vach_BH", "vach_OD"]
+        ds = "OABCHDEFK"
+    elif nhan_cho == "b":
+        net_ = chung + ["BE", "vuong_E", "vuong_BCD"]
+        ds = "OABCHDE"
+    else:
+        net_ = chung + ["BI", "CI", "(I)dut", "vach_OI", "vach_AB", "vach_OB"]
+        ds = "OABCHDEI"
+    h["_net_nhan"] = [h[k] for k in net_]
+    h["_diem_nhan"] = [h[c] for c in ds]
+    if r < R_:                                       # hình nhỏ (sơ đồ): chữ nhãn thu theo tỉ lệ hình, không chật hơn hình to
+        for d_ in h["_diem_nhan"]:
+            d_.nhan.scale(r / R_)
+    h["_bao_cao_nhan"] = dat_nhan_toi_uu(h["_diem_nhan"], h["_net_nhan"], khe=0.1 * min(1.0, r / R_ + 0.2))
     return h
 
 
@@ -395,7 +411,7 @@ class Canh3(Scene):
         khung[2].become(ten_xuong_day(khung).target_mobject)
         _, _, YG0, YG1 = vung_giai()
         dich = np.array([0.0, YG1 - (Y_TRON_I_TREN + 0.05), 0.0])
-        h = hinh(P_O + dich)
+        h = hinh(P_O + dich, nhan_cho="b")
         O, A, B, C, H, D, E = (h[k] for k in "OABCHDE")
         AB, AC, OB, OC, OA, BC, BD, AD, CD, BE, AE = (h[k] for k in ["AB", "AC", "OB", "OC", "OA", "BC", "BD", "AD", "CD", "BE", "AE"])
         # ---- trạng thái cuối Cảnh 2
@@ -578,20 +594,17 @@ class Canh4(Scene):
         khung[2].become(ten_xuong_day(khung).target_mobject)
         _, _, YG0, YG1 = vung_giai()
         dich3 = np.array([0.0, YG1 - (Y_TRON_I_TREN + 0.05), 0.0])
-        h3 = hinh(P_O + dich3)
+        h3 = hinh(P_O + dich3, nhan_cho="b")
         # câu c: không cần (I) → hình dời lên sát trên, thêm chỗ chữ
         bh = R_ * np.sqrt(1 - 1 / K_OA ** 2)
         o4 = np.array([P_O[0], YG1 - 0.45 - bh, 0.0])
-        h = hinh(o4)
-        for p in "EC":                                   # H giữ chỗ cố định (hinh), không cho tự né lại
-            h[p].nhan_tranh(*[h[k] for k in ["OA", "BC", "CD", "CK", "AD", "EF", "AK", "BE", "EC", "vuong_F", "vuong_AHC",
-                                              "vuong_H", "vuong_E", "(O)"]])
+        h = hinh(o4, nhan_cho="c")
         y_dau = o4[1] - bh - 0.55
         # hình NHỎ lúc dựng sơ đồ
         R_S = 1.0
         bh_s = R_S * np.sqrt(1 - 1 / K_OA ** 2)
         o_s = np.array([(X0 + X1) / 2 - R_S - 0.15, YG1 - 0.38 - bh_s, 0.0])
-        hs = hinh(o_s, R_S)
+        hs = hinh(o_s, R_S, nhan_cho="c")
         y_sd = o_s[1] - bh_s - 0.45
         # ---- trạng thái cuối Cảnh 3
         s.add(*[h3[k] for k in VIS3])
