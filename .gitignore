@@ -7,6 +7,9 @@
 *.mp4
 *.mov
 mau/
+# NGOẠI LỆ (thầy 2026-12-16): clip NHÁP -ql (270×480, vài MB) được đưa lên git để duyệt ở máy khác.
+# Chỉ file đặt tên nhap*.mp4 trong thư mục video; thành phẩm -qh (xuat\*.mp4, ~40 MB) vẫn KHÔNG đưa lên.
+!nhap*.mp4
 
 # Bộ cài, rác Python, file tạm
 *.exe

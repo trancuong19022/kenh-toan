@@ -1,7 +1,9 @@
 # Khu kênh video Toán
 Mỗi session: `git pull` rồi đọc VIEC-CAN-LAM.md trước tiên; 'chốt' = cập nhật file đó (việc dở → 'Đang làm' đủ để máy kia làm tiếp; xong → 'Đã xong')
 rồi `git add -A` → commit (message tiếng Việt, ngắn) → `git push`. Repo: github.com/trancuong19022/kenh-toan (private, nhánh main).
-.gitignore bỏ .env, *.mp4, mau\, *.exe — mỗi máy tự chép .env và mau\. Không sửa cùng một file trên hai máy cùng lúc; pull báo xung đột → dừng, hỏi tôi.
+.gitignore bỏ .env, *.mp4, mau\, *.exe — mỗi máy tự chép .env và mau\. NGOẠI LỆ (thầy 2026-12-16): clip nháp -ql
+chép vào thư mục video với tên nhap-….mp4 (vd nhap-tiktok-canh4.mp4, nhap-ca-bai.mp4) ĐƯỢC đưa lên git cùng ảnh ghép, mỗi lần
+dựng nháp xong là commit + push luôn để thầy duyệt ở máy khác; thành phẩm -qh (xuat\) vẫn không đưa lên. Không sửa cùng một file trên hai máy cùng lúc; pull báo xung đột → dừng, hỏi tôi.
 
 ## Chung
 - Video dọc 1080×1920 (trừ kiểu khong-gian-ngang, xem mục 3D), 60 fps cả chuỗi: thành phẩm luôn -qh; -ql (15 fps) chỉ dựng câm/kiểm, không xuất ra xuat\. Toán cấp 2–3, tiếng Việt.
