@@ -4,7 +4,7 @@ Mục lục (câu đọc → am-thanh\loi-doc.txt; kịch bản: kich-ban.md, th
   Canh2  câu a (trung tuyến ứng cạnh huyền)   06–22
   Canh3  câu b (góc nội tiếp chắn nửa đ.tròn) 23–33
   Canh4  câu c (vẽ hình → thử làm → hướng ý tưởng → sơ đồ 2 nhánh, đọc chậm → giải)  34–60
-         (sửa 2026-12-16: S△CED = ½·CD·EF, EF = ⅓AK theo Ta-lét, AK = CH vì HCKA hình chữ nhật; hình phóng to lúc tính)
+         (sửa 2026-12-16: S△CED = ½·CD·EF, EF = ⅓AK theo Ta-lét, AK = CH vì HCKA hình chữ nhật; kẻ trên hình ban đầu)
 Lệnh (trong thư mục này qua junction ngắn, R = ..\..\..\..\..\render.ps1):  R l9_b16_002_tiktok.py -ql -canh 1
 Dùng lại hàm chung của L9-B16-001 (doc_t, toi, dong, Trang, nut, mui) — import CHỌN TÊN, không kéo các cảnh của bài kia.
 """
@@ -562,6 +562,9 @@ class Canh4(Scene):
         bh = R_ * np.sqrt(1 - 1 / K_OA ** 2)
         o4 = np.array([P_O[0], YG1 - 0.45 - bh, 0.0])
         h = hinh(o4)
+        for p in "ECH":
+            h[p].nhan_tranh(*[h[k] for k in ["OA", "BC", "CD", "CK", "AD", "EF", "AK", "BE", "EC", "vuong_F", "vuong_AHC",
+                                              "vuong_H", "vuong_E", "(O)"]])
         y_dau = o4[1] - bh - 0.55
         # hình NHỎ lúc dựng sơ đồ
         R_S = 1.0
@@ -766,23 +769,22 @@ class Canh4(Scene):
         doc_t(s, 54,
               (None, lambda: toi(s, tBED) + trang.them(dong(r"$S_{BED} = \tfrac12 BE\cdot ED = \dfrac{2\sqrt2R^2}{3}$")), 0.7),
               ("bê e nhân", lambda: toi(s, tBED, BE, ED), 0.35))
-        # ---- 55–59: PHÓNG TO dải O–A–K–D (ẩn đường tròn, B và nét không dùng), đáy CD giữ nguyên chỗ
-        R5 = 1.5
-        o5 = np.array([X0 + 0.05 + R5 / K_OA, o4[1] - bh + R5 * np.sqrt(1 - 1 / K_OA ** 2), 0.0])
-        h5 = hinh(o5, R5)
-        for p in "ECH":
-            h5[p].nhan_tranh(*[h5[k] for k in ["OA", "HC", "CD", "CK", "AD", "EF", "AK", "vuong_F", "vuong_AHC"]])
-        CHUNG = ["OA", "CD", "AD", "O", "A", "H", "C", "D", "E"]
-        AN = [k for k in VIS4 if k not in CHUNG]
-        THEM5 = ["HC", "CK", "EF", "AK", "F", "K", "vuong_F", "vuong_K", "vuong_AHC", "vuong_HCK"]
+        # ---- 55–59: kẻ hai đường cao NGAY TRÊN HÌNH BAN ĐẦU (thầy 2026-12-16: không phóng to)
+        h5 = h
+        MO = ["(O)", "AB", "AC", "OB", "OC", "BD", "BE", "EC", "B", "vuong_B", "vuong_C", "vuong_H", "vuong_BCD", "vuong_E"]
+
+        def lam_mo():                               # nét không dùng mờ đi (giữ nguyên hình, chỉ bớt rối)
+            for k in MO:
+                h[k].save_state()
+            return [h[k].animate.fade(0.75) for k in MO]
+        THEM5 = ["CK", "EF", "AK", "F", "K", "vuong_F", "vuong_K", "vuong_AHC", "vuong_HCK"]
         EF5, AK5, CK5, HC5, CD5, ED5, AD5 = (h5[k] for k in ["EF", "AK", "CK", "HC", "CD", "ED", "AD"])
         tCED5, tDAK5, hcn5 = (h5["tgCED"], "ngoc"), (h5["tgDAK"], "vang"), (h5["hcn"], "ngoc")
         # 55 "Kẻ e ép và a ca cùng vuông góc với đường thẳng xê đê, ép và ca thuộc xê đê."
         doc_t(s, 55,
               (None, lambda: toi(s), 0.3),          # tắt sáng TRƯỚC khi đổi hình (tat chạy cùng doi sẽ vẽ lại chấm hình cũ)
-              (None, lambda: trang.lat(giu=[d_AD, d_ED]) + [FadeOut(h[k]) for k in AN + ["vach_BH", "vach_OD"]]
-               + doi(h, h5, CHUNG) + [FadeIn(HC5)], 1.0),
-              (None, lambda: chot(h5, CHUNG) + trang.them(dong(r"Kẻ $EF\perp CD$, $AK\perp CD$ ($F, K\in CD$)")), 0.7),
+              (None, lambda: trang.lat(giu=[d_AD, d_ED]) + [FadeOut(h["vach_BH"]), FadeOut(h["vach_OD"])] + lam_mo(), 0.8),
+              (None, lambda: trang.them(dong(r"Kẻ $EF\perp CD$, $AK\perp CD$ ($F, K\in CD$)")), 0.7),
               ("kẻ e ép", lambda: toi(s, EF5, ve=[CK5, EF5, h5["vuong_F"]], ra=[h5["F"]]), 0.8),
               ("và a ca", lambda: toi(s, EF5, AK5, ve=[AK5, h5["vuong_K"]], ra=[h5["K"]]), 0.7),
               ("đường thẳng xê đê", lambda: toi(s, EF5, AK5, (CD5, "vang"), (CK5, "vang")), 0.4))
@@ -810,8 +812,8 @@ class Canh4(Scene):
         # 60 "Vậy diện tích tứ giác e bê xê đê bằng hai mươi rờ bình phương căn hai trên hai mươi bảy."  (hình về cỡ thường)
         doc_t(s, 60,
               (None, lambda: toi(s), 0.3),
-              (None, lambda: [FadeOut(h5[k]) for k in THEM5] + doi(h5, h, CHUNG) + [FadeIn(h[k]) for k in AN], 1.0),
-              (None, lambda: chot(h, CHUNG) + toi(s, (h["tuGiac"], "vang")) + trang.them(
+              (None, lambda: [FadeOut(h[k]) for k in THEM5] + [Restore(h[k]) for k in MO], 0.8),
+              (None, lambda: toi(s, (h["tuGiac"], "vang")) + trang.them(
                   dong(r"Vậy $S_{EBCD} = S_{BED} + S_{CED} = \dfrac{20\sqrt2R^2}{27}$.", khung=True)), 0.8),
               (None, lambda: [], 0.8),
               (None, lambda: toi(s), 0.5))
