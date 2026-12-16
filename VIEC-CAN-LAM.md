@@ -86,6 +86,8 @@ Bản cũ (trước khi làm lại từ đầu): VIEC-CAN-LAM-cu-2026-12-10.md �
   Lật trang chủ động ở 27 (giữ BE ⊥ AD, AB ⊥ BD) và 48 (giữ OH, BH). Nháp câm mới: nhap-canh3.mp4, nhap-canh4.mp4 + ảnh ghép.
   2026-12-16 (máy No folder): ĐÃ tạo giọng 16 câu đó (40, 42, 43 tốc độ 0.85) + kiem_giong (đủ chữ, moc_tu.json cập nhật)
   → dựng -ql có tiếng: nhap-canh3.mp4 (52 s), nhap-canh4.mp4 (184 s) + ảnh ghép — CHỜ THẦY DUYỆT NHỊP Cảnh 3, 4.
+  Thầy sửa (2026-12-16): đồng dạng câu 27, 46 mỗi yếu tố một dòng; sơ đồ câu c tách 2 TRANG (chu vi 38–40, diện tích
+  41–44, chữ cỡ 30); nhãn H đặt cố định góc trên-phải. Dựng lại -ql → nhap-canh3.mp4, nhap-canh4.mp4 — CHỜ DUYỆT.
 
 ## Việc tiếp theo
 (trống)

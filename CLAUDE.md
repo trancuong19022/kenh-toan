@@ -167,6 +167,11 @@ Phong cách (ghi đè nền/tiêu đề của skill; vẫn giữ Tex vietnam, la
 - Lớp 9: HS CHƯA HỌC HỆ THỨC LƯỢNG trong tam giác vuông (thầy chốt 2026-12-16) → không dùng AB² = AE·AD, BH·OA = OB·AB… như
   có sẵn; chứng minh hai tam giác đồng dạng (g.g: góc chung + góc vuông) → tỉ số → suy ra đẳng thức. Xét đồng dạng: chỉ sáng
   CẶP GÓC (góc chung vàng, góc vuông ngọc), không tô hai tam giác. Pythagore vẫn dùng bình thường.
+  Trình bày đồng dạng (thầy 2026-12-16): "Xét △… và △… có:" → MỖI YẾU TỐ MỘT DÒNG kèm lý do (góc chung / góc = góc = 90°
+  (…⊥…)) → "⇒ △… ∽ △… (g.g)" → tỉ số. Không gộp hai yếu tố chung một dòng, không bỏ bước liệt kê.
+- Sơ đồ tư duy câu c có NHIỀU NHÁNH (vd chu vi + diện tích): MỖI NHÁNH MỘT TRANG (thầy 2026-12-16: hai nhánh chung một
+  trang chữ quá nhỏ), chữ nút cỡ ~30, lý do ngắn; nhánh sau ghi rõ đại lượng lấy từ nhánh trước trong khung dữ kiện.
+  Nhãn điểm nằm giữa nhiều nét (vd H giao OA, BC): đặt hướng CỐ ĐỊNH vào góc trống (dat_nhan), kiểm lại trên ảnh ghép.
 - MỌI câu c (thầy chốt 2026-12-14): vẽ đủ hình trước (cả đường phụ) → SƠ ĐỒ TƯ DUY phân tích ngược từ điều cần tìm về dữ kiện
   (dựng từng tầng, mũi tên hướng LÊN, không khoanh, không ngoặc) → rồi mới giải (đi theo sơ đồ từ dưới lên).
 - TOÀN BỘ bài lớp 9 (thầy chốt 2026-12-10): video chính KHỔ NGANG 1920×1080 (bố cục ngang như 3D: đề trên, lời giải trái,
