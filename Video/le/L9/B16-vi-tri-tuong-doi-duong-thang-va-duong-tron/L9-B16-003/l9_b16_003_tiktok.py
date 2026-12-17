@@ -87,6 +87,11 @@ def hinh(pO=P_O, r=R_):
     h["vach_I"] = VGroup(vach_bang(P["C"], P["I"], OUT, 3), vach_bang(P["I"], P["D"], OUT, 3))
     # góc
     h["gocAOC"] = GocSang(A, O, C, r=0.42)
+    h["gocIOD"] = GocSang(I, O, D, r=0.5)
+    h["gocIDO"] = GocSang(I, D, O, r=0.5)
+    h["gocODB"] = GocSang(O, D, B, r=0.42, so_cung=2)
+    h["tgIOD"] = HinhSang(I, O, D, canh=[h["OI"], h["OD"], h["ID"]], to=0.35)
+    h["tgOBD"] = HinhSang(O, B, D, canh=[h["OB"], h["BD"], h["OD"]], to=0.35)
     h["gocCOM"] = GocSang(C, O, M, r=0.42)
     h["gocMOD"] = GocSang(M, O, D, r=0.34, so_cung=2)
     h["gocDOB"] = GocSang(D, O, B, r=0.34, so_cung=2)
@@ -190,8 +195,11 @@ def trang_cuoi_b():
             dong(r"Gọi $I$ là trung điểm $CD$. $\triangle COD$ vuông tại $O$ có $OI$ là đường trung tuyến ứng với cạnh huyền"),
             dong(r"$\Rightarrow IO = IC = ID$"),
             dong(r"$\Rightarrow O$ thuộc đường tròn $(I)$ đường kính $CD$"),
-            dong(r"$AC\parallel BD$ (cùng $\perp AB$) $\Rightarrow ACDB$ là hình thang"),
-            dong(r"$OI$ là đường trung bình $\Rightarrow OI\parallel AC \Rightarrow OI\perp AB$"),
+            dong(r"$IO = ID \Rightarrow \triangle IOD$ cân tại $I \Rightarrow \widehat{IOD} = \widehat{IDO}$"),
+            dong(r"Mà $\widehat{IDO} = \widehat{ODB}$ (tính chất hai tiếp tuyến cắt nhau)"),
+            dong(r"$\Rightarrow \widehat{IOD} = \widehat{ODB}$"),
+            dong(r"$\triangle OBD$ vuông tại $B$ $\Rightarrow \widehat{ODB} + \widehat{DOB} = 90^\circ$"),
+            dong(r"$\Rightarrow \widehat{IOD} + \widehat{DOB} = 90^\circ$, hay $\widehat{IOB} = 90^\circ \Rightarrow OI\perp AB$"),
             dong(r"Vậy $AB\perp IO$ tại $O\in(I)$ $\Rightarrow AB$ là tiếp tuyến của đường tròn đường kính $CD$.", khung=True)]
 
 
@@ -457,23 +465,28 @@ class Canh3(Scene):
               ("o thuộc", lambda: toi(s, O), 0.3),
               ("đường tròn tâm i", lambda: toi(s, O, tI, ve=[h["(I)dut"]]), 1.0),
               (None, lambda: toi(s), 0.3))
-        hth = (h["hthang"], "ngoc")
-        # 26
+        gIOD, gIDO, gODB, gDOB = ((h["gocIOD"], "vang"), (h["gocIDO"], "vang"), (h["gocODB"], "vang"),
+                                  (h["gocDOB"], "ngoc"))
+        # 26 "Tam giác i o đê có i o bằng i đê nên cân tại i, suy ra góc i o đê bằng góc i đê o. Mà góc i đê o bằng góc o đê bê,
+        #     theo tính chất hai tiếp tuyến cắt nhau. Do đó góc i o đê bằng góc o đê bê."
         doc_t(s, 26,
-              (None, lambda: trang.them(tb[4]), 0.7),
-              ("a xê và bê đê", lambda: toi(s, (AC, "ngoc"), (BD, "ngoc")), 0.4),
-              ("vuông góc với a bê", lambda: toi(s, (AC, "ngoc"), (BD, "ngoc"), AB, h["vuong_A"], h["vuong_B"]), 0.4),
-              ("tứ giác", lambda: toi(s, hth), 0.4))
-        # 27
+              (None, lambda: toi(s, (h["tgIOD"], "ngoc")) + trang.lat() + trang.them(tb[4]), 0.8),
+              ("góc i o đê", lambda: toi(s, gIOD), 0.4),
+              ("góc i đê o", lambda: toi(s, gIOD, gIDO), 0.4),
+              ("mà góc i đê o", lambda: toi(s, gIDO) + trang.them(tb[5]), 0.6),
+              ("góc o đê bê", lambda: toi(s, gIDO, gODB), 0.4),
+              ("do đó", lambda: toi(s, gIOD, gODB) + trang.them(tb[6]), 0.6))
+        # 27 "Tam giác o bê đê vuông tại bê, nên góc o đê bê cộng góc đê o bê bằng chín mươi độ. Suy ra góc i o đê cộng góc đê o bê
+        #     bằng chín mươi độ, tức là góc i o bê bằng chín mươi độ, o i vuông góc với a bê."
         doc_t(s, 27,
-              (None, lambda: toi(s) + trang.them(tb[5]), 0.7),
-              ("o i nối", lambda: toi(s, (OI, "vang"), O, I), 0.4),
-              ("đường trung bình", lambda: toi(s, (OI, "vang"), hth), 0.4),
-              ("song song với a xê", lambda: toi(s, (OI, "vang"), (AC, "vang")), 0.4),
+              (None, lambda: toi(s, (h["tgOBD"], "ngoc")) + trang.lat() + trang.them(tb[7]), 0.8),
+              ("góc o đê bê cộng", lambda: toi(s, gODB, gDOB), 0.4),
+              ("suy ra", lambda: toi(s, gIOD, gDOB) + trang.them(tb[8]), 0.6),
+              ("góc i o bê", lambda: toi(s, (OI, "vang"), AB), 0.4),
               ("vuông góc với a bê", lambda: toi(s, (OI, "vang"), AB, ve=[h["vuong_OI"]]), 0.5))
         # 28
         doc_t(s, 28,
-              (None, lambda: toi(s) + trang.them(tb[6]), 0.8),
+              (None, lambda: toi(s) + trang.them(tb[9]), 0.8),
               ("a bê vuông", lambda: toi(s, AB, OI), 0.35),
               ("tiếp tuyến của", lambda: toi(s, AB, tI), 0.5),
               (None, lambda: [], 0.6),
@@ -507,16 +520,21 @@ def so_do(loai, tren, day, co=30):
              "BD": nut(("BD", r"= \dfrac{R^2}{AC}"), ly=r"câu b: $AC\cdot BD = R^2$")}
         tang = ["P", "CD", "BD", "DK"]
         dk = r"AC = \dfrac{R\sqrt3}{3},\ AB = 2R"
-    else:
+    elif loai == "dt1":
         n = {"S": nut(("S_{AMB}", r"= \tfrac12 AM\cdot MB"), ly=r"$\widehat{AMB} = 90^\circ$ (góc nội tiếp chắn nửa đường tròn)"),
              "MB": nut(("MB^2", "= AB^2 - AM^2"), ly="Pi-ta-go"),
-             "AM": nut(("AM", "= OA = R"), ly=r"$\triangle AOM$ đều (cân, có góc $60^\circ$)"),
+             "AM": nut(("AM", "= OA = R"), ly=r"$\triangle AOM$ đều (cân, có góc $60^\circ$)")}
+        tang = ["S", "MB", "AM"]
+        dk = None
+    else:
+        n = {"AM": nut(("AM", "= OA = R"), ly=r"$\triangle AOM$ đều (cân, có góc $60^\circ$)"),
              "AOM": nut((r"\widehat{AOM}", r"= 2\widehat{AOC}"), ly=r"$OC$ là tia phân giác"),
              "AOC": nut((r"\tan\widehat{AOC}", r"= \dfrac{AC}{OA}"), ly=r"$\triangle AOC$ vuông tại $A$")}
-        tang = ["S", "MB", "AM", "AOM", "AOC", "DK"]
+        tang = ["AM", "AOM", "AOC", "DK"]
         dk = r"AC = \dfrac{R\sqrt3}{3},\ OA = R"
-    d = MathTex(dk, font_size=co * 0.9, color=WHITE)
-    n["DK"] = VGroup(d, SurroundingRectangle(d, color=VANG_DE, buff=0.1, stroke_width=1.8, corner_radius=0.05))
+    if dk:
+        d = MathTex(dk, font_size=co * 0.9, color=WHITE)
+        n["DK"] = VGroup(d, SurroundingRectangle(d, color=VANG_DE, buff=0.1, stroke_width=1.8, corner_radius=0.05))
     rong = X1 - X0
     cao = [n[a].height for a in tang]
     k = min([1.0] + [rong / n[a].width for a in tang] + [(tren - day - 0.4 * (len(tang) - 1)) / sum(cao)])
@@ -595,10 +613,13 @@ class Canh4(Scene):
         y_sd = P_O2[1] - 0.55
         tieu1 = dong(r"\textbf{Sơ đồ phân tích}", r" — chu vi $ACDB$", nhan=True)
         tieu2 = dong(r"\textbf{Sơ đồ phân tích}", r" — diện tích $\triangle AMB$", nhan=True)
-        for t_ in (tieu1, tieu2):
+        tieu3 = dong(r"\textbf{Sơ đồ phân tích}", r" — tính $AM$", nhan=True)
+        for t_ in (tieu1, tieu2, tieu3):
             t_.align_to([X0, 0, 0], LEFT).align_to([0, y_sd, 0], UP)
         n1, m1, th1 = so_do("chu_vi", tieu1.get_bottom()[1] - 0.25, YG0 + 0.05)
-        n2, m2, th2 = so_do("dien_tich", tieu2.get_bottom()[1] - 0.25, YG0 + 0.05)
+        n2, m2, th2 = so_do("dt1", tieu2.get_bottom()[1] - 0.25, YG0 + 0.05)
+        n3, m3, th3 = so_do("dt2", tieu3.get_bottom()[1] - 0.25, YG0 + 0.05)
+        trang2 = VGroup(tieu2, *n2.values(), *m2.values())
 
         def hn(n, m, *ks, mui_=()):
             return [hien(n[k]) for k in ks] + [GrowArrow(m[x]) for x in mui_]
@@ -627,19 +648,20 @@ class Canh4(Scene):
               ("góc a o mờ", lambda: toi(s, (h["gocAOM"], "vang")), 0.4))
         # 37
         doc_t(s, 37,
-              (None, lambda: toi(s, (h["gocAOM"], "vang")) + hn(n2, m2, "AOM", mui_=["AOM>AM"]), 0.6),
+              (None, lambda: toi(s, (h["gocAOM"], "vang")) + [FadeOut(trang2, shift=UP * 0.3)], 0.5),
+              (None, lambda: [hien(tieu3)] + hn(n3, m3, "AM", "AOM", mui_=["AOM>AM"]), 0.7),
               ("tia phân giác", lambda: toi(s, (h["gocAOC"], "vang"), (h["gocCOM"], "vang")), 0.4),
-              ("còn góc a o xê", lambda: toi(s, (h["gocAOC"], "vang")) + hn(n2, m2, "AOC", mui_=["AOC>AOM"]), 0.6),
-              ("vuông tại a", lambda: toi(s, (h["tgAOC"], "vang")) + hn(n2, m2, "DK", mui_=["DK>AOC"]), 0.6))
-        len2 = ["DK>AOC", "AOC>AOM", "AOM>AM", "AM>MB", "MB>S"]
+              ("còn góc a o xê", lambda: toi(s, (h["gocAOC"], "vang")) + hn(n3, m3, "AOC", mui_=["AOC>AOM"]), 0.6),
+              ("vuông tại a", lambda: toi(s, (h["tgAOC"], "vang")) + hn(n3, m3, "DK", mui_=["DK>AOC"]), 0.6))
+        len2 = ["DK>AOC", "AOC>AOM", "AOM>AM"]
         # 38
         doc_t(s, 38,
               (None, lambda: toi(s), 0.3),
-              ("từ trên xuống", lambda: [LaggedStart(*[Indicate(n2[k][0], color=VANG_DE, scale_factor=1.05)
-                                                        for k in th2], lag_ratio=0.15)], 1.6),
+              ("từ trên xuống", lambda: [LaggedStart(*[Indicate(n3[k][0], color=VANG_DE, scale_factor=1.05)
+                                                        for k in th3], lag_ratio=0.15)], 1.6),
               ("từ dưới lên", lambda: [LaggedStart(*[ShowPassingFlash(
-                  m2[x].copy().set_color(VANG_DE).set_stroke(width=5), time_width=0.6) for x in len2], lag_ratio=0.18)], 1.8))
-        sd = VGroup(tieu2, *n2.values(), *m2.values())
+                  m3[x].copy().set_color(VANG_DE).set_stroke(width=5), time_width=0.6) for x in len2], lag_ratio=0.25)], 1.6))
+        sd = VGroup(tieu3, *n3.values(), *m3.values())
         # ======== GIẢI
         # 39
         doc_t(s, 39,
@@ -652,8 +674,8 @@ class Canh4(Scene):
               ("xê đê bằng", lambda: toi(s, (CD, "vang")), 0.35))
         # 41
         doc_t(s, 41,
-              (None, lambda: toi(s, hth) + trang.them(dong(
-                  r"Vậy $P_{ACDB} = AC + CD + DB + BA = \dfrac{(6+8\sqrt3)R}{3}$.", khung=True)), 0.8),
+              (None, lambda: toi(s, hth) + trang.them(dong(r"$P_{ACDB} = AC + CD + DB + BA$")) + trang.them(dong(
+                  r"Vậy $P_{ACDB} = \dfrac{(6+8\sqrt3)R}{3}$.", khung=True)), 0.8),
               (None, lambda: [], 0.8),
               (None, lambda: toi(s), 0.4))
         gAOC = (h["gocAOC"], "vang")
