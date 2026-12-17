@@ -1,0 +1,48 @@
+# L9-B16-007 — lời đọc (viết theo cách đọc). Kịch bản: kich-ban.md (NHÁP, Claude tự dựng theo lời thầy 2026-12-17).
+# Cảnh 1 (đề): 01–04.
+01 | Đề bài như sau. Từ điểm mờ ở ngoài đường tròn tâm o, bán kính rờ, kẻ hai tiếp tuyến mờ a, mờ bê, với a và bê là các tiếp điểm. Gọi hát là giao điểm của mờ o và a bê. [nghi:2.5]
+02 | Câu a, chứng minh mờ o vuông góc với a bê, và bốn điểm mờ, a, o, bê cùng thuộc một đường tròn.
+03 | Câu bê, vẽ đường kính a xê của đường tròn o, xê mờ cắt đường tròn o tại e. Chứng minh mờ a bình phương bằng mờ hát nhân mờ o, bằng mờ e nhân mờ xê, và góc mờ hát e bằng góc mờ xê o.
+04 | Câu xê, qua xê vẽ tiếp tuyến với đường tròn o, cắt mờ bê tại i. Giả sử mờ a bằng rờ căn ba, tính diện tích phần hình giới hạn bởi đường kính a xê, đoạn xê i, đoạn i bê và cung nhỏ bê a. [nghi:2.5]
+# Cảnh 2 (câu a): 05–14.
+05 | Câu a. Ý thứ nhất, để chứng minh mờ o vuông góc với a bê, ta chứng minh mờ o là đường trung trực của a bê.
+06 | Ta có o a bằng o bê, cùng bằng bán kính.
+07 | Mờ a bằng mờ bê, tính chất hai tiếp tuyến cắt nhau.
+08 | Suy ra mờ o là đường trung trực của a bê, nên mờ o vuông góc với a bê tại hát. [nghi:2.5]
+09 | Ý thứ hai, ta tạo hai tam giác vuông có chung cạnh huyền. Đó là tam giác o a mờ và tam giác o bê mờ, với cạnh huyền chung là o mờ.
+10 | Gọi ca là trung điểm của o mờ.
+11 | Tam giác o a mờ vuông tại a, vì mờ a là tiếp tuyến, nên a ca là đường trung tuyến ứng với cạnh huyền, a ca bằng ca o bằng ca mờ.
+12 | Tương tự, tam giác o bê mờ vuông tại bê, nên bê ca bằng ca o bằng ca mờ.
+13 | Suy ra ca a bằng ca bê bằng ca o bằng ca mờ.
+14 | Vậy bốn điểm mờ, a, o, bê cùng thuộc đường tròn tâm ca, bán kính một phần hai o mờ. [nghi:2.5]
+# Cảnh 3 (câu b): 15–25.
+15 | Câu bê. Ý thứ nhất, để chứng minh các đẳng thức tích, ta chứng minh các cặp tam giác đồng dạng.
+16 | Xét tam giác mờ hát a và tam giác mờ a o, có góc mờ chung, và góc mờ hát a bằng góc mờ a o bằng chín mươi độ.
+17 | Suy ra tam giác mờ hát a đồng dạng với tam giác mờ a o, nên mờ hát trên mờ a bằng mờ a trên mờ o, hay mờ a bình phương bằng mờ hát nhân mờ o.
+18 | Tiếp theo, góc a e xê bằng chín mươi độ, vì là góc nội tiếp chắn nửa đường tròn, nên a e vuông góc với mờ xê.
+19 | Xét tam giác mờ e a và tam giác mờ a xê, có góc mờ chung, và góc mờ e a bằng góc mờ a xê bằng chín mươi độ.
+20 | Suy ra tam giác mờ e a đồng dạng với tam giác mờ a xê, nên mờ e trên mờ a bằng mờ a trên mờ xê, hay mờ a bình phương bằng mờ e nhân mờ xê.
+21 | Từ hai kết quả trên, mờ a bình phương bằng mờ hát nhân mờ o, bằng mờ e nhân mờ xê. [nghi:2.5]
+22 | Ý thứ hai, từ mờ hát nhân mờ o bằng mờ e nhân mờ xê, suy ra mờ hát trên mờ xê bằng mờ e trên mờ o.
+23 | Xét tam giác mờ hát e và tam giác mờ xê o, có góc mờ chung, và mờ hát trên mờ xê bằng mờ e trên mờ o.
+24 | Suy ra tam giác mờ hát e đồng dạng với tam giác mờ xê o, theo trường hợp cạnh, góc, cạnh.
+25 | Vậy góc mờ hát e bằng góc mờ xê o. [nghi:2.5]
+# Cảnh 4 (câu c: 26 → thử làm 27 → hướng làm 28 → sơ đồ 29–33, đọc chậm 0.85 → giải 34–43).
+26 | Câu xê. Với mờ a bằng rờ căn ba, ta vẽ lại hình cho đúng số đo. Qua xê vẽ tiếp tuyến, cắt mờ bê tại i, rồi tô phần hình cần tính.
+27 | Thử làm trước khi xem sơ đồ nhé. [nghi:4]
+28 | Phần hình gồm hình quạt o a bê và tứ giác o xê i bê. Hình quạt cần số đo góc a o bê, còn tứ giác cần độ dài xê i. Ta gọi ca là trung điểm của o mờ, và kẻ i nờ vuông góc với mờ a. [nghi:2.5]
+29 | Diện tích cần tìm bằng diện tích hình quạt o a bê cộng diện tích tứ giác o xê i bê.
+30 | Nhánh thứ nhất, hình quạt cần góc a o bê, bằng hai lần góc a o mờ. Góc a o mờ bằng sáu mươi độ vì tam giác o a ca đều, mà điều này cần o mờ bằng hai rờ.
+31 | Nhánh thứ hai, tứ giác o xê i bê gồm hai tam giác vuông bằng nhau, nên diện tích bằng o xê nhân xê i.
+32 | Xê i tính bằng định lí Pi-ta-go trong tam giác mờ nờ i. Muốn vậy cần mờ i và mờ nờ, nhờ hai tiếp tuyến cắt nhau tại i, và cần i nờ, nhờ hình chữ nhật a xê i nờ.
+33 | Nhìn vào sơ đồ, đi từ trên xuống giúp ta tìm ra hướng giải, còn đi từ dưới lên là cách ta trình bày. [nghi:2.5]
+34 | Bây giờ ta trình bày từ dưới lên. Tam giác o a mờ vuông tại a, nên o mờ bình phương bằng o a bình phương cộng a mờ bình phương, bằng bốn rờ bình phương, o mờ bằng hai rờ.
+35 | Ca là trung điểm của cạnh huyền o mờ, nên a ca bằng o ca bằng rờ, bằng o a. Tam giác o a ca đều, nên góc a o mờ bằng sáu mươi độ.
+36 | Mờ o là tia phân giác của góc a o bê, nên góc a o bê bằng một trăm hai mươi độ.
+37 | Diện tích hình quạt o a bê bằng pi rờ bình phương nhân một trăm hai mươi, chia ba trăm sáu mươi, bằng pi rờ bình phương trên ba. [nghi:2.5]
+38 | Tiếp theo, tứ giác a xê i nờ có ba góc vuông nên là hình chữ nhật, suy ra i nờ bằng a xê bằng hai rờ, và a nờ bằng xê i.
+39 | Đặt xê i bằng ích. Ta có i bê bằng i xê bằng ích, tính chất hai tiếp tuyến cắt nhau. Nên mờ i bằng mờ bê cộng bê i, bằng rờ căn ba cộng ích, còn mờ nờ bằng rờ căn ba trừ ích.
+40 | Theo định lí Pi-ta-go trong tam giác mờ nờ i vuông tại nờ, rờ căn ba cộng ích, tất cả bình phương, bằng rờ căn ba trừ ích, tất cả bình phương, cộng bốn rờ bình phương.
+41 | Rút gọn được bốn căn ba rờ ích bằng bốn rờ bình phương, nên ích bằng rờ căn ba trên ba.
+42 | Hai tam giác vuông o xê i và o bê i bằng nhau, nên diện tích tứ giác o xê i bê bằng hai lần diện tích tam giác o xê i, bằng o xê nhân xê i, bằng rờ bình phương căn ba trên ba.
+43 | Vậy diện tích cần tìm bằng pi rờ bình phương trên ba cộng rờ bình phương căn ba trên ba, bằng pi cộng căn ba, tất cả nhân rờ bình phương, trên ba. [nghi:2.5]
