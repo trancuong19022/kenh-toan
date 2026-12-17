@@ -98,7 +98,8 @@ Bản cũ (trước khi làm lại từ đầu): VIEC-CAN-LAM-cu-2026-12-10.md �
 - 4 BÀI MỚI (thầy gửi 2026-12-17, ảnh de-goc.png trong từng thư mục L9-B16-003…006): thầy bảo Claude TỰ LÀM lần lượt,
   xong bài nào dựng nháp có tiếng + gửi video, thầy DUYỆT GOM sau; được dùng tới 80% hạn mức TUẦN rồi dừng.
   2026-12-17 (máy "No folder"): CẢ 4 BÀI ĐÃ CÓ NHÁP -ql CÓ TIẾNG (nhap-ca-bai.mp4 + anh-ghep-canh1–4.png), đã gửi thầy,
-  CHỜ THẦY DUYỆT GOM → sửa theo góp ý → -qh → youtube.txt, thumbnail.
+  CHỜ THẦY DUYỆT GOM → sửa theo góp ý → -qh. THẦY 2026-12-17: KHÔNG làm bản YouTube (không youtube.txt, không
+  thumbnail ngang) — CHỈ TikTok.
   - 003 (4:57): câu b ý 2 đã đổi theo thầy: cộng góc (∠IOD = ∠IDO = ∠ODB; ∠ODB + ∠DOB = 90°), bỏ đường trung bình;
     sơ đồ diện tích tách 2 trang. Còn hỏi thầy: câu c dùng tan (tỉ số lượng giác).
   - 004 (4:49), 005 (4:18), 006 (3:50): kiem_nhan 0 lỗi. 006 câu b ý 2 dùng Ta-lét hai lần (△BAD, △MAD) với số liệu
