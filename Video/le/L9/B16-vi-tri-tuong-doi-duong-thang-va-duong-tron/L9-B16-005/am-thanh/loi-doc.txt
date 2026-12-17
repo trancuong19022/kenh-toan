@@ -1,0 +1,48 @@
+# L9-B16-005 — lời đọc (viết theo cách đọc). Kịch bản: kich-ban.md (NHÁP, Claude tự dựng theo lời thầy 2026-12-17).
+# Cảnh 1 (đề): 01–05.
+01 | Đề bài như sau. Cho đường tròn tâm o, bán kính rờ, đường kính a bê. Lấy điểm xê thuộc đường tròn sao cho a xê lớn hơn bê xê.
+02 | Tiếp tuyến tại a của đường tròn o cắt tia bê xê tại đê. Gọi mờ là trung điểm của a đê. [nghi:2.5]
+03 | Câu a, chứng minh tam giác a bê xê vuông tại xê, và mờ xê là tiếp tuyến của đường tròn o.
+04 | Câu bê, chứng minh o mờ vuông góc với a xê, và bê xê nhân bê đê bằng bốn rờ bình phương.
+05 | Câu xê, biết bê xê bằng rờ. Tính theo rờ chu vi tam giác mờ xê đê và diện tích tứ giác o xê đê mờ. [nghi:2.5]
+# Cảnh 2 (câu a): 06–15.
+06 | Câu a. Ý thứ nhất, tam giác a bê xê có góc a xê bê là góc nội tiếp chắn nửa đường tròn.
+07 | Nên góc a xê bê bằng chín mươi độ, tam giác a bê xê vuông tại xê. [nghi:2.5]
+08 | Ý thứ hai, để chứng minh mờ xê là tiếp tuyến, ta chứng minh mờ xê vuông góc với bán kính o xê tại xê.
+09 | Ta có góc a xê đê bằng chín mươi độ, vì kề bù với góc a xê bê.
+10 | Tam giác a xê đê vuông tại xê, có xê mờ là đường trung tuyến ứng với cạnh huyền a đê, nên mờ xê bằng mờ a.
+11 | Xét tam giác o a mờ và tam giác o xê mờ có o a bằng o xê, mờ a bằng mờ xê, và o mờ là cạnh chung.
+12 | Suy ra tam giác o a mờ bằng tam giác o xê mờ, theo trường hợp cạnh cạnh cạnh.
+13 | Do đó góc o xê mờ bằng góc o a mờ, bằng chín mươi độ, vì a đê là tiếp tuyến tại a.
+14 | Suy ra mờ xê vuông góc với o xê tại xê.
+15 | Vậy mờ xê là tiếp tuyến của đường tròn o. [nghi:2.5]
+# Cảnh 3 (câu b): 16–24.
+16 | Câu bê. Ý thứ nhất, để chứng minh o mờ vuông góc với a xê, ta chứng minh o mờ là đường trung trực của a xê.
+17 | Ta có o a bằng o xê, cùng bằng bán kính, và mờ a bằng mờ xê, chứng minh ở câu a.
+18 | Suy ra o mờ là đường trung trực của a xê, nên o mờ vuông góc với a xê. [nghi:2.5]
+19 | Ý thứ hai, để chứng minh bê xê nhân bê đê bằng bốn rờ bình phương, ta nhận ra bốn rờ bình phương chính là a bê bình phương, rồi chứng minh hai tam giác đồng dạng.
+20 | Xét tam giác bê xê a và tam giác bê a đê có góc bê chung, và góc bê xê a bằng góc bê a đê bằng chín mươi độ.
+21 | Suy ra tam giác bê xê a đồng dạng với tam giác bê a đê, theo trường hợp góc góc.
+22 | Nên bê xê trên bê a bằng bê a trên bê đê.
+23 | Do đó bê xê nhân bê đê bằng bê a bình phương.
+24 | Mà bê a bằng hai rờ, nên bê xê nhân bê đê bằng bốn rờ bình phương. [nghi:2.5]
+# Cảnh 4 (câu c: 25 → thử làm 26 → hướng ý tưởng 27–28 → sơ đồ 29–33, đọc chậm 0.85 → giải 34–43).
+25 | Câu xê. Với bê xê bằng rờ, ta xét tam giác mờ xê đê và tứ giác o xê đê mờ trên hình.
+26 | Thử làm trước khi xem sơ đồ nhé. [nghi:4]
+27 | Chu vi tam giác mờ xê đê cần mờ xê, xê đê và đê mờ. Mờ xê bằng mờ đê bằng một nửa a đê, còn xê đê bằng bê đê trừ bê xê.
+28 | Với tứ giác, đoạn xê mờ chia nó thành tam giác o xê mờ và tam giác mờ xê đê. [nghi:2.5]
+29 | Nhánh thứ nhất, chu vi bằng mờ xê cộng xê đê cộng đê mờ, mà mờ xê bằng mờ đê bằng một phần hai a đê.
+30 | Xê đê bằng bê đê trừ bê xê, với bê đê tính từ câu bê. Còn a đê tính bằng định lí Pi-ta-go trong tam giác a bê đê vuông tại a.
+31 | Nhánh thứ hai, diện tích tứ giác bằng diện tích tam giác o xê mờ cộng diện tích tam giác mờ xê đê.
+32 | Tam giác o xê mờ bằng tam giác o a mờ, vuông tại a. Tam giác mờ xê đê bằng một nửa tam giác a xê đê, vì mờ là trung điểm của a đê, mà tam giác a xê đê vuông tại xê.
+33 | Nhìn vào sơ đồ, đi từ trên xuống giúp ta tìm ra hướng giải, còn đi từ dưới lên là cách ta trình bày. [nghi:2.5]
+34 | Bây giờ ta trình bày từ dưới lên. Theo câu bê, bê đê bằng bốn rờ bình phương chia bê xê, bằng bốn rờ.
+35 | Suy ra xê đê bằng bê đê trừ bê xê, bằng ba rờ.
+36 | Xét tam giác a bê đê vuông tại a, a đê bình phương bằng bê đê bình phương trừ a bê bình phương, bằng mười hai rờ bình phương, nên a đê bằng hai rờ căn ba.
+37 | Mờ là trung điểm của a đê, nên mờ đê bằng mờ xê bằng rờ căn ba.
+38 | Vậy chu vi tam giác mờ xê đê bằng mờ xê cộng xê đê cộng đê mờ, bằng ba cộng hai căn ba, tất cả nhân rờ. [nghi:2.5]
+39 | Diện tích tam giác o a mờ bằng một phần hai o a nhân a mờ, bằng rờ bình phương căn ba trên hai, nên diện tích tam giác o xê mờ cũng bằng rờ bình phương căn ba trên hai.
+40 | Xét tam giác a bê xê vuông tại xê, a xê bình phương bằng a bê bình phương trừ bê xê bình phương, bằng ba rờ bình phương, nên a xê bằng rờ căn ba.
+41 | Diện tích tam giác a xê đê bằng một phần hai a xê nhân xê đê, bằng ba rờ bình phương căn ba trên hai.
+42 | Mờ là trung điểm của a đê, nên diện tích tam giác mờ xê đê bằng một nửa diện tích tam giác a xê đê, bằng ba rờ bình phương căn ba trên bốn.
+43 | Vậy diện tích tứ giác o xê đê mờ bằng rờ bình phương căn ba trên hai cộng ba rờ bình phương căn ba trên bốn, bằng năm rờ bình phương căn ba trên bốn. [nghi:2.5]

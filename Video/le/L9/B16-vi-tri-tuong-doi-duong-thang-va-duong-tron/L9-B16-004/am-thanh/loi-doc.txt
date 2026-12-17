@@ -1,0 +1,53 @@
+# L9-B16-004 — lời đọc (viết theo cách đọc). Kịch bản: kich-ban.md (NHÁP, Claude tự dựng theo lời thầy 2026-12-17).
+# Cảnh 1 (đề): 01–05.
+01 | Đề bài như sau. Cho nửa đường tròn tâm o, bán kính rờ, đường kính a bê. Điểm mờ thuộc nửa đường tròn sao cho a mờ nhỏ hơn bê mờ.
+02 | Tiếp tuyến tại mờ cắt tiếp tuyến tại a và tiếp tuyến tại bê lần lượt tại xê và đê. [nghi:2.5]
+03 | Câu a, chứng minh xê đê bằng a xê cộng bê đê, và góc xê o đê bằng chín mươi độ.
+04 | Câu bê, gọi i là giao điểm của o xê và a mờ, ca là giao điểm của o đê và bê mờ. Chứng minh tứ giác mờ i o ca là hình chữ nhật, và a xê nhân bê đê bằng rờ bình phương.
+05 | Câu xê, cho biết góc bê a mờ bằng sáu mươi độ. Tính theo rờ chu vi và diện tích phần hình phẳng giới hạn bởi a xê, xê mờ và cung nhỏ a mờ. [nghi:2.5]
+# Cảnh 2 (câu a): 06–15 (như L9-B16-003).
+06 | Câu a. Ý thứ nhất, để chứng minh xê đê bằng a xê cộng bê đê, ta tách xê đê thành hai đoạn xê mờ và mờ đê.
+07 | Ta có xê a và xê mờ là hai tiếp tuyến cắt nhau tại xê, nên xê a bằng xê mờ.
+08 | Tương tự, đê bê và đê mờ là hai tiếp tuyến cắt nhau tại đê, nên đê bê bằng đê mờ.
+09 | Suy ra xê đê bằng xê mờ cộng mờ đê, bằng a xê cộng bê đê. [nghi:2.5]
+10 | Ý thứ hai, để chứng minh góc xê o đê bằng chín mươi độ, ta dùng tia phân giác trong tính chất hai tiếp tuyến cắt nhau.
+11 | Hai tiếp tuyến cắt nhau tại xê, nên o xê là tia phân giác của góc a o mờ.
+12 | Tương tự, o đê là tia phân giác của góc bê o mờ.
+13 | Mà góc a o mờ và góc bê o mờ là hai góc kề bù, có tổng bằng một trăm tám mươi độ.
+14 | Suy ra góc xê o đê bằng góc xê o mờ cộng góc mờ o đê, bằng một phần hai tổng của góc a o mờ và góc bê o mờ.
+15 | Vậy góc xê o đê bằng một phần hai của một trăm tám mươi độ, tức là chín mươi độ. [nghi:2.5]
+# Cảnh 3 (câu b): 16–28.
+16 | Câu bê. Ý thứ nhất, để chứng minh tứ giác mờ i o ca là hình chữ nhật, ta chứng minh tứ giác này có ba góc vuông.
+17 | Ta có o a bằng o mờ, cùng bằng bán kính, và xê a bằng xê mờ, tính chất hai tiếp tuyến cắt nhau.
+18 | Suy ra o xê là đường trung trực của a mờ, nên o xê vuông góc với a mờ tại i, tức là góc mờ i o bằng chín mươi độ.
+19 | Tương tự, o đê là đường trung trực của bê mờ, nên góc mờ ca o bằng chín mươi độ.
+20 | Lại có góc i o ca chính là góc xê o đê, bằng chín mươi độ theo câu a.
+21 | Tứ giác mờ i o ca có ba góc vuông, nên là hình chữ nhật. [nghi:2.5]
+22 | Ý thứ hai, để chứng minh a xê nhân bê đê bằng rờ bình phương, ta thay a xê bằng xê mờ, bê đê bằng đê mờ, rồi chứng minh hai tam giác đồng dạng.
+23 | Ta có o mờ vuông góc với xê đê, vì xê đê là tiếp tuyến tại mờ.
+24 | Góc o xê mờ và góc mờ o đê cùng phụ với góc xê o mờ, nên hai góc này bằng nhau.
+25 | Xét tam giác xê mờ o và tam giác o mờ đê có góc xê mờ o bằng góc o mờ đê bằng chín mươi độ, và góc o xê mờ bằng góc mờ o đê.
+26 | Suy ra tam giác xê mờ o đồng dạng với tam giác o mờ đê, nên xê mờ trên o mờ bằng o mờ trên mờ đê.
+27 | Do đó xê mờ nhân mờ đê bằng o mờ bình phương, bằng rờ bình phương.
+28 | Mà xê mờ bằng a xê, mờ đê bằng bê đê, vậy a xê nhân bê đê bằng rờ bình phương. [nghi:2.5]
+# Cảnh 4 (câu c: vẽ hình 29 → thử làm 30 → hướng ý tưởng 31–32 → sơ đồ 33–37, đọc chậm 0.85 → giải 38–48).
+29 | Câu xê. Trước hết, ta tô phần hình phẳng giới hạn bởi a xê, xê mờ và cung nhỏ a mờ.
+30 | Thử làm trước khi xem sơ đồ nhé. [nghi:4]
+31 | Chu vi phần hình gồm a xê, xê mờ và độ dài cung nhỏ a mờ. Hai đoạn thẳng bằng nhau theo câu a, còn cung a mờ cần số đo góc a o mờ.
+32 | Diện tích phần hình bằng diện tích tứ giác o a xê mờ trừ đi diện tích hình quạt o a mờ. [nghi:2.5]
+33 | Nhánh thứ nhất, chu vi bằng a xê cộng xê mờ cộng độ dài cung a mờ, mà xê mờ bằng a xê.
+34 | Độ dài cung a mờ tính theo góc a o mờ. Góc a o mờ bằng sáu mươi độ vì tam giác a o mờ đều, do o a bằng o mờ và góc bê a mờ bằng sáu mươi độ.
+35 | A xê tính trong tam giác a o xê vuông tại a, với góc a o xê bằng ba mươi độ, vì o xê là tia phân giác của góc a o mờ.
+36 | Nhánh thứ hai, diện tích phần hình bằng diện tích tứ giác o a xê mờ trừ diện tích hình quạt o a mờ. Tứ giác gồm hai tam giác bằng nhau o a xê và o mờ xê.
+37 | Nhìn vào sơ đồ, đi từ trên xuống giúp ta tìm ra hướng giải, còn đi từ dưới lên là cách ta trình bày. [nghi:2.5]
+38 | Bây giờ ta trình bày từ dưới lên. Tam giác a o mờ có o a bằng o mờ nên cân tại o, lại có góc o a mờ bằng sáu mươi độ, nên là tam giác đều.
+39 | Suy ra góc a o mờ bằng sáu mươi độ.
+40 | O xê là tia phân giác của góc a o mờ, nên góc a o xê bằng ba mươi độ.
+41 | Xét tam giác a o xê vuông tại a, a xê bằng o a nhân tang ba mươi độ, bằng rờ căn ba trên ba.
+42 | Theo câu a, xê mờ bằng a xê, bằng rờ căn ba trên ba.
+43 | Độ dài cung nhỏ a mờ bằng pi rờ nhân sáu mươi, chia một trăm tám mươi, bằng pi rờ trên ba.
+44 | Vậy chu vi phần hình bằng a xê cộng xê mờ cộng độ dài cung a mờ, bằng hai rờ căn ba trên ba cộng pi rờ trên ba. [nghi:2.5]
+45 | Hai tam giác o a xê và o mờ xê bằng nhau, nên diện tích tứ giác o a xê mờ bằng hai lần diện tích tam giác o a xê.
+46 | Diện tích tam giác o a xê bằng một phần hai o a nhân a xê, bằng rờ bình phương căn ba trên sáu, nên diện tích tứ giác bằng rờ bình phương căn ba trên ba.
+47 | Diện tích hình quạt o a mờ bằng pi rờ bình phương nhân sáu mươi, chia ba trăm sáu mươi, bằng pi rờ bình phương trên sáu.
+48 | Vậy diện tích phần hình bằng rờ bình phương căn ba trên ba trừ pi rờ bình phương trên sáu, bằng hai căn ba trừ pi, tất cả nhân rờ bình phương, trên sáu. [nghi:2.5]

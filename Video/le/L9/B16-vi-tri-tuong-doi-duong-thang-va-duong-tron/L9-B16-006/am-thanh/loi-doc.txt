@@ -1,0 +1,43 @@
+# L9-B16-006 — lời đọc (viết theo cách đọc). Kịch bản: kich-ban.md (NHÁP, Claude tự dựng theo lời thầy 2026-12-17).
+# Cảnh 1 (đề): 01–05.
+01 | Đề bài như sau. Cho đường tròn tâm o, bán kính rờ, đường kính a bê. Trên tia đối của tia bê a lấy điểm mờ sao cho bê mờ bằng rờ.
+02 | Từ mờ kẻ tiếp tuyến mờ xê với đường tròn o, xê là tiếp điểm. Kẻ xê hát vuông góc với a bê tại hát. [nghi:2.5]
+03 | Câu a, chứng minh tam giác a bê xê vuông, và tính độ dài các đoạn thẳng mờ xê, xê hát theo rờ.
+04 | Câu bê, tia mờ xê cắt tiếp tuyến tại a của đường tròn o ở đê. Chứng minh o đê là đường trung trực của đoạn thẳng a xê, và bê đê đi qua trung điểm của xê hát.
+05 | Câu xê, tính theo rờ diện tích hình viên phân giới hạn bởi dây cung bê xê và cung nhỏ bê xê. [nghi:2.5]
+# Cảnh 2 (câu a): 06–15.
+06 | Câu a. Ý thứ nhất, góc a xê bê là góc nội tiếp chắn nửa đường tròn, nên bằng chín mươi độ. Vậy tam giác a bê xê vuông tại xê. [nghi:2.5]
+07 | Ý thứ hai, tính mờ xê. Ta có o mờ bằng o bê cộng bê mờ, bằng hai rờ.
+08 | Mờ xê là tiếp tuyến tại xê, nên o xê vuông góc với mờ xê, tam giác o xê mờ vuông tại xê.
+09 | Theo định lí Pi-ta-go, mờ xê bình phương bằng o mờ bình phương trừ o xê bình phương, bằng ba rờ bình phương, nên mờ xê bằng rờ căn ba. [nghi:2.5]
+10 | Ý thứ ba, tính xê hát. Trong tam giác o xê mờ vuông tại xê, bê là trung điểm của cạnh huyền o mờ, vì o bê bằng bê mờ bằng rờ.
+11 | Nên xê bê là đường trung tuyến ứng với cạnh huyền, xê bê bằng một phần hai o mờ, bằng rờ.
+12 | Tam giác o bê xê có o bê bằng o xê bằng bê xê bằng rờ, nên là tam giác đều.
+13 | Xê hát là đường cao của tam giác đều, nên cũng là đường trung tuyến, hát là trung điểm của o bê, o hát bằng rờ trên hai.
+14 | Theo định lí Pi-ta-go trong tam giác o hát xê vuông tại hát, xê hát bình phương bằng o xê bình phương trừ o hát bình phương, bằng ba rờ bình phương trên bốn.
+15 | Vậy xê hát bằng rờ căn ba trên hai. [nghi:2.5]
+# Cảnh 3 (câu b): 16–28.
+16 | Câu bê. Ý thứ nhất, để chứng minh o đê là đường trung trực của a xê, ta chứng minh o và đê cùng cách đều a và xê.
+17 | Ta có o a bằng o xê, cùng bằng bán kính, và đê a bằng đê xê, tính chất hai tiếp tuyến cắt nhau.
+18 | Suy ra o đê là đường trung trực của đoạn thẳng a xê. [nghi:2.5]
+19 | Ý thứ hai, gọi ca là giao điểm của bê đê và xê hát, e là giao điểm của bê xê và tiếp tuyến tại a. Ta chứng minh ca là trung điểm của xê hát.
+20 | Góc a xê e bằng chín mươi độ, vì kề bù với góc a xê bê, nên tam giác a xê e vuông tại xê.
+21 | Tam giác đê a xê cân tại đê, nên góc đê xê a bằng góc đê a xê. Mà hai góc này lần lượt phụ với góc đê xê e và góc đê e xê.
+22 | Suy ra góc đê xê e bằng góc đê e xê, tam giác đê xê e cân tại đê, nên đê e bằng đê xê, bằng đê a.
+23 | Vậy đê là trung điểm của a e. [nghi:2.5]
+24 | Xê hát và a e cùng vuông góc với a bê, nên song song với nhau.
+25 | Trong tam giác bê đê a, ca hát song song với đê a, theo định lí Ta-lét, ca hát trên đê a bằng bê ca trên bê đê.
+26 | Trong tam giác bê đê e, ca xê song song với đê e, nên ca xê trên đê e bằng bê ca trên bê đê.
+27 | Suy ra ca hát trên đê a bằng ca xê trên đê e. Mà đê a bằng đê e, nên ca hát bằng ca xê.
+28 | Vậy bê đê đi qua trung điểm ca của xê hát. [nghi:2.5]
+# Cảnh 4 (câu c: 29 → thử làm 30 → hướng ý tưởng 31 → sơ đồ 32–34, đọc chậm 0.85 → giải 35–38).
+29 | Câu xê. Trước hết, ta tô hình viên phân giới hạn bởi dây bê xê và cung nhỏ bê xê.
+30 | Thử làm trước khi xem sơ đồ nhé. [nghi:4]
+31 | Hình viên phân bằng hình quạt o bê xê bỏ đi tam giác o bê xê. Mấu chốt là số đo góc bê o xê, đã có từ câu a. [nghi:2.5]
+32 | Diện tích viên phân bằng diện tích hình quạt o bê xê trừ diện tích tam giác o bê xê.
+33 | Hình quạt cần số đo góc bê o xê, bằng sáu mươi độ vì tam giác o bê xê đều. Còn diện tích tam giác o bê xê tính từ đường cao xê hát.
+34 | Nhìn vào sơ đồ, đi từ trên xuống giúp ta tìm ra hướng giải, còn đi từ dưới lên là cách ta trình bày. [nghi:2.5]
+35 | Bây giờ ta trình bày từ dưới lên. Tam giác o bê xê đều, nên góc bê o xê bằng sáu mươi độ.
+36 | Diện tích hình quạt o bê xê bằng pi rờ bình phương nhân sáu mươi, chia ba trăm sáu mươi, bằng pi rờ bình phương trên sáu.
+37 | Diện tích tam giác o bê xê bằng một phần hai o bê nhân xê hát, bằng rờ bình phương căn ba trên bốn.
+38 | Vậy diện tích hình viên phân bằng pi rờ bình phương trên sáu trừ rờ bình phương căn ba trên bốn, bằng hai pi trừ ba căn ba, tất cả nhân rờ bình phương, trên mười hai. [nghi:2.5]
