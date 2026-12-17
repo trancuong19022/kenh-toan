@@ -108,6 +108,23 @@ Bản cũ (trước khi làm lại từ đầu): VIEC-CAN-LAM-cu-2026-12-10.md �
     `MathTex.set_default(tex_template=tex_template)` (có thể đưa vào manim_ultils — chờ thầy chọn).
   Máy D: .env đã có SAYDI_API_KEY (thầy dán 2026-12-17).
 
+- 5 BÀI MỚI 007–011 (thầy gửi 3 ảnh 2026-12-17: "mỗi câu 1 bài, đốt hết hạn mức hàng tuần"; de-goc.png trong từng thư mục).
+  2026-12-17 (máy D): CẢ 5 BÀI ĐÃ CÓ NHÁP -ql CÓ TIẾNG (nhap-ca-bai.mp4 + anh-ghep.png, giọng Saydi từng câu, kiem_nhan
+  0 lỗi), CHỈ TikTok — CHỜ THẦY DUYỆT GOM → sửa → -qh.
+  - 007 (4:54): MA = R√3, diện tích AC–CI–IB–cung BA = (π + √3)R²/3; CI bằng Pi-ta-go (△MNI, ACIN hình chữ nhật).
+    File 007 chứa hàm dùng chung cho 008–011 (giao, chan, giao_tron, khoi_de, dau_cau, nut, so_do_chuoi…).
+  - 008 (4:32): ĐỀ GỐC IN SAI (trộn M/S) — Claude sửa theo nghĩa, ghi rõ trong kich-ban.md → THẦY KIỂM LẠI ĐỀ.
+    c) N trực tâm △SOQ (△AOS = △OCK g.c.g ⇒ AOKS hình chữ nhật); d) SO = 3R ⇒ SA = 2√2R, S(SACB) = 20√2R²/9.
+  - 009 (4:37): OS = 2R, viên phân = (4π − 3√3)R²/12. 010 (4:03): S(AEFK) = 5√3R²/3. 011 (3:49): CE = R√2, cung πR/2, quạt πR²/4.
+  - Câu nghe lại (whisper ⚠ nhưng tốc độ bình thường, giữ): 009 câu 22, 25, 33, 36; 010 câu 10, 18; 011 câu 8.
+  - SỬA THƯ VIỆN (l9_b16_001_tiktok.Trang): lat(giu=…) + them() CÙNG một nhịp trước đây để hở trang (dòng mới đặt dưới
+    vị trí CŨ của dòng ghim) → nay theo vị trí đích (_y). Đã dựng lại 005 (bản nháp cũ bị hở ở câu a) và 007.
+  - SỬA THƯ VIỆN (hinh_phang.sang/tat): tắt + bật cùng một điểm trong MỘT nhịp (đổi từ hình này sang hình khác chung
+    đỉnh) làm chấm TO DẦN (005 cuối câu c: chấm C to bằng hạt đậu) → nay đặt cỡ tuyệt đối theo bề rộng gốc.
+    005 đã dựng lại cả bài (nhap-ca-bai.mp4 + anh-ghep.png thay 4 ảnh anh-ghep-canh*). 003, 004, 006 chưa soát lỗi này.
+  - Sơ đồ câu c nhiều tầng: tách 2 trang (chữ nút to hơn) ở 008–011.
+  - Hai lệnh render.ps1 chạy SONG SONG trên một máy → lỗi khóa file Tex cache (WinError 32): chạy lần lượt.
+
 ## Việc tiếp theo
 (trống)
 

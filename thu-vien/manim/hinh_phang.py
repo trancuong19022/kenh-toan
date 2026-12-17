@@ -552,8 +552,11 @@ def sang(*vat, mau=MAU_SANG, doi_net=False, run_time=0.6):
         elif isinstance(v, Diem):
             q = quang_diem(v, mau)
             v._quang = q
+            # cỡ TUYỆT ĐỐI theo bề rộng gốc (2026-12-17): tat + sang cùng điểm trong MỘT nhịp (vd chuyển từ tam giác này sang
+            # tam giác khác chung đỉnh) trước đây scale chồng → chấm to dần mãi
+            v._w0 = getattr(v, "_w0", None) or v.cham.width
             anim += [FadeIn(q, scale=0.3, run_time=run_time),
-                     v.cham.animate(run_time=run_time).scale(R_NOI2)]
+                     v.cham.animate(run_time=run_time).set(width=v._w0 * R_NOI2)]
         else:
             q = quang_net(v, mau)
             v._quang = q
@@ -578,7 +581,8 @@ def tat(*vat, run_time=0.5):
         v._quang = None
         anim.append(FadeOut(q, run_time=run_time))
         if isinstance(v, Diem):
-            anim.append(v.cham.animate(run_time=run_time).scale(1 / R_NOI2))
+            v._w0 = getattr(v, "_w0", None) or v.cham.width / R_NOI2
+            anim.append(v.cham.animate(run_time=run_time).set(width=v._w0))
         elif getattr(v, "_mau_cu", None) is not None and v.get_stroke_color() != v._mau_cu:
             anim.append(v.animate(run_time=run_time).set_stroke(color=v._mau_cu))
     return anim
