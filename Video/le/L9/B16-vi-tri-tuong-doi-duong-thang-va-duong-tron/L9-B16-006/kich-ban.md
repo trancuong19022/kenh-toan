@@ -19,10 +19,9 @@ a) ∠ACB = 90° (góc nội tiếp chắn nửa đường tròn) ⇒ △ABC vu�
    B trung điểm cạnh huyền OM của △OCM vuông ⇒ CB = OM/2 = R ⇒ △OBC đều ⇒ đường cao CH cũng là trung tuyến ⇒ OH = R/2
    ⇒ CH² = OC² − OH² = 3R²/4 ⇒ CH = √3R/2.
 b) OA = OC, DA = DC (hai tiếp tuyến cắt nhau) ⇒ OD là trung trực của AC.
-   Gọi E = BC ∩ AD, K = BD ∩ CH. ∠ACE = 90° (kề bù ∠ACB). △DAC cân tại D ⇒ ∠DCA = ∠DAC; ∠DCE = 90° − ∠DCA,
-   ∠DEC = 90° − ∠DAC ⇒ ∠DCE = ∠DEC ⇒ DE = DC = DA ⇒ D trung điểm AE.
-   CH ∥ AE (cùng ⊥ AB). Ta-lét: △BDA (KH ∥ DA): KH/DA = BK/BD; △BDE (KC ∥ DE): KC/DE = BK/BD ⇒ KH/DA = KC/DE;
-   DA = DE ⇒ KH = KC ⇒ BD đi qua trung điểm K của CH.
+   Gọi K = BD ∩ CH. CH ∥ AD (cùng ⊥ AB). Từ câu a: BH = R/2, MH = 3R/2, MA = 3R, AB = 2R.
+   Ta-lét trong △BAD (KH ∥ AD): KH/AD = BH/BA = 1/4. Ta-lét trong △MAD (CH ∥ AD): CH/AD = MH/MA = 1/2.
+   ⇒ KH = AD/4 = CH/2 ⇒ K là trung điểm CH. (Không cần điểm E = BC ∩ AD — E nằm rất cao, hình phải thu nhỏ.)
 c) △OBC đều ⇒ ∠BOC = 60°. S(quạt OBC) = πR²·60/360 = πR²/6; S(OBC) = ½·OB·CH = √3R²/4.
    S(viên phân) = πR²/6 − √3R²/4 = (2π − 3√3)R²/12.
 
@@ -31,6 +30,6 @@ c) △OBC đều ⇒ ∠BOC = 60°. S(quạt OBC) = πR²·60/360 = πR²/6; S(O
 |---|---|---|
 | Canh1 | Đọc đề + vẽ hình | 01–05 |
 | Canh2 | Câu a: góc nội tiếp; Pythagore → MC; trung tuyến ứng cạnh huyền → △OBC đều → CH | 06–15 |
-| Canh3 | Câu b: trung trực; D trung điểm AE; Ta-lét hai lần → K trung điểm CH | 16–28 |
-| Canh4 | Câu c: tô viên phân → THỬ LÀM → HƯỚNG LÀM → SƠ ĐỒ 1 trang (đọc chậm 0.85) → GIẢI | 29–38 |
-Lời đọc: am-thanh\loi-doc.txt. Điểm phụ đặt tên: K = BD ∩ CH, E = BC ∩ (tiếp tuyến tại A) — đề không đặt tên, video gọi tên để trình bày.
+| Canh3 | Câu b: trung trực; Ta-lét trong △BAD và △MAD (số liệu câu a) → K trung điểm CH | 16–27 |
+| Canh4 | Câu c: tô viên phân → THỬ LÀM → HƯỚNG LÀM → SƠ ĐỒ 1 trang (đọc chậm 0.85) → GIẢI | 28–37 |
+Lời đọc: am-thanh\loi-doc.txt. Điểm phụ đặt tên: K = BD ∩ CH — đề không đặt tên, video gọi tên để trình bày.
