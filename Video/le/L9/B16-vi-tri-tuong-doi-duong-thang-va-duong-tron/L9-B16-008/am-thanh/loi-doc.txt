@@ -1,0 +1,42 @@
+# L9-B16-008 — lời đọc (viết theo cách đọc). Kịch bản: kich-ban.md (NHÁP; đề gốc in sai, đã sửa theo nghĩa).
+# Cảnh 1 (đề): 01–04.
+01 | Đề bài như sau. Cho đường tròn tâm o, bán kính rờ, và điểm ét với o ét lớn hơn rờ. Vẽ hai tiếp tuyến ét a, ét bê với đường tròn o, a và bê là các tiếp điểm. Nối o ét cắt đoạn thẳng a bê tại điểm hát. [nghi:2.5]
+02 | Câu a, chứng minh bốn điểm ét, a, o, bê cùng thuộc một đường tròn. Câu bê, chứng minh o ét vuông góc với a bê, và bốn lần o hát nhân hát ét bằng a bê bình phương.
+03 | Câu xê, vẽ đường kính a xê của đường tròn o. Đường thẳng vuông góc với a xê tại o lần lượt cắt các đường thẳng bê xê và ét bê tại ca và nờ. Hai đường thẳng ét ca và o bê cắt nhau tại quy. Chứng minh quy nờ vuông góc với ét o.
+04 | Câu đê, giả sử ét o bằng ba rờ. Tính độ dài ét a và diện tích tứ giác ét a xê bê theo rờ. [nghi:2.5]
+# Cảnh 2 (câu a): 05–07.
+05 | Câu a. Ta tạo hai tam giác vuông có chung cạnh huyền. Đó là tam giác o a ét và tam giác o bê ét, vuông tại a và bê vì ét a, ét bê là tiếp tuyến, cạnh huyền chung là o ét.
+06 | Gọi i là trung điểm của o ét. Theo tính chất đường trung tuyến ứng với cạnh huyền, i a bằng i o bằng i ét, và i bê bằng i o bằng i ét.
+07 | Suy ra i a bằng i bê bằng i o bằng i ét. Vậy bốn điểm ét, a, o, bê cùng thuộc đường tròn tâm i, bán kính một phần hai o ét. [nghi:2.5]
+# Cảnh 3 (câu b): 08–13.
+08 | Câu bê. Ý thứ nhất, o a bằng o bê, cùng bằng bán kính, và ét a bằng ét bê, tính chất hai tiếp tuyến cắt nhau.
+09 | Suy ra o ét là đường trung trực của a bê, nên o ét vuông góc với a bê tại hát, và hát là trung điểm của a bê. [nghi:2.5]
+10 | Ý thứ hai, góc hát a o và góc hát ét a cùng phụ với góc hát a ét, nên bằng nhau.
+11 | Xét tam giác hát a o và tam giác hát ét a, có góc a hát o bằng góc ét hát a bằng chín mươi độ, và góc hát a o bằng góc hát ét a.
+12 | Suy ra hai tam giác đồng dạng, nên a hát trên ét hát bằng o hát trên a hát, hay a hát bình phương bằng o hát nhân hát ét.
+13 | Mà a bê bằng hai a hát, nên a bê bình phương bằng bốn a hát bình phương, bằng bốn o hát nhân hát ét. [nghi:2.5]
+# Cảnh 4 (câu c: 14 → thử làm 15 → hướng làm 16 → sơ đồ 17–21, đọc chậm 0.85 → giải 22–28).
+14 | Câu xê. Ta vẽ đường kính a xê, đường thẳng vuông góc với a xê tại o, cắt bê xê tại ca và cắt ét bê tại nờ, rồi nối ét ca cắt o bê tại quy.
+15 | Thử làm trước khi xem sơ đồ nhé. [nghi:4]
+16 | Trong tam giác ét o quy, ét bê đã là một đường cao, vì ét bê vuông góc với o bê. Nếu o ca cũng là đường cao, thì nờ là trực tâm. [nghi:2.5]
+17 | Muốn có quy nờ vuông góc với ét o, ta chứng minh nờ là trực tâm của tam giác ét o quy.
+18 | Muốn vậy, cần hai đường cao. Ét bê vuông góc với o quy thì có sẵn. Còn o ca vuông góc với ét quy, tức là ét ca vuông góc với o ca.
+19 | Ét ca vuông góc với o ca khi tứ giác a o ca ét là hình chữ nhật.
+20 | Muốn vậy, cần o ca song song và bằng a ét. Hai đoạn này bằng nhau nhờ hai tam giác bằng nhau a o ét và o xê ca, vì bê xê song song với o ét.
+21 | Nhìn vào sơ đồ, đi từ trên xuống giúp ta tìm ra hướng giải, còn đi từ dưới lên là cách ta trình bày. [nghi:2.5]
+22 | Bây giờ ta trình bày từ dưới lên. Góc a bê xê bằng chín mươi độ, vì là góc nội tiếp chắn nửa đường tròn, nên bê xê vuông góc với a bê. Mà o ét vuông góc với a bê, nên bê xê song song với o ét.
+23 | Xét tam giác a o ét và tam giác o xê ca, có góc o a ét bằng góc xê o ca bằng chín mươi độ, o a bằng o xê, và góc a o ét bằng góc o xê ca, vì là hai góc đồng vị.
+24 | Suy ra hai tam giác bằng nhau, theo trường hợp góc, cạnh, góc. Nên o ca bằng a ét.
+25 | Lại có o ca và a ét cùng vuông góc với a xê, nên song song. Tứ giác a o ca ét có hai cạnh đối song song và bằng nhau, nên là hình bình hành. Lại có góc a vuông, nên là hình chữ nhật.
+26 | Suy ra ét ca vuông góc với o ca, tức là o nờ vuông góc với ét quy.
+27 | Trong tam giác ét o quy, ét bê vuông góc với o quy, và o nờ vuông góc với ét quy. Hai đường cao này cắt nhau tại nờ, nên nờ là trực tâm.
+28 | Vậy quy nờ vuông góc với ét o. [nghi:2.5]
+# Cảnh 5 (câu d): 29–36.
+29 | Câu đê. Với ét o bằng ba rờ, ta vẽ lại hình cho đúng số đo, và tô tứ giác ét a xê bê.
+30 | Tam giác o a ét vuông tại a, ét a bình phương bằng ét o bình phương trừ o a bình phương, bằng tám rờ bình phương, nên ét a bằng hai rờ căn hai.
+31 | Đường chéo a bê chia tứ giác thành hai tam giác ét a bê và a bê xê, có chung đáy a bê. Ta cần a bê, ét hát và bê xê.
+32 | Xét tam giác o hát a và tam giác o a ét, có góc o chung, góc o hát a bằng góc o a ét bằng chín mươi độ, nên hai tam giác đồng dạng. Suy ra o hát bằng o a bình phương chia o ét, bằng rờ trên ba.
+33 | Suy ra ét hát bằng ét o trừ o hát, bằng tám rờ trên ba. Và o hát là đường trung bình của tam giác a bê xê, nên bê xê bằng hai lần o hát, bằng hai rờ trên ba.
+34 | Theo định lí Pi-ta-go, a hát bình phương bằng o a bình phương trừ o hát bình phương, bằng tám rờ bình phương trên chín. Nên a hát bằng hai rờ căn hai trên ba, và a bê bằng bốn rờ căn hai trên ba.
+35 | Diện tích tứ giác bằng một phần hai a bê nhân ét hát, cộng một phần hai a bê nhân bê xê, tức là một phần hai a bê nhân tổng ét hát và bê xê.
+36 | Thay số, ta được một phần hai, nhân bốn rờ căn hai trên ba, nhân mười rờ trên ba, bằng hai mươi rờ bình phương căn hai trên chín. [nghi:2.5]

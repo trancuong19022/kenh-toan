@@ -427,6 +427,7 @@ class Trang:
     def __init__(self, tren, day, khe=0.16):
         self.tren, self.day, self.khe = tren, day, khe
         self.dong, self.ghim = [], []
+        self._y = None          # mép trên dòng kế tiếp (tính theo vị trí ĐÍCH, kể cả khi hoạt cảnh lật chưa chạy)
 
     def _xep(self, ds):
         y, an = self.tren, []
@@ -441,13 +442,15 @@ class Trang:
         """Lật trang chủ động: chỉ giữ các dòng trong `giu` (+ dòng ghim)."""
         giu = [g for g in self.dong if g in self.ghim or any(g is x for x in giu)]
         an = [FadeOut(g) for g in self.dong if not any(g is x for x in giu)]
-        a2, _ = self._xep(giu)
+        a2, self._y = self._xep(giu)
         self.dong = giu
         return an + a2
 
     def them(self, m, ghim=False, hien_m=None):
         """hien_m: chỉ hiện các phần này của m lúc này (phần còn lại hiện sau, vd khung Phương pháp 2 nhịp)."""
-        y = self.dong[-1].get_bottom()[1] - self.khe if self.dong else self.tren
+        # 2026-12-17: lat(giu=…) rồi them() trong CÙNG một nhịp → dòng ghim chưa dời (animate chưa chạy) → trước đây
+        # dòng mới rơi xuống dưới vị trí CŨ, để hở một khoảng trống. Nay lấy vị trí đích đã tính (self._y).
+        y = self._y if self._y is not None else (self.dong[-1].get_bottom()[1] - self.khe if self.dong else self.tren)
         m.align_to([X0, 0, 0], LEFT).align_to([0, y, 0], UP)
         an = []
         if m.get_bottom()[1] < self.day:
@@ -457,6 +460,7 @@ class Trang:
             if m.get_bottom()[1] < self.day:
                 print(f"[kiem] dòng cao quá, vẫn không vừa trang: đáy {m.get_bottom()[1]:.2f} < {self.day:.2f}")
         self.dong.append(m)
+        self._y = m.get_bottom()[1] - self.khe
         if ghim:
             self.ghim.append(m)
         return an + [hien(VGroup(*hien_m) if hien_m else m)]

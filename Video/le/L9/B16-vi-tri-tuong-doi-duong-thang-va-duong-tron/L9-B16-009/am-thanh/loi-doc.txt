@@ -1,0 +1,46 @@
+# L9-B16-009 — lời đọc (viết theo cách đọc). Kịch bản: kich-ban.md (NHÁP, Claude tự dựng theo lời thầy 2026-12-17).
+# Cảnh 1 (đề): 01–05.
+01 | Đề bài như sau. Cho điểm ét nằm ngoài đường tròn tâm o, bán kính rờ. Kẻ ét a là tiếp tuyến, a là tiếp điểm. Kẻ dây a bê vuông góc với đoạn thẳng o ét tại hát.
+02 | Kẻ a đê là đường kính của đường tròn o, ét đê cắt đường tròn o tại xê. [nghi:2.5]
+03 | Câu a, chứng minh ét bê là tiếp tuyến của đường tròn o, và bốn điểm a, hát, xê, ét cùng thuộc một đường tròn.
+04 | Câu bê, chứng minh hát bê là tia phân giác của góc đê hát xê.
+05 | Câu xê, giả sử o ét bằng hai rờ. Tính diện tích hình viên phân giới hạn bởi dây a bê và cung nhỏ a bê. [nghi:2.5]
+# Cảnh 2 (câu a): 06–14.
+06 | Câu a. Ý thứ nhất, tam giác o a bê cân tại o, vì o a bằng o bê. Đường cao o hát cũng là đường trung tuyến, nên hát là trung điểm của a bê.
+07 | Suy ra o ét là đường trung trực của a bê, nên ét a bằng ét bê.
+08 | Xét tam giác o a ét và tam giác o bê ét, có o a bằng o bê, ét a bằng ét bê, cạnh o ét chung. Nên hai tam giác bằng nhau, theo trường hợp cạnh, cạnh, cạnh.
+09 | Suy ra góc o bê ét bằng góc o a ét, bằng chín mươi độ. Vậy ét bê vuông góc với o bê tại bê, nên ét bê là tiếp tuyến của đường tròn o. [nghi:2.5]
+10 | Ý thứ hai, ta tạo hai tam giác vuông có chung cạnh huyền a ét.
+11 | Góc a xê đê bằng chín mươi độ, vì là góc nội tiếp chắn nửa đường tròn, nên góc a xê ét cũng bằng chín mươi độ. Tam giác a xê ét vuông tại xê.
+12 | Lại có a hát vuông góc với o ét, nên tam giác a hát ét vuông tại hát.
+13 | Gọi i là trung điểm của a ét. Theo tính chất đường trung tuyến ứng với cạnh huyền, i xê bằng i hát bằng i a bằng i ét.
+14 | Vậy bốn điểm a, hát, xê, ét cùng thuộc đường tròn tâm i, đường kính a ét. [nghi:2.5]
+# Cảnh 3 (câu b): 15–27.
+15 | Câu bê. Vì hát bê vuông góc với o ét, để có góc bê hát xê bằng góc bê hát đê, ta chỉ cần chứng minh góc ét hát xê bằng góc o hát đê.
+16 | Trước hết, xét tam giác ét hát a và tam giác ét a o, có góc ét chung, và góc ét hát a bằng góc ét a o bằng chín mươi độ. Nên hai tam giác đồng dạng, ét a bình phương bằng ét hát nhân ét o.
+17 | Xét tam giác ét xê a và tam giác ét a đê, có góc ét chung, và góc ét xê a bằng góc ét a đê bằng chín mươi độ. Nên hai tam giác đồng dạng, ét a bình phương bằng ét xê nhân ét đê.
+18 | Suy ra ét hát nhân ét o bằng ét xê nhân ét đê, hay ét hát trên ét đê bằng ét xê trên ét o.
+19 | Xét tam giác ét hát xê và tam giác ét đê o, có góc ét chung, và ét hát trên ét đê bằng ét xê trên ét o. Nên hai tam giác đồng dạng, theo trường hợp cạnh, góc, cạnh.
+20 | Suy ra góc ét hát xê bằng góc ét đê o. [nghi:2.5]
+21 | Tương tự, xét tam giác o hát a và tam giác o a ét, có góc o chung, và góc o hát a bằng góc o a ét bằng chín mươi độ. Nên hai tam giác đồng dạng, o a bình phương bằng o hát nhân o ét.
+22 | Mà o đê bằng o a, nên o đê bình phương bằng o hát nhân o ét, hay o hát trên o đê bằng o đê trên o ét.
+23 | Xét tam giác o hát đê và tam giác o đê ét, có góc o chung, và o hát trên o đê bằng o đê trên o ét. Nên hai tam giác đồng dạng, theo trường hợp cạnh, góc, cạnh.
+24 | Suy ra góc o hát đê bằng góc o đê ét. [nghi:2.5]
+25 | Từ đó, góc ét hát xê bằng góc o hát đê, vì cùng bằng góc o đê ét.
+26 | Nên góc bê hát xê bằng chín mươi độ trừ góc ét hát xê, bằng chín mươi độ trừ góc o hát đê, bằng góc bê hát đê.
+27 | Vậy hát bê là tia phân giác của góc đê hát xê. [nghi:2.5]
+# Cảnh 4 (câu c: 28 → thử làm 29 → hướng làm 30 → sơ đồ 31–34, đọc chậm 0.85 → giải 35–41).
+28 | Câu xê. Với o ét bằng hai rờ, ta tô hình viên phân giới hạn bởi dây a bê và cung nhỏ a bê.
+29 | Thử làm trước khi xem sơ đồ nhé. [nghi:4]
+30 | Hình viên phân bằng hình quạt o a bê bỏ đi tam giác o a bê. Ta cần góc a o bê, đường cao o hát và cạnh đáy a bê. Gọi ca là trung điểm của o ét. [nghi:2.5]
+31 | Diện tích viên phân bằng diện tích hình quạt o a bê trừ diện tích tam giác o a bê.
+32 | Hình quạt cần góc a o bê, bằng hai lần góc a o ét. Tam giác o a bê cần cạnh đáy a bê và đường cao o hát.
+33 | Cả hai đều có từ tam giác o a ca đều, vì a ca bằng một phần hai o ét, bằng rờ.
+34 | Nhìn vào sơ đồ, đi từ trên xuống giúp ta tìm ra hướng giải, còn đi từ dưới lên là cách ta trình bày. [nghi:2.5]
+35 | Bây giờ ta trình bày từ dưới lên. Tam giác o a ét vuông tại a, ca là trung điểm của cạnh huyền o ét, nên a ca bằng o ca bằng rờ, bằng o a.
+36 | Suy ra tam giác o a ca đều, góc a o ét bằng sáu mươi độ, nên góc a o bê bằng một trăm hai mươi độ.
+37 | Diện tích hình quạt o a bê bằng pi rờ bình phương nhân một trăm hai mươi, chia ba trăm sáu mươi, bằng pi rờ bình phương trên ba. [nghi:2.5]
+38 | Trong tam giác đều o a ca, đường cao a hát cũng là đường trung tuyến, nên o hát bằng rờ trên hai.
+39 | Theo định lí Pi-ta-go, a hát bình phương bằng o a bình phương trừ o hát bình phương, bằng ba rờ bình phương trên bốn. Nên a hát bằng rờ căn ba trên hai, và a bê bằng rờ căn ba.
+40 | Diện tích tam giác o a bê bằng một phần hai a bê nhân o hát, bằng rờ bình phương căn ba trên bốn.
+41 | Vậy diện tích hình viên phân bằng pi rờ bình phương trên ba trừ rờ bình phương căn ba trên bốn, bằng bốn pi trừ ba căn ba, tất cả nhân rờ bình phương, trên mười hai. [nghi:2.5]

@@ -1,0 +1,44 @@
+# L9-B16-010 — lời đọc (viết theo cách đọc). Kịch bản: kich-ban.md (NHÁP, Claude tự dựng theo lời thầy 2026-12-17).
+# Cảnh 1 (đề): 01–04.
+01 | Đề bài như sau. Điểm e nằm ngoài đường tròn tâm o, bán kính rờ. Từ e vẽ hai tiếp tuyến e a, e bê đến đường tròn o, với a, bê là các tiếp điểm. Đường thẳng o e cắt đường thẳng a bê tại hát. [nghi:2.5]
+02 | Câu a, chứng minh e o vuông góc với a bê, và bốn điểm e, a, o, bê cùng thuộc một đường tròn.
+03 | Câu bê, vẽ đường kính a ca, đường thẳng e ca cắt đường tròn o tại điểm thứ hai là xê. Kẻ o đê vuông góc với ca xê tại đê, tiếp tuyến với đường tròn o tại ca cắt đường thẳng o đê tại ép. Chứng minh o ca bình phương bằng o đê nhân o ép, và ba điểm a, bê, ép thẳng hàng.
+04 | Câu xê, cho a bê bằng rờ căn ba. Tính diện tích tứ giác a e ép ca theo rờ. [nghi:2.5]
+# Cảnh 2 (câu a): 05–12.
+05 | Câu a. Ý thứ nhất, để chứng minh e o vuông góc với a bê, ta chứng minh e o là đường trung trực của a bê.
+06 | Ta có o a bằng o bê, cùng bằng bán kính, và e a bằng e bê, tính chất hai tiếp tuyến cắt nhau.
+07 | Suy ra e o là đường trung trực của a bê, nên e o vuông góc với a bê tại hát. [nghi:2.5]
+08 | Ý thứ hai, ta tạo hai tam giác vuông có chung cạnh huyền. Đó là tam giác o a e và tam giác o bê e, cạnh huyền chung là o e. Gọi i là trung điểm của o e.
+09 | Tam giác o a e vuông tại a, nên a i là đường trung tuyến ứng với cạnh huyền, a i bằng i o bằng i e.
+10 | Tương tự, tam giác o bê e vuông tại bê, nên bê i bằng i o bằng i e.
+11 | Suy ra i a bằng i bê bằng i o bằng i e.
+12 | Vậy bốn điểm e, a, o, bê cùng thuộc đường tròn tâm i, bán kính một phần hai o e. [nghi:2.5]
+# Cảnh 3 (câu b): 13–24.
+13 | Câu bê. Ý thứ nhất, xét tam giác o đê ca và tam giác o ca ép, có góc o chung, và góc o đê ca bằng góc o ca ép bằng chín mươi độ.
+14 | Suy ra hai tam giác đồng dạng, nên o đê trên o ca bằng o ca trên o ép, hay o ca bình phương bằng o đê nhân o ép. [nghi:2.5]
+15 | Ý thứ hai, để chứng minh ba điểm a, bê, ép thẳng hàng, ta chứng minh hát ép vuông góc với o e. Khi đó hát ép và a bê cùng vuông góc với o e tại hát, nên trùng nhau.
+16 | Xét tam giác o hát a và tam giác o a e, có góc o chung, và góc o hát a bằng góc o a e bằng chín mươi độ.
+17 | Suy ra hai tam giác đồng dạng, nên o a bình phương bằng o hát nhân o e.
+18 | Mà o a bằng o ca, nên o hát nhân o e bằng o đê nhân o ép, hay o hát trên o ép bằng o đê trên o e.
+19 | Xét tam giác o hát ép và tam giác o đê e, có góc o chung, và o hát trên o ép bằng o đê trên o e.
+20 | Suy ra hai tam giác đồng dạng, theo trường hợp cạnh, góc, cạnh.
+21 | Nên góc o hát ép bằng góc o đê e, bằng chín mươi độ. Vậy hát ép vuông góc với o e.
+22 | Mà a bê cũng vuông góc với o e tại hát. Qua điểm hát chỉ có một đường thẳng vuông góc với o e.
+23 | Do đó đường thẳng hát ép trùng với đường thẳng a bê.
+24 | Vậy ba điểm a, bê, ép thẳng hàng. [nghi:2.5]
+# Cảnh 4 (câu c: 25 → thử làm 26 → hướng làm 27 → sơ đồ 28–31, đọc chậm 0.85 → giải 32–39).
+25 | Câu xê. Với a bê bằng rờ căn ba, ta vẽ lại hình cho đúng số đo, rồi tô tứ giác a e ép ca.
+26 | Thử làm trước khi xem sơ đồ nhé. [nghi:4]
+27 | Tứ giác a e ép ca có e a và ép ca cùng vuông góc với a ca, nên là hình thang vuông, đường cao a ca bằng hai rờ. Ta cần hai đáy e a và ép ca. [nghi:2.5]
+28 | Diện tích hình thang vuông bằng một phần hai, tổng hai đáy e a và ép ca, nhân với đường cao a ca.
+29 | Đáy e a tính bằng định lí Pi-ta-go, khi biết o e. Đáy ép ca tính nhờ hai tam giác đồng dạng a ca ép và a hát o.
+30 | O e tính từ tam giác o hát a đồng dạng với tam giác o a e ở câu bê, khi biết o hát.
+31 | Còn o hát và a hát có ngay, vì hát là trung điểm của a bê.
+32 | Bây giờ ta trình bày từ dưới lên. Hát là trung điểm của a bê, nên a hát bằng rờ căn ba trên hai.
+33 | Theo định lí Pi-ta-go trong tam giác o hát a, o hát bình phương bằng o a bình phương trừ a hát bình phương, bằng rờ bình phương trên bốn, nên o hát bằng rờ trên hai.
+34 | Từ câu bê, o a bình phương bằng o hát nhân o e, nên o e bằng hai rờ. Suy ra e a bình phương bằng o e bình phương trừ o a bình phương, bằng ba rờ bình phương, e a bằng rờ căn ba.
+35 | Xét tam giác a ca ép và tam giác a hát o, có góc a chung, và góc a ca ép bằng góc a hát o bằng chín mươi độ.
+36 | Suy ra hai tam giác đồng dạng, nên ca ép trên hát o bằng a ca trên a hát.
+37 | Do đó ca ép bằng o hát nhân a ca chia a hát, bằng hai rờ căn ba trên ba.
+38 | E a và ép ca cùng vuông góc với a ca, nên tứ giác a e ép ca là hình thang vuông, đường cao a ca bằng hai rờ.
+39 | Vậy diện tích tứ giác a e ép ca bằng một phần hai, tổng rờ căn ba và hai rờ căn ba trên ba, nhân hai rờ, bằng năm rờ bình phương căn ba trên ba. [nghi:2.5]

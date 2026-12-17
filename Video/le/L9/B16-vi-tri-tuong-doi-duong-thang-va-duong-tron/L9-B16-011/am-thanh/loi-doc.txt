@@ -1,0 +1,37 @@
+# L9-B16-011 — lời đọc (viết theo cách đọc). Kịch bản: kich-ban.md (NHÁP, Claude tự dựng theo lời thầy 2026-12-17).
+# Cảnh 1 (đề): 01–05.
+01 | Đề bài như sau. Cho đường tròn tâm o, bán kính rờ, và điểm a nằm ngoài đường tròn sao cho o a bằng rờ căn hai. Từ a kẻ hai tiếp tuyến a bê, a xê đến đường tròn, bê và xê là hai tiếp điểm.
+02 | Gọi hát là giao điểm của o a và bê xê. Kẻ đường kính bê e của đường tròn o. [nghi:2.5]
+03 | Câu a, chứng minh bốn điểm a, bê, o, xê cùng thuộc một đường tròn, và xê e song song với o a.
+04 | Câu bê, đường thẳng a e cắt đường tròn o tại điểm thứ hai là mờ. Chứng minh a mờ nhân a e bằng a hát nhân a o.
+05 | Câu xê, tính theo rờ độ dài đoạn thẳng xê e, độ dài cung nhỏ bê xê, và diện tích hình quạt tròn giới hạn bởi hai bán kính o bê, o xê và cung nhỏ bê xê. [nghi:2.5]
+# Cảnh 2 (câu a): 06–12.
+06 | Câu a. Ý thứ nhất, ta tạo hai tam giác vuông có chung cạnh huyền. Đó là tam giác o bê a và tam giác o xê a, cạnh huyền chung là o a. Gọi i là trung điểm của o a.
+07 | Tam giác o bê a vuông tại bê, vì a bê là tiếp tuyến, nên bê i là đường trung tuyến ứng với cạnh huyền, bê i bằng i o bằng i a.
+08 | Tương tự, tam giác o xê a vuông tại xê, nên xê i bằng i o bằng i a.
+09 | Suy ra i a bằng i bê bằng i o bằng i xê. Vậy bốn điểm a, bê, o, xê cùng thuộc đường tròn tâm i, bán kính một phần hai o a. [nghi:2.5]
+10 | Ý thứ hai, ta có o bê bằng o xê, cùng bằng bán kính, và a bê bằng a xê, tính chất hai tiếp tuyến cắt nhau. Nên o a là đường trung trực của bê xê, o a vuông góc với bê xê.
+11 | Mặt khác, góc bê xê e bằng chín mươi độ, vì là góc nội tiếp chắn nửa đường tròn, nên xê e vuông góc với bê xê.
+12 | Hai đường thẳng xê e và o a cùng vuông góc với bê xê, nên xê e song song với o a. [nghi:2.5]
+# Cảnh 3 (câu b): 13–19.
+13 | Câu bê. Để chứng minh a mờ nhân a e bằng a hát nhân a o, ta chứng minh cả hai tích cùng bằng a bê bình phương.
+14 | Góc bê mờ e bằng chín mươi độ, vì là góc nội tiếp chắn nửa đường tròn, nên bê mờ vuông góc với a e.
+15 | Xét tam giác a mờ bê và tam giác a bê e, có góc a chung, và góc a mờ bê bằng góc a bê e bằng chín mươi độ.
+16 | Suy ra hai tam giác đồng dạng, nên a mờ trên a bê bằng a bê trên a e, hay a bê bình phương bằng a mờ nhân a e. [nghi:2.5]
+17 | Xét tam giác a hát bê và tam giác a bê o, có góc a chung, và góc a hát bê bằng góc a bê o bằng chín mươi độ.
+18 | Suy ra hai tam giác đồng dạng, nên a hát trên a bê bằng a bê trên a o, hay a bê bình phương bằng a hát nhân a o.
+19 | Vậy a mờ nhân a e bằng a hát nhân a o. [nghi:2.5]
+# Cảnh 4 (câu c: 20 → thử làm 21 → hướng làm 22 → sơ đồ 23–26, đọc chậm 0.85 → giải 27–32).
+20 | Câu xê. Với o a bằng rờ căn hai, ta vẽ lại hình cho đúng số đo, rồi tô hình quạt o bê xê.
+21 | Thử làm trước khi xem sơ đồ nhé. [nghi:4]
+22 | Cả ba đại lượng đều cần số đo góc bê o xê. Còn xê e tính bằng định lí Pi-ta-go trong tam giác bê xê e vuông tại xê. [nghi:2.5]
+23 | Xê e bình phương bằng bê e bình phương trừ bê xê bình phương. Độ dài cung và diện tích quạt tính theo công thức, với nờ là số đo góc bê o xê.
+24 | Bê xê tính bằng định lí Pi-ta-go trong tam giác bê o xê, vuông tại o.
+25 | Góc bê o xê bằng hai lần góc bê o a. Góc bê o a bằng bốn mươi lăm độ, vì tam giác o bê a vuông cân, khi a bê bằng rờ.
+26 | Nhìn vào sơ đồ, đi từ trên xuống giúp ta tìm ra hướng giải, còn đi từ dưới lên là cách ta trình bày. [nghi:2.5]
+27 | Bây giờ ta trình bày từ dưới lên. Tam giác o bê a vuông tại bê, a bê bình phương bằng o a bình phương trừ o bê bình phương, bằng rờ bình phương, nên a bê bằng rờ.
+28 | Suy ra tam giác o bê a vuông cân tại bê, góc bê o a bằng bốn mươi lăm độ. O a là tia phân giác của góc bê o xê, nên góc bê o xê bằng chín mươi độ.
+29 | Tam giác bê o xê vuông tại o, bê xê bình phương bằng o bê bình phương cộng o xê bình phương, bằng hai rờ bình phương, nên bê xê bằng rờ căn hai.
+30 | Tam giác bê xê e vuông tại xê, xê e bình phương bằng bê e bình phương trừ bê xê bình phương, bằng bốn rờ bình phương trừ hai rờ bình phương, bằng hai rờ bình phương. Vậy xê e bằng rờ căn hai.
+31 | Độ dài cung nhỏ bê xê bằng pi rờ nhân chín mươi, chia một trăm tám mươi, bằng pi rờ trên hai.
+32 | Diện tích hình quạt o bê xê bằng pi rờ bình phương nhân chín mươi, chia ba trăm sáu mươi, bằng pi rờ bình phương trên bốn. [nghi:2.5]
