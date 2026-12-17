@@ -90,7 +90,10 @@ Bản cũ (trước khi làm lại từ đầu): VIEC-CAN-LAM-cu-2026-12-10.md �
   41–44, chữ cỡ 30); nhãn H đặt cố định góc trên-phải. Dựng lại -ql → nhap-canh3.mp4, nhap-canh4.mp4 — CHỜ DUYỆT.
   Thầy (2026-12-16) "điểm không bị đè lên các đoạn": thư viện hinh_phang.dat_nhan_toi_uu + kiem_nhan (né đủ nét, chấm, nhãn;
   nhãn phải rõ của điểm mình); hinh(..., nhan_cho="a"|"b"|"c") bộ nét theo giai đoạn; ô vuông H chuyển sang góc OHB;
-  kiem_nhan_002.py: 0 lỗi cả 5 biến thể hình. Dựng lại -ql 4 cảnh (nhap-canh1–4.mp4, anh-ghep-canh1–4.png) — CHỜ DUYỆT.
+  kiem_nhan_002.py: 0 lỗi cả 5 biến thể hình. Dựng lại -ql 4 cảnh (nhap-canh1–4.mp4, anh-ghep-canh1–4.png) — thầy DUYỆT.
+  **2026-12-17: -qh cả 4 cảnh + ghép → xuat\L9-B16-002.mp4 (1080×1920, 60 fps, 5:40, 41 MB) — bản TikTok XONG.**
+  YouTube để sau (thầy: "yt từ từ"): CÒN youtube.txt; thumbnail_l9_b16_002.py đã viết (dọc ổn; ngang tiêu đề đè hình
+  → dời hình sang phải / chữ nhỏ lại) — ảnh chưa chép vào xuat\.
 
 ## Việc tiếp theo
 (trống)
