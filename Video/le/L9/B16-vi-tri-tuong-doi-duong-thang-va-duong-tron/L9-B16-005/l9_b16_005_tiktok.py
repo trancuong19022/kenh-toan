@@ -34,6 +34,7 @@ cau_hinh_ngang(__file__)                         # LoiDoc → am-thanh của BÀ
 config.frame_size = (1080, 1920) if _b1._cao_px >= 1080 else (270, 480)
 config.frame_width, config.frame_height = RONG_TT, CAO_TT
 _b1._MOC = None
+MathTex.set_default(tex_template=tex_template)          # chữ Việt trong \text{} của công thức sơ đồ
 
 VANG, NGOC, DO_ = QUANG_MAU["vang"], QUANG_MAU["ngoc"], MAU_SANG
 S3 = np.sqrt(3)
@@ -557,7 +558,7 @@ class Canh4(Scene):
         # 32 "Tam giác o xê mờ bằng tam giác o a mờ, vuông tại a. Tam giác mờ xê đê bằng một nửa tam giác a xê đê, vì mờ là trung điểm của a đê, mà tam giác a xê đê vuông tại xê."
         doc_t(s, 32,
               (None, lambda: toi(s, tOCM) + hn(n2, m2, "L2", mui_=["L2>S"]), 0.6),
-              ("tam giác o a mờ", lambda: toi(s, tOCM, (h["tgOAM"], "ngoc")), 0.4),
+              ("tam giác o a mờ", lambda: toi(s, tOCM, tOAM), 0.4),
               ("một nửa tam giác a xê đê", lambda: toi(s, tACD), 0.4),
               ("vuông tại xê", lambda: toi(s, tABC) + hn(n2, m2, "AC", "DK", mui_=["AC>L2", "DK>AC"]), 0.7))
         len2 = ["DK>AC", "AC>L2", "L2>S"]
@@ -589,16 +590,16 @@ class Canh4(Scene):
               ("mờ đê bằng mờ xê", lambda: toi(s, (MD, "vang"), (CM, "vang"), ve=[h["vach_M"]]), 0.5))
         # 38 "Vậy chu vi tam giác mờ xê đê bằng mờ xê cộng xê đê cộng đê mờ, bằng ba cộng hai căn ba, tất cả nhân rờ."
         doc_t(s, 38,
-              (None, lambda: toi(s, (h["tgMCD"], "vang")) + trang.them(
-                  dong(r"Vậy $P_{MCD} = MC + CD + DM = (3 + 2\sqrt3)R$.", khung=True)), 0.8),
+              (None, lambda: toi(s, tMCD) + trang.them(dong(r"$P_{MCD} = MC + CD + DM$")) + trang.them(
+                  dong(r"Vậy $P_{MCD} = (3 + 2\sqrt3)R$.", khung=True)), 0.8),
               (None, lambda: [], 0.8),
               (None, lambda: toi(s), 0.4))
         # 39 "Diện tích tam giác o a mờ bằng một phần hai o a nhân a mờ, bằng rờ bình phương căn ba trên hai, nên diện tích tam giác o xê mờ cũng bằng rờ bình phương căn ba trên hai."
         doc_t(s, 39,
               (None, lambda: trang.lat() + trang.them(dong(r"$S_{OAM} = \tfrac12 OA\cdot AM = \dfrac{\sqrt3R^2}{2}$")), 0.8),
               ("tam giác o a mờ", lambda: toi(s, tOAM), 0.4),
-              ("tam giác o xê mờ", lambda: toi(s, tOAM, (h["tgOCM"], "ngoc")) + trang.them(
-                  dong(r"$\Rightarrow S_{OCM} = S_{OAM} = \dfrac{\sqrt3R^2}{2}$ ($\triangle OCM = \triangle OAM$)")), 0.6))
+              ("tam giác o xê mờ", lambda: toi(s, tOAM, tOCM) + trang.them(dong(r"$\triangle OCM = \triangle OAM$ (câu a)"))
+               + trang.them(dong(r"$\Rightarrow S_{OCM} = S_{OAM} = \dfrac{\sqrt3R^2}{2}$")), 0.6))
         # 40 "Xét tam giác a bê xê vuông tại xê, a xê bình phương bằng a bê bình phương trừ bê xê bình phương, bằng ba rờ bình phương, nên a xê bằng rờ căn ba."
         doc_t(s, 40,
               (None, lambda: toi(s, tABC) + trang.them(dong(r"$AC^2 = AB^2 - BC^2 = 3R^2 \Rightarrow AC = \sqrt3R$")), 0.8),
@@ -608,8 +609,8 @@ class Canh4(Scene):
               (None, lambda: toi(s, tACD) + trang.them(dong(r"$S_{ACD} = \tfrac12 AC\cdot CD = \dfrac{3\sqrt3R^2}{2}$")), 0.8))
         # 42 "Mờ là trung điểm của a đê, nên diện tích tam giác mờ xê đê bằng một nửa diện tích tam giác a xê đê, bằng ba rờ bình phương căn ba trên bốn."
         doc_t(s, 42,
-              (None, lambda: toi(s, (h["tgMCD"], "vang")) + trang.them(
-                  dong(r"$M$ trung điểm $AD \Rightarrow S_{MCD} = \tfrac12 S_{ACD} = \dfrac{3\sqrt3R^2}{4}$")), 0.8))
+              (None, lambda: toi(s, tMCD) + trang.them(dong(r"$M$ là trung điểm của $AD$")) + trang.them(
+                  dong(r"$\Rightarrow S_{MCD} = \tfrac12 S_{ACD} = \dfrac{3\sqrt3R^2}{4}$")), 0.8))
         # 43 "Vậy diện tích tứ giác o xê đê mờ bằng rờ bình phương căn ba trên hai cộng ba rờ bình phương căn ba trên bốn, bằng năm rờ bình phương căn ba trên bốn."
         doc_t(s, 43,
               (None, lambda: toi(s, tq) + trang.them(dong(

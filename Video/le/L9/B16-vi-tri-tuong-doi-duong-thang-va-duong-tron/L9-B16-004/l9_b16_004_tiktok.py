@@ -33,6 +33,7 @@ cau_hinh_ngang(__file__)                         # LoiDoc → am-thanh của BÀ
 config.frame_size = (1080, 1920) if _b1._cao_px >= 1080 else (270, 480)
 config.frame_width, config.frame_height = RONG_TT, CAO_TT
 _b1._MOC = None
+MathTex.set_default(tex_template=tex_template)          # chữ Việt trong \text{} của công thức sơ đồ
 
 VANG, NGOC, DO_ = QUANG_MAU["vang"], QUANG_MAU["ngoc"], MAU_SANG
 
@@ -512,19 +513,20 @@ def so_do(loai, tren, day, co=30):
     if loai == "chu_vi":
         n = {"P": nut(("P", r"= AC + CM + l_{AM}")),
              "L2": nut(("CM", "= AC"), ("l_{AM}", r"= \dfrac{\pi R\cdot n^\circ}{180}"), ly=r"câu a; $n^\circ = \widehat{AOM}$"),
-             "AC": nut(("AC", r"= OA\cdot\tan\widehat{AOC}"), ly=r"$\triangle AOC$ vuông tại $A$"),
-             "AOC": nut((r"\widehat{AOC}", r"= \tfrac12\widehat{AOM}"), ly=r"$OC$ là tia phân giác"),
-             "AOM": nut((r"\widehat{AOM}", r"= 60^\circ"), ly=r"$\triangle AOM$ đều")}
-        tang = ["P", "L2", "AC", "AOC", "AOM", "DK"]
-        dk = r"OA = OM = R,\ \widehat{BAM} = 60^\circ"
+             "AC": nut(("AC", r"= OA\cdot\tan\widehat{AOC}"), (r"\widehat{AOC}", r"= \tfrac12\widehat{AOM}"),
+                       ly=r"$\triangle AOC$ vuông tại $A$; $OC$ là tia phân giác"),
+             "AOM": nut((r"\widehat{AOM}", r"= 60^\circ"), ly=r"$\triangle AOM$ đều ($OA = OM$, $\widehat{BAM} = 60^\circ$)")}
+        tang = ["P", "L2", "AC", "AOM"]
+        dk = None
     else:
         n = {"S": nut(("S", r"= S_{OACM} - S_{\text{quạt } OAM}")),
              "L2": nut(("S_{OACM}", r"= 2S_{OAC} = OA\cdot AC"), (r"S_{\text{quạt}}", r"= \dfrac{\pi R^2\cdot n^\circ}{360}"),
                        ly=r"$\triangle OAC = \triangle OMC$; $n^\circ = \widehat{AOM}$")}
         tang = ["S", "L2", "DK"]
         dk = r"AC,\ \widehat{AOM}\ \text{(nhánh chu vi)}"
-    d = MathTex(dk, font_size=co * 0.9, color=WHITE)
-    n["DK"] = VGroup(d, SurroundingRectangle(d, color=VANG_DE, buff=0.1, stroke_width=1.8, corner_radius=0.05))
+    if dk:
+        d = MathTex(dk, font_size=co * 0.9, color=WHITE)
+        n["DK"] = VGroup(d, SurroundingRectangle(d, color=VANG_DE, buff=0.1, stroke_width=1.8, corner_radius=0.05))
     rong = X1 - X0
     cao = [n[a].height for a in tang]
     k = min([1.0] + [rong / n[a].width for a in tang] + [(tren - day - 0.4 * (len(tang) - 1)) / sum(cao)])
@@ -624,11 +626,11 @@ class Canh4(Scene):
               (None, lambda: toi(s, (cung, "vang"), gAOM), 0.4),
               ("tam giác a o mờ đều", lambda: toi(s, tAOM) + hn(n1, m1, "AOM"), 0.6),
               ("o a bằng o mờ", lambda: toi(s, tAOM, AO, OM), 0.35),
-              ("góc bê a mờ", lambda: toi(s, tAOM, h["gocBAM"]) + hn(n1, m1, "DK", mui_=["DK>AOM"]), 0.6))
+              ("góc bê a mờ", lambda: toi(s, tAOM, h["gocBAM"]), 0.6))
         # 35 "A xê tính trong tam giác a o xê vuông tại a, với góc a o xê bằng ba mươi độ, vì o xê là tia phân giác của góc a o mờ."
         doc_t(s, 35,
               (None, lambda: toi(s, tAOC) + hn(n1, m1, "AC", mui_=["AC>L2"]), 0.6),
-              ("góc a o xê bằng", lambda: toi(s, gAOC) + hn(n1, m1, "AOC", mui_=["AOC>AC", "AOM>AOC"]), 0.7),
+              ("góc a o xê bằng", lambda: toi(s, gAOC) + [GrowArrow(m1["AOM>AC"])], 0.7),
               ("tia phân giác", lambda: toi(s, gAOC, gCOM), 0.4))
         trang1 = VGroup(tieu1, *n1.values(), *m1.values())
         # 36 "Nhánh thứ hai, diện tích phần hình bằng diện tích tứ giác o a xê mờ trừ diện tích hình quạt o a mờ. Tứ giác gồm hai tam giác bằng nhau o a xê và o mờ xê."

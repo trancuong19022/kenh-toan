@@ -97,10 +97,14 @@ Bản cũ (trước khi làm lại từ đầu): VIEC-CAN-LAM-cu-2026-12-10.md �
 
 - 4 BÀI MỚI (thầy gửi 2026-12-17, ảnh de-goc.png trong từng thư mục L9-B16-003…006): thầy bảo Claude TỰ LÀM lần lượt,
   xong bài nào dựng nháp có tiếng + gửi video, thầy DUYỆT GOM sau; được dùng tới 80% hạn mức TUẦN rồi dừng.
-  L9-B16-003 (nửa đường tròn, Ax, By, tiếp tuyến tại M cắt C, D; AC = R√3/3): kich-ban.md NHÁP (lời giải đã kiểm số),
-  loi-doc 01–47, giọng API cau_01–47 ĐỦ (sơ đồ 33–38 tốc độ 0.85); code l9_b16_003_tiktok.py Canh1–4 (Canh1 dựng câm
-  -ql ổn bố cục). CÒN: kiem_giong --cau 1-47 (moc_tu.json — bị dừng giữa chừng vì thầy chơi game, ngốn CPU) → dựng -ql
-  cả bài → sửa lỗi → nhap-ca-bai.mp4 + ảnh ghép → commit, gửi thầy. Rồi làm 004, 005, 006 (chưa giải).
+  2026-12-17 (máy "No folder"): CẢ 4 BÀI ĐÃ CÓ NHÁP -ql CÓ TIẾNG (nhap-ca-bai.mp4 + anh-ghep-canh1–4.png), đã gửi thầy,
+  CHỜ THẦY DUYỆT GOM → sửa theo góp ý → -qh → youtube.txt, thumbnail.
+  - 003 (4:57): câu b ý 2 đã đổi theo thầy: cộng góc (∠IOD = ∠IDO = ∠ODB; ∠ODB + ∠DOB = 90°), bỏ đường trung bình;
+    sơ đồ diện tích tách 2 trang. Còn hỏi thầy: câu c dùng tan (tỉ số lượng giác).
+  - 004 (4:49), 005 (4:18), 006 (3:50): kiem_nhan 0 lỗi. 006 câu b ý 2 dùng Ta-lét hai lần (△BAD, △MAD) với số liệu
+    câu a, không cần điểm E. 004 câu c cũng dùng tan.
+  - Lỗi đã gặp: MathTex mặc định KHÔNG có gói vietnam → chữ Việt trong \text{} lỗi LaTeX; file video thêm
+    `MathTex.set_default(tex_template=tex_template)` (có thể đưa vào manim_ultils — chờ thầy chọn).
   Máy D: .env đã có SAYDI_API_KEY (thầy dán 2026-12-17).
 
 ## Việc tiếp theo

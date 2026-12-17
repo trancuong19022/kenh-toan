@@ -33,6 +33,7 @@ cau_hinh_ngang(__file__)                         # LoiDoc → am-thanh của BÀ
 config.frame_size = (1080, 1920) if _b1._cao_px >= 1080 else (270, 480)
 config.frame_width, config.frame_height = RONG_TT, CAO_TT
 _b1._MOC = None
+MathTex.set_default(tex_template=tex_template)          # chữ Việt trong \text{} của công thức sơ đồ
 
 VANG, NGOC, DO_ = QUANG_MAU["vang"], QUANG_MAU["ngoc"], MAU_SANG
 S3 = np.sqrt(3)
@@ -561,7 +562,8 @@ class Canh4(Scene):
         # 37 "Vậy diện tích hình viên phân bằng pi rờ bình phương trên sáu trừ rờ bình phương căn ba trên bốn, bằng hai pi trừ ba căn ba, tất cả nhân rờ bình phương, trên mười hai."
         doc_t(s, 37,
               (None, lambda: toi(s) + [FadeIn(vp)] + trang.them(dong(
-                  r"Vậy $S_{\text{viên phân}} = \dfrac{\pi R^2}{6} - \dfrac{\sqrt3R^2}{4} = \dfrac{(2\pi - 3\sqrt3)R^2}{12}$.", khung=True)), 0.8),
+                  r"$S_{\text{viên phân}} = S_{\text{quạt } OBC} - S_{OBC} = \dfrac{\pi R^2}{6} - \dfrac{\sqrt3R^2}{4}$"))
+               + trang.them(dong(r"Vậy $S_{\text{viên phân}} = \dfrac{(2\pi - 3\sqrt3)R^2}{12}$.", khung=True)), 0.8),
               (None, lambda: [], 0.8),
               (None, lambda: toi(s), 0.5))
         nghi_canh(s)
