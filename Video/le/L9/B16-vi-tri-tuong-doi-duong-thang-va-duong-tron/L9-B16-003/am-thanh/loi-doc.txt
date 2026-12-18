@@ -29,7 +29,7 @@
 25 | Suy ra o thuộc đường tròn tâm i, đường kính xê đê.
 26 | Tam giác i o đê có i o bằng i đê nên cân tại i, suy ra góc i o đê bằng góc i đê o. Mà góc i đê o bằng góc o đê bê, theo tính chất hai tiếp tuyến cắt nhau. Do đó góc i o đê bằng góc o đê bê.
 27 | Tam giác o bê đê vuông tại bê, nên góc o đê bê cộng góc đê o bê bằng chín mươi độ. Suy ra góc i o đê cộng góc đê o bê bằng chín mươi độ, tức là góc i o bê bằng chín mươi độ, o i vuông góc với a bê.
-28 | Vậy a bê vuông góc với bán kính i o tại o, nên a bê là tiếp tuyến của đường tròn đường kính xê đê. [nghi:2.5]
+28 | Vậy a bê vuông góc với bán kính i o tại o, mà o thuộc đường tròn tâm i, nên a bê là tiếp tuyến của đường tròn đường kính xê đê. [nghi:2.5]
 # Cảnh 4 (câu c: vẽ hình 29 → thử làm 30 → hướng ý tưởng 31–32 → sơ đồ 33–38, đọc chậm 0.85 → giải 39–47).
 29 | Câu xê. Trước hết, ta vẽ đủ hình, nối mờ với a và mờ với bê để có tam giác a mờ bê.
 30 | Thử làm trước khi xem sơ đồ nhé. [nghi:4]

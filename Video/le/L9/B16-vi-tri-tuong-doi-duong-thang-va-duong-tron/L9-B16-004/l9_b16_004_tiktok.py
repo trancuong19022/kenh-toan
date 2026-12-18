@@ -520,9 +520,10 @@ def so_do(loai, tren, day, co=30):
         dk = None
     else:
         n = {"S": nut(("S", r"= S_{OACM} - S_{\text{quạt } OAM}")),
-             "L2": nut(("S_{OACM}", r"= 2S_{OAC} = OA\cdot AC"), (r"S_{\text{quạt}}", r"= \dfrac{\pi R^2\cdot n^\circ}{360}"),
-                       ly=r"$\triangle OAC = \triangle OMC$; $n^\circ = \widehat{AOM}$")}
-        tang = ["S", "L2", "DK"]
+             "L2": nut(("S_{OACM}", r"= \tfrac12 OC\cdot AM"), (r"S_{\text{quạt}}", r"= \dfrac{\pi R^2\cdot n^\circ}{360}"),
+                       ly=r"$OC\perp AM$ (câu b); $n^\circ = \widehat{AOM}$"),
+             "OC": nut(("OC^2", "= OA^2 + AC^2"), ("AM", "= R"), ly=r"$\triangle AOC$ vuông tại $A$; $\triangle AOM$ đều")}
+        tang = ["S", "L2", "OC", "DK"]
         dk = r"AC,\ \widehat{AOM}\ \text{(nhánh chu vi)}"
     if dk:
         d = MathTex(dk, font_size=co * 0.9, color=WHITE)
@@ -639,8 +640,9 @@ class Canh4(Scene):
               (None, lambda: [hien(tieu2)] + hn(n2, m2, "S"), 0.7),
               ("tứ giác o a xê mờ", lambda: toi(s, tOACM) + hn(n2, m2, "L2", mui_=["L2>S"]), 0.6),
               ("hình quạt", lambda: toi(s) + [FadeIn(quat)], 0.5),
-              ("hai tam giác bằng nhau", lambda: [FadeOut(quat)] + toi(s, tAOC, tMOC) + hn(n2, m2, "DK", mui_=["DK>L2"]), 0.6))
-        len2 = ["DK>L2", "L2>S"]
+              ("hai đường chéo", lambda: [FadeOut(quat)] + toi(s, (OC, "vang"), (AM, "vang"), ve=[h["vuong_I"]]), 0.6),
+              ("pi-ta-go", lambda: toi(s, tAOC) + hn(n2, m2, "OC", "DK", mui_=["OC>L2", "DK>OC"]), 0.6))
+        len2 = ["DK>OC", "OC>L2", "L2>S"]
         # 37 "Nhìn vào sơ đồ, đi từ trên xuống giúp ta tìm ra hướng giải, còn đi từ dưới lên là cách ta trình bày."
         doc_t(s, 37,
               (None, lambda: toi(s), 0.3),
@@ -684,20 +686,25 @@ class Canh4(Scene):
                   dong(r"Vậy chu vi $= AC + CM + l_{AM} = \dfrac{2\sqrt3R}{3} + \dfrac{\pi R}{3}$.", khung=True)), 0.8),
               (None, lambda: [], 0.8),
               (None, lambda: toi(s), 0.4))
-        # 45 "Hai tam giác o a xê và o mờ xê bằng nhau, nên diện tích tứ giác o a xê mờ bằng hai lần diện tích tam giác o a xê."
+        # 45 "Tứ giác o a xê mờ có hai đường chéo o xê và a mờ vuông góc với nhau, theo câu bê, nên diện tích bằng một phần hai o xê nhân a mờ."
         doc_t(s, 45,
-              (None, lambda: trang.lat() + trang.them(dong(
-                  r"$\triangle OAC = \triangle OMC \Rightarrow S_{OACM} = 2S_{OAC}$")), 0.8),
-              ("hai tam giác o a xê", lambda: toi(s, tAOC), 0.35),
-              ("o mờ xê", lambda: toi(s, tAOC, tMOC), 0.35),
-              ("tứ giác o a xê mờ", lambda: toi(s, tOACM), 0.4))
-        # 46 "Diện tích tam giác o a xê bằng một phần hai o a nhân a xê, bằng rờ bình phương căn ba trên sáu, nên diện tích tứ giác bằng rờ bình phương căn ba trên ba."
+              (None, lambda: toi(s, tOACM) + trang.lat() + trang.them(dong(
+                  r"$OC\perp AM$ (câu b) $\Rightarrow S_{OACM} = \tfrac12 OC\cdot AM$")), 0.8),
+              ("hai đường chéo", lambda: toi(s, (OC, "vang"), (AM, "vang"), ve=[h["vuong_I"]]), 0.5),
+              ("một phần hai", lambda: toi(s, tOACM), 0.4))
+        # 46 "Trong tam giác a o xê vuông tại a, o xê bình phương bằng o a bình phương cộng a xê bình phương, bằng bốn rờ bình phương trên ba,
+        #     nên o xê bằng hai rờ căn ba trên ba. Lại có a mờ bằng rờ vì tam giác a o mờ đều. Do đó diện tích tứ giác bằng rờ bình phương căn ba trên ba."
         doc_t(s, 46,
-              (None, lambda: toi(s, tAOC) + trang.them(dong(r"$S_{OAC} = \tfrac12 OA\cdot AC = \dfrac{\sqrt3R^2}{6}$")), 0.8),
-              ("nên diện tích tứ giác", lambda: toi(s, tOACM) + trang.them(dong(r"$\Rightarrow S_{OACM} = \dfrac{\sqrt3R^2}{3}$")), 0.6))
+              (None, lambda: toi(s, tAOC) + trang.them(dong(
+                  r"$OC^2 = OA^2 + AC^2 = \dfrac{4R^2}{3} \Rightarrow OC = \dfrac{2\sqrt3R}{3}$")), 0.8),
+              ("nên o xê", lambda: toi(s, (OC, "vang")), 0.4),
+              ("lại có a mờ", lambda: toi(s, tAOM, (AM, "vang")) + trang.them(dong(r"$AM = R$ ($\triangle AOM$ đều)")), 0.6),
+              ("do đó", lambda: toi(s, tOACM) + trang.them(dong(
+                  r"$\Rightarrow S_{OACM} = \tfrac12\cdot\dfrac{2\sqrt3R}{3}\cdot R = \dfrac{\sqrt3R^2}{3}$")), 0.6))
         # 47 "Diện tích hình quạt o a mờ bằng pi rờ bình phương nhân sáu mươi, chia ba trăm sáu mươi, bằng pi rờ bình phương trên sáu."
         doc_t(s, 47,
-              (None, lambda: toi(s) + [FadeOut(vung), FadeIn(quat)] + trang.them(dong(
+              (None, lambda: toi(s) + [FadeOut(vung), FadeIn(quat)] + trang.lat()
+               + trang.them(dong(r"$S_{OACM} = \dfrac{\sqrt3R^2}{3}$")) + trang.them(dong(
                   r"$S_{\text{quạt } OAM} = \dfrac{\pi R^2\cdot 60}{360} = \dfrac{\pi R^2}{6}$")), 0.8))
         # 48 "Vậy diện tích phần hình bằng rờ bình phương căn ba trên ba trừ pi rờ bình phương trên sáu, bằng hai căn ba trừ pi, tất cả nhân rờ bình phương, trên sáu."
         doc_t(s, 48,

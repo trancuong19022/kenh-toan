@@ -3,8 +3,9 @@
 Chạy TRONG thư mục video:  py -3.11 ..\\..\\..\\..\\..\\kiem_giong.py --cau 37-61
 Cách so: whisper ghi tên điểm thành chữ cái ("ce", "bh") và số thành chữ số ("3", "16"), còn loi-doc viết theo cách đọc
 ("xê e", "bê hát", "ba", "mười sáu") → quy cả hai về cùng dạng (chữ cái + chữ số, bỏ dấu cách) rồi so ký tự.
-Báo ⚠ khi: khớp < 80 %, hoặc tốc độ > 1,35 × trung vị cả loạt (file ngắn bất thường so với số chữ = nghi đọc sót).
-Khớp thấp mà tốc độ bình thường thường chỉ là whisper nghe/chép sai ("chứ" = trừ, "giờ" = rờ) → tin tốc độ hơn.
+Báo ⚠ khi: khớp < 80 %, tốc độ > 1,35 × trung vị cả loạt, HOẶC có cụm "THIẾU" (thầy 2026-12-17: giọng hay nuốt chữ
+kiểu "bằng chín mươi độ" mà tốc độ vẫn bình thường) — cụm ≥ 4 ký tự của lời đọc không có (hoặc chỉ ≤ 40 %) trong bản nghe.
+Mỗi câu ⚠ phải ĐỌC cột THIẾU: nghe sai tên chữ ("giờ" = rờ) thì bỏ qua; mất chữ thật → tạo lại câu (đổi cách viết nếu cần).
 Đồng thời ghi am-thanh\\moc_tu.json (mốc từng chữ, như tach_cau.py) cho các câu đã kiểm.
 """
 import argparse
@@ -18,7 +19,8 @@ from tao_giong import cho_luu, doc_loi, doc_ds_cau
 
 CHU_CAI = {"a": "a", "bê": "b", "xê": "c", "đê": "d", "e": "e", "ép": "f", "hát": "h", "i": "i", "ca": "k",
            "mờ": "m", "nờ": "n", "o": "o", "pê": "p", "quy": "q", "rờ": "r", "ét": "s", "tê": "t"}
-SO = [("chín mươi", "90"), ("sáu mươi ba", "63"), ("mười sáu", "16"), ("một phần hai", "12"), ("một", "1"),
+SO = [("một trăm tám mươi", "180"), ("ba trăm sáu mươi", "360"), ("sáu mươi", "60"), ("ba mươi", "30"),
+      ("mười hai", "12"), ("một phần tư", "14"), ("chín mươi", "90"), ("sáu mươi ba", "63"), ("mười sáu", "16"), ("một phần hai", "12"), ("một", "1"),
       ("hai", "2"), ("ba", "3"), ("bốn", "4"), ("năm", "5"), ("sáu", "6"), ("bảy", "7"), ("tám", "8"), ("chín", "9")]
 NGHE_SAI = {"giờ": "r", "chứ": "trừ", "tạm": "tam", "thương": "phương", "cân": "căn", "1 phần 2": "12"}
 
@@ -31,9 +33,20 @@ def chuan(t, la_ky_vong):
             t = re.sub(rf"\b{a}\b", b, t)
         t = " ".join(CHU_CAI.get(w, w) for w in t.split())
     else:
+        t = re.sub(r"(?<=\w)\s*-\s*(?=\w)", " cộng ", unicodedata.normalize("NFC", t))   # whisper hay viết "cộng" thành "-"
+        t = re.sub(r"[^\w\s]", " ", t.lower())
         for a, b in NGHE_SAI.items():
             t = re.sub(rf"\b{a}\b", b, t)
     return re.sub(r"\s+", "", t)
+
+
+def so_sanh(ky_vong, nghe):
+    """→ (khớp, [cụm THIẾU]) giữa lời đọc và bản whisper nghe được."""
+    k, n = chuan(ky_vong, True), chuan(nghe, False)
+    sm = difflib.SequenceMatcher(None, k, n, autojunk=False)
+    thieu = [k[i1:i2] for op, i1, i2, j1, j2 in sm.get_opcodes()
+             if op in ("delete", "replace") and i2 - i1 >= 4 and (j2 - j1) <= 0.4 * (i2 - i1)]
+    return sm.ratio(), thieu
 
 
 def main():
@@ -61,9 +74,8 @@ def main():
                                 condition_on_previous_text=False)
         segs = list(segs)
         nghe = " ".join(x.text for x in segs).strip()
-        k, n = chuan(loi[s], True), chuan(nghe, False)
-        khop = difflib.SequenceMatcher(None, k, n).ratio()
-        kq.append((s, dai, len(loi[s]) / max(dai, 0.1), khop, nghe))
+        khop, thieu = so_sanh(loi[s], nghe)
+        kq.append((s, dai, len(loi[s]) / max(dai, 0.1), khop, nghe, thieu))
         # mốc TỪNG CHỮ của loi-doc (giây từ đầu cau_NN.mp3) → moc_tu.json, như tach_cau.py (cảnh dùng doc_t để sáng hình)
         tu = [(t, w.start, w.end) for x in segs for w in (x.words or []) if w.end - w.start >= 0.02
               for t in chuan_tu(w.word)]
@@ -92,11 +104,12 @@ def main():
     tv = sorted(x[2] for x in kq)[len(kq) // 2] if kq else 1
     print(" câu |  giây | ký tự/s | khớp | nghe được")
     xau = []
-    for s, dai, tdo, khop, nghe in kq:
-        canh = khop < 0.8 or tdo > 1.35 * tv
+    for s, dai, tdo, khop, nghe, thieu in kq:
+        canh = khop < 0.8 or tdo > 1.35 * tv or bool(thieu)
         if canh:
             xau.append(s)
-        print(f"  {s:2d} | {dai:5.2f} | {tdo:7.1f} | {khop:4.0%} | {'⚠ ' if canh else ''}{nghe}")
+        print(f"  {s:2d} | {dai:5.2f} | {tdo:7.1f} | {khop:4.0%} | {'⚠ ' if canh else ''}{nghe}"
+              + (f"\n       THIẾU: {' / '.join(thieu)}" if thieu else ""))
     print(f"Trung vị {tv:.1f} ký tự/s. " + (f"⚠ Nghe lại / tạo lại: {', '.join(map(str, xau))}" if xau else "Không câu nào đáng ngờ."))
 
 

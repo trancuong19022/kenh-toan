@@ -1,6 +1,6 @@
 r"""L9-B16-005 — bản DỌC khung TikTok (như L9-B16-003, 004). Đề: (O; R) đường kính AB, C ∈ (O), AC > BC; tiếp tuyến tại A
-cắt tia BC tại D; M trung điểm AD.  Hình vẽ ĐÚNG số liệu câu c (BC = R ⇒ △OBC đều). Đề không kèm hình → đặt AB THẲNG ĐỨNG
-(A dưới, B trên), tiếp tuyến tại A nằm ngang: hình dẹt, vừa khổ dọc, chữ thoáng (thầy 2026-12-16: ưu tiên dễ nhìn).
+cắt tia BC tại D; M trung điểm AD.  Hình vẽ ĐÚNG số liệu câu c (BC = R ⇒ △OBC đều). Thầy 2026-12-17: đường kính cho sẵn → AB NẰM NGANG
+(A trái, B phải), tiếp tuyến tại A thẳng đứng, D phía trên A (AD = 2√3R): hình cao, đặt giữa khổ.
 Mục lục (câu đọc → am-thanh\loi-doc.txt; kịch bản: kich-ban.md — NHÁP, Claude tự dựng theo lời thầy 2026-12-17):
   Canh1  đề + vẽ hình                                                             01–05
   Canh2  câu a (góc nội tiếp chắn nửa đường tròn; MC = MA; △OAM = △OCM ⇒ tiếp tuyến)   06–15
@@ -39,19 +39,20 @@ MathTex.set_default(tex_template=tex_template)          # chữ Việt trong \te
 VANG, NGOC, DO_ = QUANG_MAU["vang"], QUANG_MAU["ngoc"], MAU_SANG
 S3 = np.sqrt(3)
 
-# ---------------------------------------------------------------- hình (AB thẳng đứng, A dưới; D sang phải)
-R_ = 1.1
+# ---------------------------------------------------------------- hình (AB nằm ngang, A trái; D phía trên A)
+R_ = 0.95
 _, _, YG0, YG1 = vung_giai()
-P_O = np.array([X0 + 0.32 + R_, Y0 + 0.45 + R_, 0.0])      # Cảnh 1: hình sát đáy vùng nội dung
-P_O2 = np.array([P_O[0], YG1 - 0.42 - R_, 0.0])            # Cảnh 2–4: hình lên sát trên
+_XG = (X0 + X1) / 2 + 0.1
+P_O = np.array([_XG, Y0 + 0.45 + R_, 0.0])                 # Cảnh 1: hình sát đáy vùng nội dung
+P_O2 = np.array([_XG, YG1 - 0.42 - 2 * S3 * R_, 0.0])      # Cảnh 2–4: đỉnh D sát trên
 Y_DAU = P_O2[1] - R_ - 0.55                                # mép trên đề mục câu
 
 
 def diem(pO, r=R_):
     pO = np.asarray(pO, dtype=float)
-    pA, pB = pO + DOWN * r, pO + UP * r
-    pC = pO + r * np.array([S3 / 2, 0.5, 0.0])               # BC = R (∠BOC = 60°), AC > BC
-    pD = pA + RIGHT * 2 * S3 * r                             # BD = 4R, tiếp tuyến tại A nằm ngang
+    pA, pB = pO + LEFT * r, pO + RIGHT * r
+    pC = pO + r * np.array([0.5, S3 / 2, 0.0])               # BC = R (∠BOC = 60°), AC > BC
+    pD = pA + UP * 2 * S3 * r                                # BD = 4R, tiếp tuyến tại A thẳng đứng
     pM = (pA + pD) / 2
     pP = (pA + pC) / 2                                       # OM ∩ AC (OM trung trực AC)
     return dict(O=pO, A=pA, B=pB, C=pC, D=pD, M=pM, P=pP)
@@ -64,7 +65,7 @@ def hinh(pO=P_O, r=R_):
         h[t] = Diem(t, P[t], UP)
     O, A, B, C, D, M = (h[t] for t in "OABCDM")
     h["(O)"] = duong_tron(O, r)
-    h["tt"] = doan(P["A"] + LEFT * 0.35, P["D"] + RIGHT * 0.25)         # tiếp tuyến tại A (kéo dài nhẹ)
+    h["tt"] = doan(P["A"] + DOWN * 0.35, P["D"] + UP * 0.25)         # tiếp tuyến tại A (kéo dài nhẹ)
     for t in ["AB", "AC", "BC", "BD", "CD", "AD", "AM", "MD", "CM", "OC", "OM", "OA", "OB"]:
         h[t] = doan(h[t[0]], h[t[1]])
     h["vuong_A"] = goc_vuong(A, B, D, a=A_VUONG)
@@ -100,7 +101,7 @@ def hinh(pO=P_O, r=R_):
     return h
 
 
-Y_HINH_TREN = diem(P_O)["B"][1] + 0.45
+Y_HINH_TREN = diem(P_O)["D"][1] + 0.45
 VE1 = ["(O)", "AB", "AC", "BC", "BD", "tt", "vuong_A", "O", "A", "B", "C", "D", "M"]
 CAU_BC = ["OC", "CM", "OM"]
 VE1_DU = VE1 + CAU_BC
@@ -170,12 +171,12 @@ def dung_trang(cu_dong, tren):
 
 
 def trang_cuoi_a():
-    return [pp(r" chứng minh $MC\perp OC$ tại $C$."),
+    return [pp(r" chứng minh $MC\perp OC$ tại $C$, $C\in(O)$."),
             dong(r"Xét $\triangle OAM$ và $\triangle OCM$ có:"),
             dong(r"$OA = OC$ (bán kính)"), dong(r"$MA = MC$ (chứng minh trên)"), dong(r"$OM$ chung"),
             dong(r"$\Rightarrow \triangle OAM = \triangle OCM$ (c.c.c)"),
             dong(r"$\Rightarrow \widehat{OCM} = \widehat{OAM} = 90^\circ$ ($AD$ là tiếp tuyến tại $A$)"),
-            dong(r"$\Rightarrow MC\perp OC$ tại $C$"),
+            dong(r"$\Rightarrow MC\perp OC$ tại $C$, mà $C\in(O)$"),
             dong(r"Vậy $MC$ là tiếp tuyến của $(O)$.", khung=True)]
 
 
@@ -319,11 +320,13 @@ class Canh2(Scene):
               (None, lambda: trang.them(t[6]), 0.8),
               ("góc o xê mờ", lambda: toi(s, (h["gocOCM"], "ngoc")), 0.4),
               ("góc o a mờ", lambda: toi(s, (h["gocOCM"], "ngoc"), (h["gocOAM"], "ngoc")), 0.4),
+              ("mà góc o a mờ", lambda: toi(s, (h["gocOAM"], "ngoc")), 0.4),
               ("tiếp tuyến tại a", lambda: toi(s, (h["gocOAM"], "ngoc"), h["tt"], h["vuong_A"]), 0.4))
         # 14 "Suy ra mờ xê vuông góc với o xê tại xê."
         doc_t(s, 14,
               (None, lambda: toi(s) + trang.them(t[7]), 0.7),
-              ("mờ xê vuông góc", lambda: toi(s, CM, OC, ve=[h["vuong_OCM"]]), 0.5))
+              ("mờ xê vuông góc", lambda: toi(s, CM, OC, ve=[h["vuong_OCM"]]), 0.5),
+              ("xê thuộc đường tròn", lambda: toi(s, C, h["(O)"]), 0.5))
         # 15 "Vậy mờ xê là tiếp tuyến của đường tròn o."
         doc_t(s, 15,
               (None, lambda: toi(s) + trang.them(t[8]), 0.8),
@@ -437,10 +440,9 @@ def so_do(loai, tren, day, co=30):
     if loai == "chu_vi":
         n = {"P": nut(("P_{MCD}", "= MC + CD + DM")),
              "L2": nut(("MC", r"= MD = \tfrac12 AD"), ("CD", "= BD - BC"), ly="câu a: $MC = MA$"),
-             "AD": nut(("AD^2", "= BD^2 - AB^2"), ly=r"$\triangle ABD$ vuông tại $A$"),
-             "BD": nut(("BD", r"= \dfrac{4R^2}{BC}"), ly="câu b")}
-        tang = ["P", "L2", "AD", "BD", "DK"]
-        dk = r"BC = R,\ AB = 2R"
+             "AD": nut(("AD^2", "= BD^2 - AB^2"), ly=r"$\triangle ABD$ vuông tại $A$")}
+        tang = ["P", "L2", "AD", "DK"]
+        dk = r"\begin{array}{c} BD = \dfrac{4R^2}{BC}\ \text{(câu b)} \\ BC = R,\ AB = 2R \end{array}"
     else:
         n = {"S": nut(("S_{OCDM}", "= S_{OCM} + S_{MCD}")),
              "L2": nut(("S_{OCM}", r"= S_{OAM} = \tfrac12 OA\cdot AM"), ("S_{MCD}", r"= \tfrac12 S_{ACD} = \tfrac14 AC\cdot CD"),
@@ -546,8 +548,8 @@ class Canh4(Scene):
         # 30 "Xê đê bằng bê đê trừ bê xê, với bê đê tính từ câu bê. Còn a đê tính bằng định lí Pi-ta-go trong tam giác a bê đê vuông tại a."
         doc_t(s, 30,
               (None, lambda: toi(s, (CD, "ngoc")), 0.3),
-              ("câu bê", lambda: toi(s, (BD, "vang")) + hn(n1, m1, "BD", "DK", mui_=["DK>BD"]), 0.7),
-              ("còn a đê", lambda: toi(s, tABD) + hn(n1, m1, "AD", mui_=["BD>AD", "AD>L2"]), 0.7))
+              ("câu bê", lambda: toi(s, (BD, "vang")) + hn(n1, m1, "DK"), 0.7),
+              ("còn a đê", lambda: toi(s, tABD) + hn(n1, m1, "AD", mui_=["DK>AD", "AD>L2"]), 0.7))
         trang1 = VGroup(tieu1, *n1.values(), *m1.values())
         # 31 "Nhánh thứ hai, diện tích tứ giác bằng diện tích tam giác o xê mờ cộng diện tích tam giác mờ xê đê."
         doc_t(s, 31,
@@ -609,7 +611,8 @@ class Canh4(Scene):
               (None, lambda: toi(s, tACD) + trang.them(dong(r"$S_{ACD} = \tfrac12 AC\cdot CD = \dfrac{3\sqrt3R^2}{2}$")), 0.8))
         # 42 "Mờ là trung điểm của a đê, nên diện tích tam giác mờ xê đê bằng một nửa diện tích tam giác a xê đê, bằng ba rờ bình phương căn ba trên bốn."
         doc_t(s, 42,
-              (None, lambda: toi(s, tMCD) + trang.them(dong(r"$M$ là trung điểm của $AD$")) + trang.them(
+              (None, lambda: toi(s, tMCD) + trang.lat() + trang.them(dong(r"$S_{OCM} = \dfrac{\sqrt3R^2}{2}$"))
+               + trang.them(dong(r"$M$ là trung điểm của $AD$")) + trang.them(
                   dong(r"$\Rightarrow S_{MCD} = \tfrac12 S_{ACD} = \dfrac{3\sqrt3R^2}{4}$")), 0.8))
         # 43 "Vậy diện tích tứ giác o xê đê mờ bằng rờ bình phương căn ba trên hai cộng ba rờ bình phương căn ba trên bốn, bằng năm rờ bình phương căn ba trên bốn."
         doc_t(s, 43,

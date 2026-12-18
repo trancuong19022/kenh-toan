@@ -18,7 +18,8 @@ b) OA = OM, CA = CM ⇒ OC là trung trực của AM ⇒ OC ⊥ AM tại I ⇒ �
    △CMO ∽ △OMD (g.g: ∠CMO = ∠OMD = 90°, ∠OCM = ∠MOD cùng phụ ∠COM) ⇒ CM·MD = OM² = R² ⇒ AC·BD = R². (Không hệ thức lượng.)
 c) OA = OM, ∠OAM = 60° ⇒ △AOM đều ⇒ ∠AOM = 60°; OC phân giác ⇒ ∠AOC = 30°; △AOC vuông tại A ⇒ AC = OA·tan 30° = R√3/3;
    CM = AC. Cung nhỏ AM: l = πR·60/180 = πR/3. Chu vi = AC + CM + l = 2√3R/3 + πR/3 = (2√3 + π)R/3.
-   △OAC = △OMC ⇒ S(OACM) = 2S(OAC) = 2·½·R·R√3/3 = √3R²/3; S(quạt OAM) = πR²·60/360 = πR²/6.
+   (Thầy 2026-12-17: tích hai đường chéo vuông góc.) OC ⊥ AM (câu b) ⇒ S(OACM) = ½·OC·AM; OC² = OA² + AC² = 4R²/3
+   ⇒ OC = 2√3R/3; AM = R (△AOM đều) ⇒ S(OACM) = √3R²/3; S(quạt OAM) = πR²·60/360 = πR²/6.
    S = √3R²/3 − πR²/6 = (2√3 − π)R²/6.
    Cần thầy xem: dùng tan 30° (KNTT 9 học tỉ số lượng giác ở Chương IV, trước Chương V), độ dài cung + diện tích quạt.
 

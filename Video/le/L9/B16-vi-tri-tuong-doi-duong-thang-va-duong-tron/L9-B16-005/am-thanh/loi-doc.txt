@@ -13,8 +13,8 @@
 10 | Tam giác a xê đê vuông tại xê, có xê mờ là đường trung tuyến ứng với cạnh huyền a đê, nên mờ xê bằng mờ a.
 11 | Xét tam giác o a mờ và tam giác o xê mờ có o a bằng o xê, mờ a bằng mờ xê, và o mờ là cạnh chung.
 12 | Suy ra tam giác o a mờ bằng tam giác o xê mờ, theo trường hợp cạnh cạnh cạnh.
-13 | Do đó góc o xê mờ bằng góc o a mờ, bằng chín mươi độ, vì a đê là tiếp tuyến tại a.
-14 | Suy ra mờ xê vuông góc với o xê tại xê.
+13 | Do đó góc o xê mờ bằng góc o a mờ. Mà góc o a mờ bằng chín mươi độ, vì a đê là tiếp tuyến tại a.
+14 | Suy ra mờ xê vuông góc với o xê tại xê, mà xê thuộc đường tròn o.
 15 | Vậy mờ xê là tiếp tuyến của đường tròn o. [nghi:2.5]
 # Cảnh 3 (câu b): 16–24.
 16 | Câu bê. Ý thứ nhất, để chứng minh o mờ vuông góc với a xê, ta chứng minh o mờ là đường trung trực của a xê.

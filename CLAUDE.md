@@ -177,6 +177,9 @@ Phong cách (ghi đè nền/tiêu đề của skill; vẫn giữ Tex vietnam, la
   0 lỗi, rồi soát lại trên ảnh ghép. KHÔNG đặt hướng nhãn bằng tay, không dùng nhan_tranh với danh sách nét thiếu.
   Nhãn còn phải RÕ LÀ CỦA điểm mình: không gần điểm khác, không gần GIAO ĐIỂM KHÔNG TÊN của hai nét (thầy: "tưởng H là giao
   của BE với OA") — dat_nhan_toi_uu/kiem_nhan đã tính cả giao điểm không tên; chỗ quá chật thì chữ nhãn tự thu 88%/78%.
+- Chứng minh TIẾP TUYẾN (thầy 2026-12-17): kết luận đủ HAI ý cả trên màn lẫn lời đọc — "MC ⊥ OC tại C" VÀ "C ∈ (O)"
+  ⇒ MC là tiếp tuyến. Câu đọc có "bằng chín mươi độ" sau một vế dài dễ bị giọng nuốt: tách thành câu riêng ("Mà góc … bằng chín mươi độ").
+- ĐƯỜNG KÍNH CHO SẴN trong đề (vd "đường kính AB") → vẽ NẰM NGANG (thầy 2026-12-17), A trái B phải, dù hình thành cao/dẹt.
 - Ưu tiên DỄ NHÌN (thầy 2026-12-16): hình TO hết mức trong vùng an toàn (không xoay hình khác đề, vd OA vẫn nằm ngang);
   không thu nhỏ hình khi dựng sơ đồ nếu sơ đồ đặt dưới vẫn vừa (đo trước); chữ lời giải/sơ đồ chia NHIỀU TRANG thoải mái.
 - MỌI câu c (thầy chốt 2026-12-14): vẽ đủ hình trước (cả đường phụ) → SƠ ĐỒ TƯ DUY phân tích ngược từ điều cần tìm về dữ kiện

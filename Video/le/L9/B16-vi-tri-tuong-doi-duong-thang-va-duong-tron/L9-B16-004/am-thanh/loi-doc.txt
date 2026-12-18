@@ -38,7 +38,7 @@
 33 | Nhánh thứ nhất, chu vi bằng a xê cộng xê mờ cộng độ dài cung a mờ, mà xê mờ bằng a xê.
 34 | Độ dài cung a mờ tính theo góc a o mờ. Góc a o mờ bằng sáu mươi độ vì tam giác a o mờ đều, do o a bằng o mờ và góc bê a mờ bằng sáu mươi độ.
 35 | A xê tính trong tam giác a o xê vuông tại a, với góc a o xê bằng ba mươi độ, vì o xê là tia phân giác của góc a o mờ.
-36 | Nhánh thứ hai, diện tích phần hình bằng diện tích tứ giác o a xê mờ trừ diện tích hình quạt o a mờ. Tứ giác gồm hai tam giác bằng nhau o a xê và o mờ xê.
+36 | Nhánh thứ hai, diện tích phần hình bằng diện tích tứ giác o a xê mờ trừ diện tích hình quạt o a mờ. Tứ giác có hai đường chéo o xê và a mờ vuông góc, nên diện tích bằng một nửa tích hai đường chéo, với o xê tính bằng Pi-ta-go.
 37 | Nhìn vào sơ đồ, đi từ trên xuống giúp ta tìm ra hướng giải, còn đi từ dưới lên là cách ta trình bày. [nghi:2.5]
 38 | Bây giờ ta trình bày từ dưới lên. Tam giác a o mờ có o a bằng o mờ nên cân tại o, lại có góc o a mờ bằng sáu mươi độ, nên là tam giác đều.
 39 | Suy ra góc a o mờ bằng sáu mươi độ.
@@ -47,7 +47,7 @@
 42 | Theo câu a, xê mờ bằng a xê, bằng rờ căn ba trên ba.
 43 | Độ dài cung nhỏ a mờ bằng pi rờ nhân sáu mươi, chia một trăm tám mươi, bằng pi rờ trên ba.
 44 | Vậy chu vi phần hình bằng a xê cộng xê mờ cộng độ dài cung a mờ, bằng hai rờ căn ba trên ba cộng pi rờ trên ba. [nghi:2.5]
-45 | Hai tam giác o a xê và o mờ xê bằng nhau, nên diện tích tứ giác o a xê mờ bằng hai lần diện tích tam giác o a xê.
-46 | Diện tích tam giác o a xê bằng một phần hai o a nhân a xê, bằng rờ bình phương căn ba trên sáu, nên diện tích tứ giác bằng rờ bình phương căn ba trên ba.
+45 | Tứ giác o a xê mờ có hai đường chéo o xê và a mờ vuông góc với nhau, theo câu bê, nên diện tích bằng một phần hai o xê nhân a mờ.
+46 | Trong tam giác a o xê vuông tại a, o xê bình phương bằng o a bình phương cộng a xê bình phương, bằng bốn rờ bình phương trên ba, nên o xê bằng hai rờ căn ba trên ba. Lại có a mờ bằng rờ vì tam giác a o mờ đều. Do đó diện tích tứ giác bằng rờ bình phương căn ba trên ba.
 47 | Diện tích hình quạt o a mờ bằng pi rờ bình phương nhân sáu mươi, chia ba trăm sáu mươi, bằng pi rờ bình phương trên sáu.
 48 | Vậy diện tích phần hình bằng rờ bình phương căn ba trên ba trừ pi rờ bình phương trên sáu, bằng hai căn ba trừ pi, tất cả nhân rờ bình phương, trên sáu. [nghi:2.5]

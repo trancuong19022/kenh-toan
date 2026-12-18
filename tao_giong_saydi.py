@@ -72,13 +72,16 @@ def tim_giong(khoa, ten):
     sys.exit(f"Không thấy giọng '{ten}' — chạy --ds-giong để xem mã giọng.")
 
 
-TACH_TREN = 140      # câu dài hơn → tách theo dấu câu, tạo từng đoạn rồi nối (Saydi hay ĐỌC SÓT cụm trong câu dài, 2026-12-14)
+TACH_TREN = 80       # câu dài hơn → tách theo dấu câu, tạo từng đoạn rồi nối (Saydi hay ĐỌC SÓT cụm trong câu dài;
+                     # 2026-12-14: 140; thầy 2026-12-17 "nhiều cái bị mất chữ" → 80, tách cả ở dấu phẩy)
 NGHI_NOI = 0.25      # nghỉ giữa các đoạn nối (giây)
 
 
 def chia_doan(chu, toi_da=TACH_TREN):
     """Tách câu dài theo '. ', '? ', '! ' (rồi '; ' nếu vẫn dài), gộp các mẩu ngắn sao cho mỗi đoạn ≤ toi_da."""
-    manh = re.split(r"(?<=[.?!;])\s+", chu.strip())
+    manh = []
+    for c in re.split(r"(?<=[.?!;])\s+", chu.strip()):
+        manh += re.split(r"(?<=,)\s+", c) if len(c) > toi_da else [c]
     doan = []
     for m in manh:
         if doan and len(doan[-1]) + 1 + len(m) <= toi_da:
