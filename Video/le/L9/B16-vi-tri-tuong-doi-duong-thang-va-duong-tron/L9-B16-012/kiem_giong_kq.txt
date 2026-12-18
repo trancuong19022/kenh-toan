@@ -1,0 +1,43 @@
+﻿ câu |  giây | ký tự/s | khớp | nghe được
+   1 |  6.67 |    19.2 |  93% | Đề bài như sau, tư điểm m nằm ngoài đường tròn O kể hai tiếp tuyến m-a, m-b với đường tròn O với a và b là hai tiếp điểm.
+   2 |  3.51 |    19.4 |  84% | Cơ 1, chứng minh 4 điểm M, A, O, B cùng thuộc một đường chọn.
+   3 |  5.70 |    19.3 | 100% | Câu 2 đường thẳng O-M cắt đường thẳng A-B tại điểm H, chứng minh H là trung điểm của đoạn thẳng A-B.
+   4 |  8.76 |    18.8 | 100% | Câu 3 gọi n là trung điểm của A m, gọi k là chân đường vuông góc kẻ từ H đến O A.  Chứng minh A H nhân A m bằng A k nhân m O và O n ở vuông góc với B k.
+   5 |  6.47 |    19.2 |  94% | Câu 1, ta tạo 2 tam rác vuông có chung cạnh huyền.  Đó là tam rác OAM và tam rác OBM cạnh huyền chung là OM.
+   6 |  1.87 |    15.5 |  90% | Gọi một là trung điểm của O.M.
+   7 |  6.40 |    19.4 |  96% | Tam rác OA mở vuông tại A vì MA là tiếp tuyến, nên AI là đường trung tuyến ứng với cạnh huyền, AI bằng IO bằng EM.
+   8 |  3.37 |    20.5 |  65% | ⚠ Tương tự, tám giác OE1 bằng EO bằng EMER.
+       THIẾU: bmvuôngtạibnênbi
+   9 |  2.12 |    18.9 |  58% | ⚠ Vì là ả ía bằng í bê, bằng í ô, bằng í mơ
+  10 |  4.87 |    16.8 |  87% | Vậy 4 điểm M A O B cùng thuộc đường Xoàn Tâm Anh bán kính bằng một nửa O M.
+  11 |  5.34 |    18.5 |  99% | Câu 2, để chứng minh hát là trung điểm của AB, ta chứng minh OM là đường trung trực của AB.
+  12 |  2.16 |    18.5 |  96% | Ta có OA bằng OB cùng bằng bàn kính.
+  13 |  2.89 |    19.4 | 100% | mA bằng mB theo tính chất 2 tiếp tuyến cắt nhau.
+  14 |  7.40 |    19.9 |  95% | suy ra O m là đường trung trực của AB mà hát là giao điểm của O m và AB.  Nên hát là trung điểm của AB và O m vương góc với AB tại hát.
+  15 |  3.47 |    20.2 |  96% | Câu 3 ta lấy trung điểm nờ của AM và kẻ HK vuông góc VOA.
+  16 |  2.04 |    15.7 |  96% | Thử làm trước khi xem sơ đổ nhé!
+  17 |  6.31 |    16.8 |  98% | Ý thứ nhất, muốn có AH nhân AM bằng AK nhân MO, ta cần tỷ số AK trên MA bằng AH trên MO.
+  18 |  4.08 |    17.2 |  96% | Tỷ số này có được khi tam giác AK hát đồng dạng với tam giác M.A.O.
+  19 |  6.00 |    15.8 |  96% | Hai góc vuông là góc K và góc A.  Còn góc KAH bằng góc AMO vì cùng phụ với góc AM.
+  20 |  5.98 |    19.4 |  91% | Bây giờ ta trình bày từ dưới lên tạm giác AH ô vương tại H, nền góc AH cộng góc AOM bằng 90 độ.
+  21 |  6.13 |    18.8 |  96% | Tam rác AMO vuông tại A, nên góc AMO cộng góc AMO bằng 90 độ, suy ra góc KAH bằng góc AMO.
+  22 |  7.40 |    17.7 |  96% | Sét tám giác AKH và tám giác MAO, có góc AKH bằng góc MAO cùng bằng 90 độ và góc KAH bằng góc AMO.
+  23 |  4.00 |    20.0 |  94% | suy ra tam rác AKH đồng dạng với tam rác MAO, theo trường hợp góc góc.
+  24 |  4.49 |    18.0 | 100% | nên AK trên MA bằng AH trên MO.  Vậy AH nhân AM bằng AK nhân MO
+  25 |  7.37 |    17.9 |  96% | Ý thứ 2 chứng minh Oner vuông góc với BK, gọi E là giao điểm của Oner và BK.  Ta sẽ chứng minh góc OE ca bằng 90 độ.
+  26 |  6.54 |    14.5 | 100% | trong tam giác OEK, góc OEK bằng 90 độ, khi tổng 2 góc còn lại bằng 90 độ.
+  27 |  7.96 |    16.0 |  81% | Góc L ca bằng góc A mờ chừ góc mờ nờ, góc O ca e là góc ngoài của tam rác A ca b, nó bằng góc ca b cộng góc ab ca.
+  28 |  5.59 |    16.3 |  94% | mà góc AO mở cộng góc KAB bằng 90 độ,  nên chỉ cần góc AB ca bằng góc MOR.
+  29 |  6.54 |    15.1 | 100% | Điều đó có được khi tam giác AKB đồng dạng với tam giác MNO, theo trường hợp, cạnh góc cạnh.
+  30 |  9.82 |    16.1 |  95% | Ta cần tỷ số AK trên AB bằng MN trên MO và góc KAB bằng góc NMO.  Hai điều này có tự ý thứ nhất vì AB bằng 2AH, AM bằng 2MN.
+  31 |  6.27 |    15.9 |  98% | Nhìn vào sơ đồ, đi từ trên xuống, giúp ta tìm ra hướng dải, còn đi từ dưới lên là cách ta trình bày.
+  32 |  7.59 |    18.2 |  94% | Bây giờ ta chỉnh bày từ dưới lên, H là trung điểm của AB nên AB bằng 2AH, N là trung điểm của AM nên AM bằng 2MN.
+  33 |  7.28 |    18.7 |  99% | Tự ý thứ nhất AH nhân AM bằng AK nhân MO, suy ra AB nhân MN bằng AK nhân MO,  nên AK trên AB bằng MN trên MO.
+  34 |  7.56 |    18.4 |  96% | Sét tăm giác AKB và tăm giác MNO, có góc KAB bằng góc NMO chứng minh ở ý thứ nhất và AK trên AB bằng MN trên MO.
+  35 |  6.32 |    19.0 |  97% | suy ra tam giác AKB đồng dạng với tam giác MNO.  Theo trường hợp cạnh góc cạnh, nền góc AB ca bằng góc MON.
+  36 |  4.95 |    19.2 | 100% | Góc OKE là góc ngoài của tam giác AKB, nên góc OKE bằng góc KAB cộng góc ABK.
+  37 |  2.13 |    20.2 |  90% | Góc E bằng góc AO 10 chứ góc MoN.
+  38 |  6.65 |    19.7 |  94% | ⚠ cộng lại góc EO ca cộng góc OKE bằng M cộng góc KB,  tức là bằng góc AOH cộng góc OAH bằng 90 độ.
+       THIẾU: gócao
+  39 |  3.22 |    20.2 |  87% | do đó góc OE ca bằng 90 độ vậy on ở vùng góc VBK.
+Trung vị 18.7 ký tự/s. ⚠ Nghe lại / tạo lại: 8, 9, 38

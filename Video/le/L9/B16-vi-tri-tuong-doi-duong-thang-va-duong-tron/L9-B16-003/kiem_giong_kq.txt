@@ -1,0 +1,51 @@
+﻿ câu |  giây | ký tự/s | khớp | nghe được
+   1 |  7.14 |    18.3 |  98% | Đề bài như sau, cho nửa đường tròn tâm O bán kính giờ, đường kính AB, vẽ 2 tiếp tuyến AX, BY cùng phía với nửa đường tròn.
+   2 |  5.27 |    20.3 |  91% | Lấy điểm m thuộc nửa đường tròn, mở khác a và b, tiếp tuyến tại mở các ax, bi lần lượt tại c và d.
+   3 |  3.92 |    20.2 | 100% | Câu A, chứng minh CD bằng A, C cộng BD và góc COD bằng 90 độ.
+   4 |  5.52 |    19.9 | 100% | Câu B, chứng minh AC nhân BD bằng giờ bình phương và AB là tiếp tuyến của đường tròn đường kính CD.
+   5 |  5.39 |    20.6 | 100% | Câu C, biết AC bằng giờ căn 3 trên 3 tính theo giờ chu vi tứ giác ACDB và diện tích tam giác AMB.
+   6 |  5.50 |    19.1 | 100% | Câu A ý thứ nhất để chứng minh CD bằng AC cộng BD, ta tách CD thành 2 đoạn CM và MD.
+   7 |  3.61 |    20.8 |  96% | Ta có CA và CM là hai tiếp tuyến cắt nhau tại C nên CA bằng CM.
+   8 |  4.01 |    20.2 |  96% | Tương tự DB và DM là hai tiếp tuyến cắt nhau tại D, nên DB bằng DM.
+   9 |  2.82 |    20.2 | 100% | suy ra Cd bằng Cm cộng Md bằng Ac cộng Bd.
+  10 |  5.92 |    19.9 | 100% | Ý thứ 2, để chứng minh góc COD bằng 90 độ, ta dùng tia phân giác trong tính chất 2 tiếp tuyến cắt nhau.
+  11 |  3.65 |    20.0 |  96% | Hai tiếp tuyến cắt nhau tại C, nên OC là tia phân giác của góc AOM.
+  12 |  2.42 |    19.8 | 100% | Tương tự OD là tia phân giác của góc BOM.
+  13 |  3.95 |    20.5 |  98% | mà góc AOM và góc BOM là 2 góc kê bù có tổng bằng 180 độ.
+  14 |  5.55 |    19.3 | 100% | suy ra góc COD bằng góc COM cộng góc MOD bằng 1 phần 2 tổng của góc AOM và góc BOM.
+  15 |  3.99 |    20.1 |  83% | Vậy góc COD bằng một phần hai của 180 độ, tức là 90 độ.
+  16 |  8.54 |    17.8 |  96% | Câu b  Ý thứ nhất, để chứng minh AC nhân BD bằng giờ bình thường  Ta thay AC bằng CM, BD bằng DM, rồi chứng minh 2 tam rác đồng dạng
+  17 |  3.07 |    20.2 |  96% | Ta có OM vùng góc với CD vì CD là tiếp tuyến tại M.
+  18 |  3.84 |    20.6 |  96% | Góc OCM và Góc MOD cùng phụ với Góc COM nên hai góc này bằng nhau.
+  19 |  6.59 |    18.8 |  91% | ⚠ Tết tam giác CMO và tam giác OMO bằng góc OMD bằng 90 độ và góc OCM bằng góc MOD.
+       THIẾU: mdcógócc
+  20 |  5.17 |    18.8 | 100% | suy ra tam giác CMO đồng dạng với tam giác OMD, nên CM trên OM bằng OM trên MD.
+  21 |  3.32 |    19.9 | 100% | do đó CM nhân MD bằng OM bình phương bằng giờ bình phương.
+  22 |  3.82 |    20.4 |  95% | mà CM bằng AC, MD bằng BD, vậy AC nhân BD bằng giờ bình thường.
+  23 |  7.60 |    20.3 | 100% | Ý thứ 2, để chứng minh AB là tiếp tuyến của đường tròn đường kính CD,  ta chứng minh O nằm trên đường tròn đó và AB vuông góc với bán kính tại O.
+  24 |  6.64 |    20.6 |  92% | Gọi 1 là trung điểm của CD, tam rác xe OD vuông tại O,  có OI là đường trung tuyến ứng với cạnh huyền, nên O bằng Y, xe bằng ID.
+  25 |  2.51 |    19.9 |  97% | suy ra O thuộc đường tròn tâm 1 đường kính CD.
+  26 | 10.55 |    17.9 |  92% | ⚠ Tam giác IO bằng ID nên cần tạy Y.  Xuý ra góc IOD bằng góc IDO,  mà góc UDO bằng góc ODB theo tính chất 2 tiếp tuyến cắt nhau.  Do đó, góc OD bằng góc ODB
+       THIẾU: iodcó
+  27 | 10.85 |    18.2 |  94% | tạm giác OB đe vuông tại B, nên góc O đe B cộng góc đe OB bằng 90 độ,  suy ra góc OD cộng góc đe OB bằng 90 độ,  tức là góc Iob bằng 90 độ OI vuông góc với AB.
+  28 |  6.26 |    20.3 |  97% | Vậy AB vuông góc với bán kính EO tại Ô, mà O thuộc đường tròn tâm Y, nên AB là tiếp tuyến của đường tròn đường kính CD.
+  29 |  5.11 |    16.2 |  97% | Câu c, trước hết ta vẽ đủ hình nối mờ với a và mờ với b để có tam giác a mờ b.
+  30 |  2.01 |    15.9 | 100% | Thử làm trước khi xem sơ đồ nhé!
+  31 |  5.69 |    19.3 |  96% | Chu vi tứ giác cần 4 cạnh AB bằng ACD đã cho.  BD, tính từ câu B còn CD thì dùng câu A.
+  32 |  6.78 |    19.5 |  90% | với tam rác AMB góc AMB vuông nên cần hai cạnh góc vuông.  Mấu chốt là tính góc AUC, từ đó nhận ra tam rác AUM.
+  33 |  3.83 |    17.0 | 100% | Nhánh thứ nhất, chu vi bằng AC cộng C, D cộng DB cộng BA.
+  34 |  5.21 |    17.5 | 100% | CD bằng AC cộng BD theo câu A, còn BD bằng giờ bình, phương chia AC theo câu B.
+  35 |  5.63 |    17.4 | 100% | Nhánh thứ 2, diện tích tam giác AMB bằng 1 phần 2 AM nhân MB vì góc AMB vuông.
+  36 |  6.74 |    18.0 |  94% | Mb tính bằng định lý Pythagore khi viết Am, Am bằng giờ nếu tam giác AoM đều, tức là góc AoM bằng 60 độ.
+  37 |  8.88 |    14.2 |  95% | Góc AOM gấp đôi, góc AOC 200, vì OC là tia phân giác, còn góc AOC tính được nhờ tăng 200D trong tam giác AOC vuông tại A.
+  38 |  5.83 |    17.2 |  98% | Nhìn vào sơ đồ, đi từ trên xuống giúp ta tìm ra hướng dải, còn đi từ dưới lên là cách ta trình bày.
+  39 |  4.96 |    20.0 |  92% | Bây giờ ta chỉnh bày từ dưới lên, theo câu BBD bằng giờ bình phương chia AC bằng giờ căn 3.
+  40 |  3.32 |    20.2 |  83% | Theo câu A trên cộng BD bằng 4 giờ cần 3 trên 3.
+  41 |  6.35 |    19.4 |  98% | Vậy chu vi thứ giác ACDB bằng AC cộng CD cộng DB cộng BA bằng 6 cộng 8 can 3 tất cả nhân giờ trên 3.
+  42 |  6.20 |    19.5 |  96% | Sét tam giác AOC buông tại A tăng góc AOC bằng AC trên OA bằng căn 3 trên 3 nên góc AOC bằng 30 độ.
+  43 |  4.51 |    21.1 |  99% | OC là tia phân giác của góc AOM, nên góc AOM bằng 2 lần góc OC bằng 60 độ.
+  44 |  6.41 |    19.7 |  92% | Tam giác O-M có A bằng O-M bằng G nên cần tại O.  Lại có một góc 60 độ nên là tam giác đều suy ra A-M bằng G.
+  45 |  3.84 |    19.8 | 100% | Ta có góc AMB bằng 90 độ vì là góc nội tiếp chắn nửa đường tròn.
+  46 |  8.21 |    17.8 |  99% | Sét tạm giác A m, B vuông tại m.  M b bình phương bằng A b bình phương, trừ A m bình phương.  Bằng 3 giờ bình phương, nên m b bằng giờ căn 3.
+  47 |  5.10 |    20.0 |  97% | Vậy diện tích tam rác AMB bằng 1 phần 2 AM nhân MB bằng giờ bình phương căn 3 trên 2.
+Trung vị 19.8 ký tự/s. ⚠ Nghe lại / tạo lại: 19, 26

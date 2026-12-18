@@ -7,7 +7,7 @@
 05 | Câu xê, tính theo rờ diện tích hình viên phân giới hạn bởi dây cung bê xê và cung nhỏ bê xê. [nghi:2.5]
 # Cảnh 2 (câu a): 06–15.
 06 | Câu a. Ý thứ nhất, góc a xê bê là góc nội tiếp chắn nửa đường tròn, nên bằng chín mươi độ. Vậy tam giác a bê xê vuông tại xê. [nghi:2.5]
-07 | Ý thứ hai, tính mờ xê. Ta có o mờ bằng o bê cộng bê mờ, bằng hai rờ.
+07 | Tiếp theo, ta tính mờ xê. Ta có o mờ bằng o bê cộng bê mờ, bằng hai rờ.
 08 | Mờ xê là tiếp tuyến tại xê, nên o xê vuông góc với mờ xê, tam giác o xê mờ vuông tại xê.
 09 | Theo định lí Pi-ta-go, mờ xê bình phương bằng o mờ bình phương trừ o xê bình phương, bằng ba rờ bình phương, nên mờ xê bằng rờ căn ba. [nghi:2.5]
 10 | Ý thứ ba, tính xê hát. Trong tam giác o xê mờ vuông tại xê, bê là trung điểm của cạnh huyền o mờ, vì o bê bằng bê mờ bằng rờ.
@@ -32,7 +32,7 @@
 # Cảnh 4 (câu c: 28 → thử làm 29 → hướng ý tưởng 30 → sơ đồ 31–33, đọc chậm 0.85 → giải 34–37).
 28 | Câu xê. Trước hết, ta tô hình viên phân giới hạn bởi dây bê xê và cung nhỏ bê xê.
 29 | Thử làm trước khi xem sơ đồ nhé. [nghi:4]
-30 | Hình viên phân bằng hình quạt o bê xê bỏ đi tam giác o bê xê. Mấu chốt là số đo góc bê o xê, đã có từ câu a. [nghi:2.5]
+30 | Hình viên phân bằng hình quạt o bê xê bỏ đi tam giác o bê xê. Mấu chốt là số đo góc bê o xê. Góc này đã có từ câu a. [nghi:2.5]
 31 | Diện tích viên phân bằng diện tích hình quạt o bê xê trừ diện tích tam giác o bê xê.
 32 | Hình quạt cần số đo góc bê o xê, bằng sáu mươi độ vì tam giác o bê xê đều. Còn diện tích tam giác o bê xê tính từ đường cao xê hát.
 33 | Nhìn vào sơ đồ, đi từ trên xuống giúp ta tìm ra hướng giải, còn đi từ dưới lên là cách ta trình bày. [nghi:2.5]

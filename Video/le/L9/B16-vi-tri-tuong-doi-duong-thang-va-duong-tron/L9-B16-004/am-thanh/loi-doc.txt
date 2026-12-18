@@ -3,7 +3,7 @@
 01 | Đề bài như sau. Cho nửa đường tròn tâm o, bán kính rờ, đường kính a bê. Điểm mờ thuộc nửa đường tròn sao cho a mờ nhỏ hơn bê mờ.
 02 | Tiếp tuyến tại mờ cắt tiếp tuyến tại a và tiếp tuyến tại bê lần lượt tại xê và đê. [nghi:2.5]
 03 | Câu a, chứng minh xê đê bằng a xê cộng bê đê, và góc xê o đê bằng chín mươi độ.
-04 | Câu bê, gọi i là giao điểm của o xê và a mờ, ca là giao điểm của o đê và bê mờ. Chứng minh tứ giác mờ i o ca là hình chữ nhật, và a xê nhân bê đê bằng rờ bình phương.
+04 | Câu bê. Gọi i là giao điểm của o xê và a mờ. Gọi ca là giao điểm của o đê và bê mờ. Chứng minh tứ giác mờ i o ca là hình chữ nhật, và a xê nhân bê đê bằng rờ bình phương.
 05 | Câu xê, cho biết góc bê a mờ bằng sáu mươi độ. Tính theo rờ chu vi và diện tích phần hình phẳng giới hạn bởi a xê, xê mờ và cung nhỏ a mờ. [nghi:2.5]
 # Cảnh 2 (câu a): 06–15 (như L9-B16-003).
 06 | Câu a. Ý thứ nhất, để chứng minh xê đê bằng a xê cộng bê đê, ta tách xê đê thành hai đoạn xê mờ và mờ đê.

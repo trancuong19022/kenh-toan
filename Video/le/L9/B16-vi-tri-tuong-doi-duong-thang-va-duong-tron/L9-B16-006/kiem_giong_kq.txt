@@ -1,0 +1,41 @@
+﻿ câu |  giây | ký tự/s | khớp | nghe được
+   1 |  6.93 |    18.5 |  98% | Để bài như sau, cho đường tròn tâm O bán kính giờ đường kính AB, trên tia đối của tia BA lấy điểm M sao cho B mở bằng giờ.
+   2 |  4.84 |    20.2 |  97% | Từ mơ kẻ tiếp tuyến mC với đường tròn O sẽ là tiếp điểm kẻ CH vuông góc với AB tại H.
+   3 |  5.77 |    16.3 |  92% | Câu A, tướng minh tam rác ABC vuông và tính độ dài các đoạn thẳng MC.  CH theo giờ.
+   4 |  8.06 |    19.5 |  99% | Cầu B tia m ở C cắt tiếp tuyến tại A của đường tròn O ở D.  Chứng minh O D là đường trung trực của đoạn thẳng A C và B D đi qua trung điểm của C H.
+   5 |  4.60 |    20.0 | 100% | Câu C, tính theo giờ diện tích hình viên phân giới hạn bởi dây cung bc và cung nhỏ bc.
+   6 |  6.04 |    20.7 |  94% | Câu A ý thứ nhất, góc ACB là góc nội tiếp chắn nửa đường tròn nên bằng 90 độ, vậy tam rác AB xe vuông tại xe.
+   7 |  3.32 |    20.5 |  92% | ⚠ Tính MC, ta có OM bằng OB cộng BM bằng 2 giờ.
+       THIẾU: ýthứ2
+   8 |  5.07 |    17.4 |  93% | MC là tiếp tuyến tại C, nên OC vùng góc với MC.  Tam giác OC mở vùng tại C.
+   9 |  7.91 |    16.9 |  93% | theo định lý PyTagore  MC bình phương bằng OM bình phương chữ OC bình phương  bằng 3 giờ bình phương nên MC bằng giờ căn 3
+  10 |  6.53 |    19.1 |  98% | Ý thứ 3, tính CH trong tạm giác OC mở vuông tại C.  B là trung điểm của cạnh huyền OM, vì OB bằng BM bằng G.
+  11 |  4.51 |    19.7 |  96% | nên CB là đường trung tuyến ứng với cạnh huyền, CB bằng 1 phần 2OM bằng giờ.
+  12 |  3.62 |    20.7 |  91% | Tam rác OBC có OB bằng OC bằng BC bằng G nên là Tam rác đều.
+  13 |  6.39 |    18.8 | 100% | Ch là đường cao của tam giác đều, nên cũng là đường trung tuyến, h là trung điểm của OB, OH bằng R trên 2.
+  14 |  7.82 |    20.1 |  92% | Theo định lý Pythagore trong tam giác OH, chế quương tại H, chế H bình phương bằng OC bình phương chứ OH bình phương bằng 3h bình phương trên 4.
+  15 |  2.04 |    17.2 | 100% | Vậy CH bằng giờ căn 3 trên 2.
+  16 |  5.50 |    20.5 |  99% | Cầu B ý thứ nhất, để chứng minh O, D là đường trung trực của AC, ta chứng minh O và D cùng cách đều A và C.
+  17 |  4.68 |    20.3 |  98% | Ta có OA bằng OC, cùng bằng bản kính và DA bằng DC tính chất 2 tiếp tuyến cắt nhau.
+  18 |  2.71 |    19.2 |  95% | Xuý ra OD là đường trung trực của đoạn thẳng AC.
+  19 |  5.95 |    20.5 |  87% | Ý thứ 2, gọi ca là giao điểm của BD và SH. Ta chứng minh ca hát bằng 1 phần 2 SH dựa vào định ý tablet.
+  20 |  3.45 |    20.3 |  91% | chế hát và AD cùng vuông góc với AB, nên chế hát song song với AD.
+  21 |  5.97 |    19.1 |  95% | Từ câu A-H là trung điểm của OB nên BH bằng G trên 2, MH bằng 3G trên 2 và MA bằng 3G.
+  22 |  6.28 |    20.5 |  85% | Trong tam giác BAD, ca hát song song với AD theo định lý ta lét ca hát trên AD bằng BH trên BA bằng một phần tư.
+  23 |  2.00 |    18.0 |  60% | ⚠ suy ra cả hát bằng một phần tự AD.
+  24 |  5.88 |    19.2 |  87% | Trong tam giác MAD, xế hát xong xong với AD.  Mên xế hát trên AD bằng MH trên MA bằng 1 phần 2.
+  25 |  2.06 |    18.0 |  85% | suy ra xe hát bằng 1 phần 2 AD.
+  26 |  3.65 |    20.3 |  76% | ⚠ Do đó ca hát bằng một phần hai ch, tức là ca là trung điểm của ch.
+  27 |  2.07 |    18.8 | 100% | Vậy BD đi qua trung điểm của CH
+  28 |  4.04 |    20.0 |  93% | Cầu C trước hết, ta tô hình viên phần giấy hạn bởi dây BC và cung nhỏ BC.
+  29 |  1.97 |    16.2 |  96% | Thử làm trước khi xem sơ đổ nhé!
+  30 |  5.59 |    19.3 |  90% | ⚠ Hình viên phân bằng hình quạt OBC bỏ đi tam rác OBC. Mấu chốt là số đo góc BOC.
+       THIẾU: đãcótừcâua
+  31 |  5.00 |    16.8 | 100% | diện tích viên phân bằng diện tích hình quạt OBC, chứ diện tích tam giác OBC.
+  32 |  7.46 |    17.6 | 100% | hình quạt cần số đo góc BOC bằng 60 độ vì tam giác OBC đều,  còn diện tích tam giác OBC tính từ đường cao CH.
+  33 |  5.81 |    17.2 |  98% | Nhìn vào sơ đồ, đi từ trên xuống, giúp ta tìm ra hướng dải, còn đi từ dưới lên là cách ta trình bày.
+  34 |  4.35 |    20.5 |  96% | Bây giờ ta trình bày từ dưới lên, tạm giác OBC đều nên góc BOC bằng 60 độ.
+  35 |  6.12 |    19.8 |  98% | Diện tích hình quạt OBC bằng P r bình phương nhân 60, chia 3 x 60 bằng P r bình phương trên 6.
+  36 |  4.97 |    19.9 |  88% | diện tích tám giác OBC bằng một phần hai, OB nhân CH bằng giờ bình phương cân 3 trên 4.
+  37 |  8.21 |    20.2 |  95% | Vậy diện tích hình viên phân bằng p giờ bình phương trên 6 chừ giờ bình phương,  căn 3 trên 4 bằng 2 p chừ 3 căn 3, tất cả nhân giờ bình phương trên 12.
+Trung vị 19.5 ký tự/s. ⚠ Nghe lại / tạo lại: 7, 23, 26, 30

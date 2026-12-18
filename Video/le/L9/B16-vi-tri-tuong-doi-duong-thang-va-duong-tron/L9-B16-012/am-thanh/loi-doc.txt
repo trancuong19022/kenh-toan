@@ -1,0 +1,45 @@
+# L9-B16-012 — lời đọc (viết theo cách đọc). Kịch bản: kich-ban.md (NHÁP, Claude tự dựng theo lời thầy 2026-12-18).
+# Cảnh 1 (đề): 01–04.
+01 | Đề bài như sau. Từ điểm mờ nằm ngoài đường tròn o, kẻ hai tiếp tuyến mờ a, mờ bê với đường tròn o. Với a và bê là hai tiếp điểm. [nghi:2.5]
+02 | Câu một, chứng minh bốn điểm mờ, a, o, bê cùng thuộc một đường tròn.
+03 | Câu hai. Đường thẳng o mờ cắt đường thẳng a bê tại điểm hát. Chứng minh hát là trung điểm của đoạn thẳng a bê.
+04 | Câu ba. Gọi nờ là trung điểm của a mờ. Gọi ca là chân đường vuông góc kẻ từ hát đến o a. Chứng minh a hát nhân a mờ bằng a ca nhân mờ o. Và o nờ vuông góc với bê ca. [nghi:2.5]
+# Cảnh 2 (câu 1): 05–10.
+05 | Câu một. Ta tạo hai tam giác vuông có chung cạnh huyền. Đó là tam giác o a mờ và tam giác o bê mờ, cạnh huyền chung là o mờ.
+06 | Gọi i là trung điểm của o mờ.
+07 | Tam giác o a mờ vuông tại a, vì mờ a là tiếp tuyến. Nên a i là đường trung tuyến ứng với cạnh huyền, a i bằng i o bằng i mờ.
+08 | Tương tự, tam giác o bê mờ cũng vuông, tại đỉnh bê. Do đó bê i bằng i o bằng i mờ.
+09 | Suy ra i a bằng i bê bằng i o bằng i mờ.
+10 | Vậy bốn điểm mờ, a, o, bê cùng thuộc đường tròn tâm i, bán kính bằng một nửa o mờ. [nghi:2.5]
+# Cảnh 3 (câu 2): 11–14.
+11 | Câu hai. Để chứng minh hát là trung điểm của a bê, ta chứng minh o mờ là đường trung trực của a bê.
+12 | Ta có o a bằng o bê, cùng bằng bán kính.
+13 | Mờ a bằng mờ bê, theo tính chất hai tiếp tuyến cắt nhau.
+14 | Suy ra o mờ là đường trung trực của a bê. Mà hát là giao điểm của o mờ và a bê. Nên hát là trung điểm của a bê, và o mờ vuông góc với a bê tại hát. [nghi:2.5]
+# Cảnh 4 (câu 3, ý 1): 15 hình → 16 thử làm → sơ đồ 17–19 (đọc chậm 0.85) → giải 20–24.
+15 | Câu ba. Ta lấy trung điểm nờ của a mờ, và kẻ hát ca vuông góc với o a.
+16 | Thử làm trước khi xem sơ đồ nhé. [nghi:4]
+17 | Ý thứ nhất. Muốn có a hát nhân a mờ bằng a ca nhân mờ o, ta cần tỉ số a ca trên mờ a bằng a hát trên mờ o.
+18 | Tỉ số này có được khi tam giác a ca hát đồng dạng với tam giác mờ a o.
+19 | Hai góc vuông là góc ca và góc a. Còn góc ca a hát bằng góc a mờ o, vì cùng phụ với góc a o mờ. [nghi:2.5]
+20 | Bây giờ ta trình bày từ dưới lên. Tam giác a hát o vuông tại hát, nên góc o a hát cộng góc a o mờ bằng chín mươi độ.
+21 | Tam giác a mờ o vuông tại a, nên góc a mờ o cộng góc a o mờ bằng chín mươi độ. Suy ra góc ca a hát bằng góc a mờ o.
+22 | Xét tam giác a ca hát và tam giác mờ a o. Có góc a ca hát bằng góc mờ a o, cùng bằng chín mươi độ. Và góc ca a hát bằng góc a mờ o.
+23 | Suy ra tam giác a ca hát đồng dạng với tam giác mờ a o, theo trường hợp góc góc.
+24 | Nên a ca trên mờ a bằng a hát trên mờ o. Vậy a hát nhân a mờ bằng a ca nhân mờ o. [nghi:2.5]
+# Cảnh 5 (câu 3, ý 2): 25 hướng làm → sơ đồ 26–31 (đọc chậm 0.85) → giải 32–39.
+25 | Ý thứ hai, chứng minh o nờ vuông góc với bê ca. Gọi e là giao điểm của o nờ và bê ca. Ta sẽ chứng minh góc o e ca bằng chín mươi độ.
+26 | Trong tam giác o e ca, góc o e ca bằng chín mươi độ khi tổng hai góc còn lại bằng chín mươi độ.
+27 | Góc e o ca bằng góc a o mờ trừ góc mờ o nờ. Góc o ca e là góc ngoài của tam giác a ca bê. Nó bằng góc ca a bê cộng góc a bê ca.
+28 | Mà góc a o mờ cộng góc ca a bê bằng chín mươi độ. Nên chỉ cần góc a bê ca bằng góc mờ o nờ.
+29 | Điều đó có được khi tam giác a ca bê đồng dạng với tam giác mờ nờ o, theo trường hợp cạnh góc cạnh.
+30 | Ta cần tỉ số a ca trên a bê bằng mờ nờ trên mờ o, và góc ca a bê bằng góc nờ mờ o. Hai điều này có từ ý thứ nhất, vì a bê bằng hai a hát, a mờ bằng hai mờ nờ.
+31 | Nhìn vào sơ đồ, đi từ trên xuống giúp ta tìm ra hướng giải, còn đi từ dưới lên là cách ta trình bày. [nghi:2.5]
+32 | Bây giờ ta trình bày từ dưới lên. Hát là trung điểm của a bê, nên a bê bằng hai a hát. Nờ là trung điểm của a mờ, nên a mờ bằng hai mờ nờ.
+33 | Từ ý thứ nhất, a hát nhân a mờ bằng a ca nhân mờ o. Suy ra a bê nhân mờ nờ bằng a ca nhân mờ o. Nên a ca trên a bê bằng mờ nờ trên mờ o.
+34 | Xét tam giác a ca bê và tam giác mờ nờ o. Có góc ca a bê bằng góc nờ mờ o, chứng minh ở ý thứ nhất. Và a ca trên a bê bằng mờ nờ trên mờ o.
+35 | Suy ra tam giác a ca bê đồng dạng với tam giác mờ nờ o, theo trường hợp cạnh góc cạnh. Nên góc a bê ca bằng góc mờ o nờ.
+36 | Góc o ca e là góc ngoài của tam giác a ca bê. Nên góc o ca e bằng góc ca a bê cộng góc a bê ca.
+37 | Góc e o ca bằng góc a o mờ trừ góc mờ o nờ.
+38 | Cộng lại, tổng hai góc e o ca và o ca e, bằng tổng của góc a o mờ và góc ca a bê. Tức là bằng góc a o hát cộng góc o a hát. Bằng chín mươi độ.
+39 | Do đó góc o e ca bằng chín mươi độ. Vậy o nờ vuông góc với bê ca. [nghi:2.5]

@@ -4,6 +4,13 @@ Việc dở ghi vào 'Đang làm' đủ chi tiết để máy khác làm tiếp;
 Bản cũ (trước khi làm lại từ đầu): VIEC-CAN-LAM-cu-2026-12-10.md — chỉ tra khi thầy bảo.
 
 ## Đang làm
+- 2026-12-18 (máy này): THẦY GIAO L9-B16-012 LÀM TRƯỚC (ảnh đề Bài IV, chỉ bài hình) → nháp có tiếng XONG, đã gửi, CHỜ THẦY DUYỆT
+  (nhap-ca-bai.mp4 262 s, anh-ghep-canh1…5.png; 5 cảnh, câu 3 tách 2 ý, sơ đồ đọc chậm; OM = 1,55R; nhãn E hở 0,041 < 0,05 —
+  chỗ chật, không chạm nét). Lời giải không dùng hệ thức lượng / tứ giác nội tiếp: △AKH ∽ △MAO (g.g), △AKB ∽ △MNO (c.g.c),
+  E = ON ∩ BK, góc ngoài △AKB + ∠EOK ⇒ ∠OEK = 90°.
+  003–006 DỪNG GIỮA CHỪNG để làm 012: đã sửa giọng mất chữ (003-19, 004-04, 005-11, 006-07, 006-30) và dựng lại 003, 004
+  (nhap-ca-bai mới; ảnh ghép 004 chưa đủ). CÒN: 003 câu 26 đã viết lại loi-doc nhưng CHƯA tạo giọng (sua_giong --cau 26,
+  kiem_giong --cau 26) → dựng lại 003; dựng lại 005, 006 (+ ảnh ghép 4 cảnh mỗi bài: scratchpad dung4.ps1 / dung5.ps1).
 - L9-B16-001 (Video\le\L9\B16-vi-tri-tuong-doi-duong-thang-va-duong-tron\L9-B16-001\, Bài 6: hai tiếp tuyến, AM = 3R√7/4;
   ngang + Short): lời giải đã kiểm bằng số; kich-ban.md chia 4 cảnh.
   Cảnh 1: (1) kịch bản thầy DUYỆT (2026-12-10; giữ mặc định: A phải O, sáng điểm/đường khi đọc câu a, mã B16).

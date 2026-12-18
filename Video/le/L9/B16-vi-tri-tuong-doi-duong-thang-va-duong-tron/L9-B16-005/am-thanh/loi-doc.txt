@@ -11,7 +11,7 @@
 08 | Ý thứ hai, để chứng minh mờ xê là tiếp tuyến, ta chứng minh mờ xê vuông góc với bán kính o xê tại xê.
 09 | Ta có góc a xê đê bằng chín mươi độ, vì kề bù với góc a xê bê.
 10 | Tam giác a xê đê vuông tại xê, có xê mờ là đường trung tuyến ứng với cạnh huyền a đê, nên mờ xê bằng mờ a.
-11 | Xét tam giác o a mờ và tam giác o xê mờ có o a bằng o xê, mờ a bằng mờ xê, và o mờ là cạnh chung.
+11 | Xét tam giác o a mờ và tam giác o xê mờ. Có o a bằng o xê, vì cùng bằng bán kính. Có mờ a bằng mờ xê, chứng minh trên. Và o mờ là cạnh chung.
 12 | Suy ra tam giác o a mờ bằng tam giác o xê mờ, theo trường hợp cạnh cạnh cạnh.
 13 | Do đó góc o xê mờ bằng góc o a mờ. Mà góc o a mờ bằng chín mươi độ, vì a đê là tiếp tuyến tại a.
 14 | Suy ra mờ xê vuông góc với o xê tại xê, mà xê thuộc đường tròn o.

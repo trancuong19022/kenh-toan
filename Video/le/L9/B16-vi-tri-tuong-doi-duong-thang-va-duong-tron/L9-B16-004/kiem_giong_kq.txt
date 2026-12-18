@@ -1,0 +1,51 @@
+﻿ câu |  giây | ký tự/s | khớp | nghe được
+   1 |  6.92 |    18.5 |  99% | Đề bày như sau, cho nửa đường tròn tâm O bán kính giờ đường kính A, B, điểm M thuộc nửa đường tròn sao cho A-M nhỏ hơn B-M.
+   2 |  4.05 |    20.2 |  96% | Tiếp tuyến tại mở các tiếp tuyến tại A và tiếp tuyến tại B lần lượt tại C và D.
+   3 |  3.85 |    20.5 | 100% | Câu A chứng minh CD bằng A, C cộng BD và góc COD bằng 90 độ.
+   4 |  8.71 |    19.1 |  93% | ⚠ Cầu B gọi ai là giao điểm của K là giao điểm của O D và B M.  Chứng minh tứ giác M N O K là hình chữ Nhật, và AC nhân B D bằng giờ bình thường.
+       THIẾU: ocvàam
+   5 |  6.71 |    20.6 |  99% | Câu C cho biết góc BAM bằng 60 độ, tính theo giờ chu vi và diện tích phần hình phẳng giới hạn bởi ACC, CM và cung nhỏ AM.
+   6 |  5.53 |    19.0 | 100% | Câu A ý thứ nhất, để chứng minh CD bằng AC cộng BD, ta tách CD thành 2 đoạn CM và MD.
+   7 |  3.68 |    20.4 |  96% | Ta có CA và CM là hai tiếp tuyến cắt nhau tại C nên CA bằng CM.
+   8 |  4.01 |    20.2 |  96% | Tương tự DB và DM là hai tiếp tuyến cắt nhau tại D, nên DB bằng DM.
+   9 |  2.84 |    20.1 | 100% | suy ra Cd bằng Cm cộng Md bằng Ac cộng Bd.
+  10 |  5.89 |    20.0 | 100% | Ý thứ 2, để chứng minh góc COD bằng 90 độ, ta dùng tia phân giác trong tính chất 2 tiếp tuyến cắt nhau.
+  11 |  3.63 |    20.1 |  93% | Hai tiếp tuyến cắt nhau tại C, nên OC là tiềm phân giác của góc AOM.
+  12 |  2.44 |    19.7 |  95% | Tương tự OD là tiền phân giác của góc BOM.
+  13 |  3.91 |    20.7 |  95% | mà góc AOM và góc BOM là hai góc kề bù có tổng bằng 180 độ.
+  14 |  5.53 |    19.3 |  98% | suy ra góc COD bằng góc COM cộng góc MoD bằng 1 phần 2 tổng của góc AOM và góc BLM.
+  15 |  3.97 |    20.2 | 100% | vậy góc COD bằng 1 phần 2 của 180 độ, tức là 90 độ.
+  16 |  5.48 |    20.4 |  99% | Cầu B ý thứ nhất, để chứng minh tứ giác MIOK là hình chữ nhật, ta chứng minh tứ giác này có 3 góc vuông.
+  17 |  4.68 |    20.3 |  98% | Ta có OA bằng OM cùng bằng bản kính và CA bằng CM, tính chất 2 tiếp tuyến cắt nhau.
+  18 |  5.48 |    20.6 |  99% | suy ra OC là đường trung trực của AM nên OC vuông góc với AM tại Y, tức là góc MIO bằng 90 độ.
+  19 |  3.95 |    20.3 |  96% | Tương tự OD là đường trung trực của BM, nên góc M cao o bằng 90 độ.
+  20 |  3.41 |    20.2 | 100% | Lại có góc IOK chính là góc COD bằng 90 độ theo câu A.
+  21 |  2.78 |    20.1 |  96% | Tứ rác M-I-O-K có 3 góc vuông nên là hình chữ Nhật.
+  22 |  6.98 |    20.5 |  98% | Ý thứ 2, để chứng minh AC nhân BD bằng R bình phương, ta thay AC bằng CM, BD bằng DM rồi chứng minh 2 tam rác đồng dạng.
+  23 |  3.08 |    20.1 |  92% | Ta có O mở quân góc với CD vì CD là tiếp tuyến tại M.
+  24 |  3.83 |    20.6 |  94% | Góc OCM và Góc M cùng phụ với Góc COM nên hai góc này bằng nhau.
+  25 |  6.61 |    18.8 |  96% | Sét tam giác CMO và tam giác có góc CMO bằng góc OMD bằng 90 độ và góc OCM bằng góc MOD.
+  26 |  5.21 |    18.6 |  95% | suy ra tam rác CMO đồng dạng với tam rác OMD, nên CM trên OM bằng OM trên MD.
+  27 |  3.37 |    19.6 |  89% | do đó sẽ mở nhân mở đây bằng O mở bình phương bằng giờ bình phương.
+  28 |  3.81 |    20.5 |  95% | mà CM bằng AC, MD bằng BD, vậy AC nhân BD bằng giờ bình thường.
+  29 |  4.02 |    20.6 | 100% | Câu C trước hết, ta tô phần hình phẳng giới hạn bởi ACCM và cung nhỏ AM.
+  30 |  1.95 |    16.4 |  96% | Thử làm trước khi xem sơ đổ nhé!
+  31 |  6.67 |    19.5 |  96% | Chú vi phần hình gồm AC, CM và độ dài cung nhỏ AM, hai đoạn thẳng bằng nhau theo câu A,  còn cung AM cần số đo góc AOM.
+  32 |  4.28 |    20.3 | 100% | Diện tích phần hình bằng diện tích tứ giác OACM trừ đi diện tích hình quạt OAM.
+  33 |  4.93 |    17.4 |  97% | Đánh thứ nhất, chu vi bằng AC cộng CM cộng độ dài cung AM mà CM bằng AC.
+  34 |  8.58 |    16.3 | 100% | Độ dài cung A-M tính theo góc A-O-M.  Góc A-O-M bằng 60 độ vì tam giác A-O-M đều.  Do OA bằng O-M và góc B-A-M bằng 60 độ.
+  35 |  6.48 |    18.1 |  97% | AC tính trong tam giác AOC vương tại A, với góc AOC bằng 30 độ, vì OC là tia phân giác của góc AOM.
+  36 | 13.31 |    17.0 |  93% | Nhánh thứ 2, diện tích phần hình bằng diện tích tứ giác OACM, chừ diện tích hình quạt OAM.  Tứ giác có hai đường chéo OC và AM vuông góc, nên diện tích bằng một nửa tích hai đường chéo, với OC tính bằng Pythagore.
+  37 |  5.81 |    17.2 |  98% | Nhìn vào sơ đồ, đi từ trên xuống giúp ta tìm ra hướng dải, còn đi từ dưới lên là cách ta trình bày.
+  38 |  6.56 |    21.0 |  92% | Bây giờ ta chỉnh bày từ dưới lên, tam giác AOM có OA bằng OM nên cân tài O lại có góc OAM bằng 60 độ nên là tam giác đều.
+  39 |  1.98 |    17.7 | 100% | suy ra góc AoM bằng 60 độ.
+  40 |  3.35 |    20.6 |  93% | OC là kia phân giác của góc AoM đến góc AoC bằng 30 độ.
+  41 |  5.39 |    17.1 |  89% | Sét tám giác AOC vuông tại AC bằng oa nhân tàng 30 độ, bằng giờ căn 3, phiên 3.
+  42 |  2.64 |    19.7 |  95% | Theo cầu AC mở bằng AC bằng giờ căn 3 trên 3.
+  43 |  4.44 |    20.3 |  87% | độ dài cung nhỏ A m bằng p-r nhân 60 trên 100, bằng p-r trên 3.
+  44 |  5.39 |    20.6 |  94% | Vậy chú vi phần hình bằng AC cộng CM cộng độ giải cung AM bằng 2 giờ căn 3 trên 3 cộng P giờ trên 3.
+  45 |  6.22 |    20.7 |  97% | Tứ giác OACM có 2 đường tréo OC và AM vuông góc với nhau theo câu B,  nên diện tích bằng 1 phần 2 OC nhân AM.
+  46 | 13.45 |    20.0 |  99% | Trong tam giác AOC vuông tại A, OC bình phương bằng OA bình phương cộng AC bình phương bằng 4 giờ bình phương trên 3, nên OC bằng 2 giờ căn 3 trên 3.  Lại có AM bằng giờ vì tam giác AOM đều, do đó diện tích tư giác bằng giờ ở bình phương căn 3 trên 3.
+  47 |  6.01 |    20.0 |  96% | Diện tích hình quạt OAM bằng pj bình phương nhân 60, chia 360 bằng pj bình phương trên 6.
+  48 |  7.91 |    19.2 |  88% | Vậy diễn dịch phần hình bằng giờ bình phương căn 3 trên 3 chiều p, giờ bình phương trên 6, bằng 2 căn 3 chiều p, tất cả nhân giờ bình phương trên 6.
+Trung vị 20.1 ký tự/s. ⚠ Nghe lại / tạo lại: 4

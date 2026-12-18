@@ -1,0 +1,48 @@
+﻿ câu |  giây | ký tự/s | khớp | nghe được
+   1 |  6.76 |    18.3 | 100% | Đề bài như sau, cho đường tròn tâm O bán kính R, đường kính AB, lấy điểm C thuộc đường tròn sao cho AC lớn hơn BC.
+   2 |  4.25 |    20.2 |  98% | Tiếp tuyến tại A của đường tròn O cắt kia BC tại D, gọi M là trung điểm của AD.
+   3 |  4.48 |    19.9 |  94% | Câu A chứng minh tam rác ABC Vương tại C và MC là tiếp tuyến của đường tròn O.
+   4 |  4.35 |    20.2 |  96% | Câu B chứng minh O m vương góc với AC và Bc nhân BD bằng 4 giờ bình phương.
+   5 |  5.66 |    17.3 | 100% | Câu C, biết bc bằng giờ. Tính theo giờ chu vi tam giác, mcd và diện tích tứ giác ocdm.
+   6 |  4.28 |    20.3 |  97% | Câu A ý thứ nhất, tam rác ABC có góc ACB là góc nội tiếp chắn nửa đường tròn.
+   7 |  3.26 |    19.9 |  93% | nên góc ACB bằng 90 độ tan rác ABC vuông tại C.
+   8 |  4.99 |    20.2 |  98% | Ý thứ 2, để chứng minh MC là tiếp tuyến, ta chứng minh MC buông góc với bán kính OC tại C.
+   9 |  3.04 |    20.4 |  97% | Ta có góc ACD bằng 90 độ vì kể bù với góc ACB.
+  10 |  5.24 |    20.2 |  96% | Tam rác ACD vuông tại C, có CM là đường trung tiến ứng với cạnh huyền AD, nên MC bằng MA.
+  11 |  4.56 |    21.3 |  85% | ⚠ Thế tăm giác OAM và tăm giác OC, M có OA bằng MC và OM là cạnh chung.
+       THIẾU: abằngocm
+  12 |  3.83 |    20.1 | 100% | suy ra tam giác OAM bằng tam giác OCM, theo trường hợp cạnh cạnh cạnh.
+  13 |  5.23 |    18.4 | 100% | do đó góc OCM bằng góc OAM, mà góc OAM bằng 90 độ vì AD là tiếp tuyến tại A.
+  14 |  3.22 |    20.2 |  90% | Tuy ra mở C quần góc với OC tại C mà C thuộc đường tròn O.
+  15 |  2.17 |    18.9 | 100% | Vậy MC là tiếp tuyến của đường tròn O.
+  16 |  5.27 |    20.3 |  96% | Cầu b ý thứ nhất, để chứng minh O.M. vương góc với A.C, ta chứng minh O.M. là đường trung trực của A.C.
+  17 |  3.92 |    20.4 |  94% | Ta có OA bằng OC cùng bằng bản kính và MA bằng MC chứng minh ở câu ảnh.
+  18 |  3.45 |    20.3 |  98% | Tuy ra OM là đường trung trực của AC nên OM vuông góc với AC.
+  19 |  8.01 |    20.2 |  99% | Ý thứ 2, để chứng minh bc nhân bd bằng 4 giờ bình phương,  ta nhận ra 4 giờ bình phương chính là ab bình phương, rồi chứng minh 2 tam rác đồng dạng.
+  20 |  5.17 |    20.9 |  98% | Sét tam giác BCA và tam giác BAD có góc B chung và góc BCA bằng góc BAD bằng 90 độ.
+  21 |  3.99 |    20.1 | 100% | suy ra tam giác BCA đồng dạng với tam giác BAD, theo trường hợp góc góc.
+  22 |  2.13 |    19.2 | 100% | nên BC trên BA bằng BA trên BD.
+  23 |  2.22 |    20.3 |  93% | do đó BC nhân BD bằng BA bình thường.
+  24 |  3.29 |    20.1 |  95% | mà BA bằng 2 giờ nên BC nhân BD bằng 4 giờ bình thường.
+  25 |  5.16 |    16.3 |  82% | ⚠ Câu C. Với BC bằng giờ, ta xét 3 rác 10D và 4 rác OCDM trên hình.
+       THIẾU: tamgi
+  26 |  1.98 |    16.2 |  96% | Thử làm trước khi xem sơ đổ nhé!
+  27 |  5.93 |    20.1 |  93% | Chu vi tam rác mcd cần mcd và dm, mc bằng md bằng một nửa ad còn cd bằng bd chứ bc.
+  28 |  3.74 |    20.3 |  80% | với tư giác đoạn CM trên nó thành 8 giác OCM và 8 giác MCD.
+  29 |  5.73 |    17.5 |  90% | Nhánh thứ nhất, chu vi bằng m xiệu cd cộng dm, ma mc bằng md bằng 1 phần 2 ad
+  30 |  6.99 |    17.9 |  98% | CD bằng BD chứ BC, với BD tính từ câu B còn AD tính bằng định lý P tago trong tam giác ABD vuông tại A.
+  31 |  5.76 |    17.0 | 100% | Nhánh thứ 2, diện tích tứ giác bằng diện tích tam giác OCM cộng, diện tích tam giác MCD.
+  32 |  9.61 |    17.1 |  90% | Tam rác OCM bằng Tam rác OAM, vuông tại A, Tam rác MCD bằng một nửa Tam rác ACD,  vì M là trung điểm của AD mà Tam rác ACD vuông tại C.
+  33 |  5.85 |    17.1 |  98% | Nhìn vào sơ đồ, đi từ trên xuống giúp ta tìm ra hướng dải, còn đi từ dưới lên là cách ta trình bày.
+  34 |  5.06 |    20.0 |  97% | Bây giờ ta trình bày từ dưới lên, theo câu BBD bằng 4 giờ bình phương chia BC bằng 4 giờ.
+  35 |  2.32 |    19.8 |  84% | suy ra cd bằng bd chiều bc bằng 3r
+  36 |  8.57 |    18.0 |  99% | Sét tạm giác ABD vuông tại A. AD bình phương bằng BD bình phương, chứ AB bình phương bằng 12 giờ bình phương, nên AD bằng 2 giờ căn 3.
+  37 |  3.16 |    19.9 | 100% | M là trung điểm của AD, nên MD bằng MC bằng giờ căn 3.
+  38 |  5.49 |    18.8 |  88% | ⚠ Vậy chu vi tam rác mcd bằng mc-cd-dm, bằng 3 cộng 2 can 3 tất cả nhân giờ.
+       THIẾU: ộngc / cộng
+  39 |  9.06 |    18.5 |  98% | Diện tích tám giác OAM bằng 1 phần 2 OA nhân AM bằng giờ bình phương căn 3 trên 2,  nên diện tích tám giác OCM cũng bằng giờ bình phương căn 3 trên 2.
+  40 |  8.11 |    17.9 |  97% | Sét tàn giác ABC vuông tại C, AC bình phương bằng AB bình phương chứ BC bình phương bằng 3R bình phương nên AC bằng R căn 3.
+  41 |  4.99 |    20.2 |  97% | Diện tích tam rác ACD bằng 1 phần 2 AC nhân CD bằng 3 giờ bình phương căn 3 trên 2.
+  42 |  6.82 |    20.4 |  98% | M là trung điểm của AD, nên diện tích tam giác MCD bằng một nửa diện tích tam giác ACD bằng 3 giờ bình phương căn 3 trên 4.
+  43 |  7.40 |    20.1 | 100% | Vậy diện tích tứ giác OCDM bằng giờ bình phương căn 3 trên 2 cộng 3, giờ bình phương căn 3 trên 4, bằng 5 giờ bình phương căn 3 trên 4.
+Trung vị 20.1 ký tự/s. ⚠ Nghe lại / tạo lại: 11, 25, 38
