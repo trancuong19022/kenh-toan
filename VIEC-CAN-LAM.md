@@ -13,8 +13,9 @@ Bản cũ (trước khi làm lại từ đầu): VIEC-CAN-LAM-cu-2026-12-10.md �
   Giọng: kiem_giong chỉ báo ⚠ do whisper viết số (15, 7,5, 42) — nghe không mất chữ.
   Thầy sửa (2026-12-22): câu 6c GIỮ hình cũ (không vẽ lại OA = 4R); thêm INTRO "Chữa đề cuối kì 1 — Sở GD&ĐT TP.HCM"
   (câu đọc 00, L9-B16-013\intro_de_hcm.py dùng chung 3 bài); câu 4b bỏ khung Phương pháp; câu 5 bỏ "Thử tự làm" (câu 04 xóa).
-  → Câu 6 ĐÃ XUẤT xuat\L9-B16-013.mp4 (1080×1920, 60 fps, 196 s), đã gửi. Câu 4, 5: nháp mới (140 s, 101 s) đã gửi
-  — CHỜ THẦY DUYỆT rồi -qh. (xuat\*.mp4 không lên git: .gitignore *.mp4 — bản xuất chỉ ở máy này.)
+  → Câu 6 ĐÃ XUẤT xuat\L9-B16-013.mp4 (1080×1920, 60 fps, 196 s), đã gửi. Câu 4, 5: thầy DUYỆT nháp mới →
+  ĐÃ XUẤT xuat\L9-B15-001.mp4 (140 s, 12 MB), xuat\L9-B03-001.mp4 (102 s, 9,6 MB), đã gửi.
+  (xuat\*.mp4 không lên git: .gitignore *.mp4 — bản xuất chỉ ở máy này.) CẢ 3 XONG; chỉ TikTok (không youtube.txt/thumbnail).
 - 2026-12-18 (máy này): THẦY GIAO L9-B16-012 LÀM TRƯỚC (ảnh đề Bài IV, chỉ bài hình) → nháp có tiếng XONG, đã gửi, CHỜ THẦY DUYỆT
   (nhap-ca-bai.mp4 262 s, anh-ghep-canh1…5.png; 5 cảnh, câu 3 tách 2 ý, sơ đồ đọc chậm; OM = 1,55R; nhãn E hở 0,041 < 0,05 —
   chỗ chật, không chạm nét). Lời giải không dùng hệ thức lượng / tứ giác nội tiếp: △AKH ∽ △MAO (g.g), △AKB ∽ △MNO (c.g.c),

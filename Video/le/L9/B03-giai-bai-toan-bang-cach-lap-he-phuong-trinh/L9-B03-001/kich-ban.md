@@ -1,5 +1,5 @@
 # L9-B03-001 — Chia nhóm thực hành: lớp 9A có 42 học sinh
-Trạng thái: NHÁP (Claude tự dựng theo ảnh đề thầy gửi 2026-12-22: KT cuối HK1 TP.HCM 2026–2027, câu 5; chỉ bản TikTok).
+Trạng thái: ĐÃ XUẤT (thầy duyệt 2026-12-22) — đề KT cuối HK1 TP.HCM 2026–2027, câu 5; chỉ bản TikTok; có intro câu 00.
 Ảnh đề: de-goc.webp (trang 2 của đề, câu 5).
 
 ## Đề

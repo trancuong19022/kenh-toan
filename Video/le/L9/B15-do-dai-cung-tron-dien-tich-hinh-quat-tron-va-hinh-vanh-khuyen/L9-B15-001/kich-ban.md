@@ -1,5 +1,5 @@
 # L9-B15-001 — Bồn hoa hình quạt ở bốn góc vườn; diện tích lát gạch ≈ 74,1 m²
-Trạng thái: NHÁP (Claude tự dựng theo ảnh đề thầy gửi 2026-12-22: KT cuối HK1 TP.HCM 2026–2027, câu 4; chỉ bản TikTok).
+Trạng thái: ĐÃ XUẤT (thầy duyệt 2026-12-22) — đề KT cuối HK1 TP.HCM 2026–2027, câu 4; chỉ bản TikTok; có intro câu 00.
 Ảnh đề: de-goc.webp.
 
 ## Đề
