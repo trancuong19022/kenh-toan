@@ -1,0 +1,19 @@
+# L9-B15-001 — lời đọc (viết theo cách đọc). Kịch bản: kich-ban.md (NHÁP, đề KT cuối HK1 TP.HCM 2026–2027, câu 4).
+# Cảnh 1 (đề): 01–04.
+01 | Đề bài như sau. Một khu vườn hình chữ nhật có chiều rộng ích mét, với ích lớn hơn không. Chiều dài hơn chiều rộng năm mét.
+02 | Ở bốn góc của khu vườn, người ta làm các bồn hoa hình quạt tròn. Tâm là đỉnh của khu vườn, bán kính ích trên ba mét, ứng với góc chín mươi độ. Phần còn lại được lát gạch. [nghi:2]
+03 | Câu a. Viết biểu thức thu gọn theo ích, biểu thị tổng diện tích của bốn bồn hoa.
+04 | Câu bê. Tính diện tích phần được lát gạch, làm tròn đến hàng phần chục của mét vuông. Biết rằng bán kính bồn hoa bằng một phần năm chiều dài của khu vườn. [nghi:2.5]
+# Cảnh 2 (câu a): 05–09.
+05 | Câu a. Mỗi bồn hoa là một hình quạt tròn, bán kính ích trên ba, ứng với góc chín mươi độ.
+06 | Nhắc lại, hình quạt tròn bán kính rờ, ứng với cung nờ độ, có diện tích bằng pi rờ bình phương nhân nờ, chia ba trăm sáu mươi.
+07 | Nên diện tích một bồn hoa bằng pi nhân bình phương của ích trên ba, nhân chín mươi, chia ba trăm sáu mươi. Kết quả là pi ích bình phương trên ba mươi sáu.
+08 | Có bốn bồn hoa như nhau. Nên tổng diện tích là bốn nhân pi ích bình phương trên ba mươi sáu, bằng pi ích bình phương trên chín, mét vuông.
+09 | Để ý, bốn hình quạt ghép lại vừa đủ một hình tròn, bán kính ích trên ba. Nên kết quả cũng chính là diện tích hình tròn đó. [nghi:2.5]
+# Cảnh 3 (câu b): 10–15.
+10 | Câu bê. Diện tích lát gạch bằng diện tích khu vườn, trừ tổng diện tích bốn bồn hoa. Vậy trước hết, ta cần tìm ích.
+11 | Bán kính bồn hoa là ích trên ba. Chiều dài khu vườn là ích cộng năm. Theo đề, ích trên ba bằng một phần năm của ích cộng năm.
+12 | Nhân chéo, ta được năm ích bằng ba ích cộng mười lăm. Suy ra hai ích bằng mười lăm, nên ích bằng bảy phẩy năm. Giá trị này thỏa mãn điều kiện ích lớn hơn không.
+13 | Khi đó chiều rộng là bảy phẩy năm mét, chiều dài là mười hai phẩy năm mét. Diện tích khu vườn là bảy phẩy năm nhân mười hai phẩy năm, bằng chín mươi ba phẩy bảy mươi lăm mét vuông.
+14 | Tổng diện tích bốn bồn hoa là pi nhân bảy phẩy năm bình phương, chia chín. Kết quả là sáu phẩy hai mươi lăm pi mét vuông.
+15 | Vậy diện tích phần lát gạch là chín mươi ba phẩy bảy mươi lăm, trừ sáu phẩy hai mươi lăm pi. Xấp xỉ bảy mươi tư phẩy một mét vuông. [nghi:2.5]

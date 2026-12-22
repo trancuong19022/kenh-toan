@@ -1,0 +1,33 @@
+# L9-B16-013 — lời đọc (viết theo cách đọc). Kịch bản: kich-ban.md (NHÁP, đề KT cuối HK1 TP.HCM 2026–2027, câu 6).
+# Cảnh 1 (đề): 01–04.
+01 | Đề bài như sau. Cho đường tròn tâm o, bán kính rờ, và điểm a nằm ngoài đường tròn. Từ a kẻ hai tiếp tuyến a bê, a xê đến đường tròn o. Với bê và xê là các tiếp điểm. [nghi:2.5]
+02 | Gọi hát là giao điểm của o a và bê xê. Câu a, chứng minh o a vuông góc với bê xê tại hát.
+03 | Câu bê. Kẻ đường kính bê đê của đường tròn o. Chứng minh tam giác a hát bê đồng dạng với tam giác bê xê đê. Và a bê bằng bê xê nhân bê đê, chia cho hai lần xê đê.
+04 | Câu xê. Cho xê đê bằng rờ trên hai. Tính độ dài đoạn thẳng a đê theo rờ. [nghi:2.5]
+# Cảnh 2 (câu a): 05–08.
+05 | Câu a. Để chứng minh o a vuông góc với bê xê, ta chứng minh o a là đường trung trực của bê xê.
+06 | Ta có o bê bằng o xê, cùng bằng bán kính.
+07 | A bê bằng a xê, theo tính chất hai tiếp tuyến cắt nhau.
+08 | Suy ra o a là đường trung trực của bê xê. Mà hát là giao điểm của o a và bê xê. Nên o a vuông góc với bê xê tại hát, và hát là trung điểm của bê xê. [nghi:2.5]
+# Cảnh 3 (câu b): 09–17.
+09 | Câu bê. Ta kẻ đường kính bê đê, rồi nối xê với đê.
+10 | Tam giác a hát bê vuông tại hát. Nếu tam giác bê xê đê cũng vuông, thì ta chỉ cần thêm một cặp góc bằng nhau.
+11 | Góc bê xê đê là góc nội tiếp chắn nửa đường tròn. Nên góc bê xê đê bằng chín mươi độ.
+12 | A bê là tiếp tuyến, nên a bê vuông góc với bê đê. Do đó góc a bê hát cộng góc xê bê đê bằng chín mươi độ.
+13 | Tam giác bê xê đê vuông tại xê, nên góc bê đê xê cộng góc xê bê đê cũng bằng chín mươi độ. Suy ra góc a bê hát bằng góc bê đê xê, vì cùng phụ với góc xê bê đê.
+14 | Xét tam giác a hát bê và tam giác bê xê đê. Có góc a hát bê bằng góc bê xê đê, cùng bằng chín mươi độ. Và góc a bê hát bằng góc bê đê xê.
+15 | Suy ra tam giác a hát bê đồng dạng với tam giác bê xê đê, theo trường hợp góc góc.
+16 | Do đó a bê trên bê đê bằng hát bê trên xê đê. Nên a bê bằng hát bê nhân bê đê, chia cho xê đê.
+17 | Mà hát là trung điểm của bê xê, nên hát bê bằng bê xê chia hai. Vậy a bê bằng bê xê nhân bê đê, chia cho hai lần xê đê. [nghi:2.5]
+# Cảnh 4 (câu c): 18 vẽ lại hình → 19 thử làm → sơ đồ 20–22 (đọc chậm 0.85) → giải 23–28.
+18 | Câu xê. Với xê đê bằng rờ trên hai, ta vẽ lại hình cho đúng số đo, và nối a với đê.
+19 | Thử làm trước khi xem sơ đồ nhé. [nghi:4]
+20 | Muốn tính a đê, ta xét tam giác a bê đê, vuông tại bê. Khi đó cần biết a bê và bê đê.
+21 | Bê đê là đường kính, bằng hai rờ. Còn a bê tính theo công thức ở câu bê, nên cần thêm bê xê.
+22 | Bê xê có được từ tam giác bê xê đê vuông tại xê, với xê đê bằng rờ trên hai. [nghi:2]
+23 | Bây giờ ta trình bày từ dưới lên. Tam giác bê xê đê vuông tại xê, nên bê xê bình phương bằng bê đê bình phương trừ xê đê bình phương.
+24 | Tức là bốn rờ bình phương trừ rờ bình phương trên bốn, được mười lăm rờ bình phương trên bốn. Suy ra bê xê bằng rờ căn mười lăm trên hai.
+25 | Theo câu bê, a bê bằng bê xê nhân bê đê, chia cho hai lần xê đê. Thay số vào, ta được a bê bằng rờ căn mười lăm.
+26 | Tam giác a bê đê vuông tại bê, vì a bê là tiếp tuyến. Nên a đê bình phương bằng a bê bình phương cộng bê đê bình phương.
+27 | Tức là mười lăm rờ bình phương cộng bốn rờ bình phương, bằng mười chín rờ bình phương.
+28 | Vậy a đê bằng rờ căn mười chín. [nghi:2.5]

@@ -1,0 +1,19 @@
+﻿ câu |  giây | ký tự/s | khớp | nghe được
+   1 |  7.95 |    16.0 | 100% | Đề bài như sau, theo kế hoạch, các học sinh lớp 9A được chia đều thành các nhóm, mỗi nhóm 6 học sinh, để thực hành dự án.
+   2 |  8.70 |    18.5 |  99% | đến ngày thực hành do lớp vắng 2 học sinh nên giáo viên phải chia lại các nhóm, mỗi nhóm 5 học sinh.  Ký đó số nhóm tăng thêm 1% so với kế hoạch ban đầu.
+   3 |  2.08 |    17.8 | 100% | Hỏi lớp 9A có bao nhiêu học sinh?
+   4 |  2.12 |    17.9 | 100% | Thử tự làm trước khi xem lời giải nhé.
+   5 |  7.96 |    17.1 |  96% | Ta lập bảng tóm tắt, có hai thời điểm theo kế hoạch và ngày thực hành.  Mỗi thời điểm có số nhóm, số học sinh mỗi nhóm 200 và số học sinh.
+   6 |  5.64 |    18.8 |  91% | Gọi x là số nhóm theo kế hoạch môn, là số nhóm ngày thực hành.  Điều kiện x và y là các số nguyên dương.
+   7 |  7.05 |    19.1 |  98% | Theo kế hoạch, mỗi nhóm 6 học sinh nên lớp có 6 ít học sinh.  Ngày thực hành, mỗi nhóm 5 học sinh nên có 5 ai học sinh có mặt.
+   8 |  2.80 |    19.3 |  81% | lớp vắng 2 học sinh nên 6x trở nên 1 bằng 2.
+   9 |  2.27 |    20.3 |  90% | số nhóm tăng thêm 1 nên ý giữ ích bằng 1.
+  10 |  3.87 |    20.2 |  85% | Ta có hệ phương trình 6x chứ 5 mặt bằng 2 và chứ x cộng 2 bằng 1.
+  11 |  2.65 |    19.2 |  91% | Từ phương trình thứ 2, ta có y bằng x cộng 1.
+  12 |  7.36 |    19.0 |  88% | Thế vào phương trình thứ nhất, 6x trừ 5 nhân x cộng 1 bằng 2,  tức là 6x trừ 5x trừ 5 bằng 2 nên x bằng 7.
+  13 |  3.82 |    19.9 |  94% | suy dai bằng 7 cộng 1 bằng 8, cả hai giá trị đều thỏa mãn điều kiện.
+  14 |  3.56 |    19.9 |  95% | ⚠ Vậy số học sinh lớp 9a là 6 nhân 7, bằng 42 học sinh.
+       THIẾU: mươi
+  15 |  9.63 |    18.2 |  95% | ⚠ Thử lại 4 hai học sinh, chia thành 7 nhóm 6 người, vắng 2 em, còn 40 học sinh chia thành 8 nhóm 5 người, 8 nhóm đúng là nhiều hơn 7 nhóm 1 nhóm.
+       THIẾU: mươi
+Trung vị 19.0 ký tự/s. ⚠ Nghe lại / tạo lại: 14, 15

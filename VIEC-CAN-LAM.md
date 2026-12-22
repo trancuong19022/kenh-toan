@@ -4,6 +4,13 @@ Việc dở ghi vào 'Đang làm' đủ chi tiết để máy khác làm tiếp;
 Bản cũ (trước khi làm lại từ đầu): VIEC-CAN-LAM-cu-2026-12-10.md — chỉ tra khi thầy bảo.
 
 ## Đang làm
+- 2026-12-22 (máy này): THẦY GIAO câu 4, 5, 6 đề KT cuối HK1 TP.HCM 2026–2027 (ảnh đề → de-goc.webp mỗi thư mục)
+  → 3 nháp có tiếng XONG, đã gửi, CHỜ THẦY DUYỆT (chỉ TikTok):
+  · Câu 6 → L9-B16-013 (nhap-ca-bai 187 s, 4 cảnh; ∠BCD = 90° góc nội tiếp chắn nửa đường tròn, ∠ABH = ∠BDC cùng phụ
+    ∠CBD; câu c vẽ lại OA = 4R (CD = R/2), bỏ H, AC; AD = R√19 — chữ "19R²" thầy ghi trên đề là AD²).
+  · Câu 4 → L9-B15-001 (129 s, 3 cảnh; bốn quạt ghép thành hình tròn; ≈ 74,1 m²).
+  · Câu 5 → L9-B03-001 (95 s, 3 cảnh; hệ x, y như nháp thầy; thử lại bằng chấm tròn; 42 HS).
+  Giọng: kiem_giong chỉ báo ⚠ do whisper viết số (15, 7,5, 42) — nghe không mất chữ.
 - 2026-12-18 (máy này): THẦY GIAO L9-B16-012 LÀM TRƯỚC (ảnh đề Bài IV, chỉ bài hình) → nháp có tiếng XONG, đã gửi, CHỜ THẦY DUYỆT
   (nhap-ca-bai.mp4 262 s, anh-ghep-canh1…5.png; 5 cảnh, câu 3 tách 2 ý, sơ đồ đọc chậm; OM = 1,55R; nhãn E hở 0,041 < 0,05 —
   chỗ chật, không chạm nét). Lời giải không dùng hệ thức lượng / tứ giác nội tiếp: △AKH ∽ △MAO (g.g), △AKB ∽ △MNO (c.g.c),

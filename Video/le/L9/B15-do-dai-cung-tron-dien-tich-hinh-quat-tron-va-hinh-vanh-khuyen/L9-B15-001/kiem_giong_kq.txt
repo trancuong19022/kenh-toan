@@ -1,0 +1,21 @@
+﻿ câu |  giây | ký tự/s | khớp | nghe được
+   1 |  7.74 |    15.8 |  95% | Đề bài như sau  Một khu vườn hình chữ nhật có chiều rộng x mét với ích lớn hơn không?  Chiều dài hơn chiều rộng 5 mét
+   2 |  9.41 |    18.1 |  94% | Ở bốn góc của Cua Vườn, người ta làm các bồn hoa hình quạt tròn.  Tâm là đỉnh của Cua Vườn, bán kính ích trên 3m, ứng với góc 90 độ.  Phần còn lại được lát gạch.
+   3 |  4.10 |    19.5 |  94% | Câu A viết, biểu thức thu gọn theo ích, biểu thị tổng diện tích của bốn buồn hòa.
+   4 |  9.31 |    16.5 |  94% | Câu b. Tính diện tích phần được lát gạch làm tròn đến hàng phần trục của mét buông. Biết rằng bán kính bồn hoa bằng một phần phần 5 chiều dài của khu vườn.
+   5 |  5.23 |    17.0 |  92% | Câu A mỗi bồn hoa là một hình quạt tròn, bản kính ít trên 3, ứng với góc 90 độ.
+   6 |  6.60 |    18.9 |  96% | Nhắc lại, hình quạt tròn bát kính giờ ứng với cung nở độ, có diện tích bằng qi giờ bình phương nhân nở, chia 3-60.
+   7 |  8.62 |    17.9 |  88% | nên diện tích một bồn hoa bằng pi nhân bình thường của x trên 3,  nhân 90, chia 360, kết quả là pi x bình thường trên 36.
+   8 |  8.18 |    16.9 |  94% | có 4 bồn hòa như nhau nên tổng diện tích là 4 nhân pi x bình phương trên 36 bằng pi x bình phương trên 9 mét vuông.
+   9 |  6.46 |    18.9 |  96% | Để ý, 4 hình quạt kép lại vừa đủ 1 hình tròn bán kính x trên 3.  Nên kết quả cũng chính là diện tích hình tròn đó.
+  10 |  7.13 |    16.0 |  95% | Cầu b, diện tích lát gạch bằng diện tích khu vườn, chư tổng diện tích 4 bồn hoa.  Vậy trước hết, ta cần tìm ích.
+  11 |  6.65 |    18.8 |  88% | Bản kính buồn hoa là x trên 3, chiều dài khu vườn là x cộng 5.  Theo đề, x trên 3 bằng 1 phần 5 của x cộng 5.
+  12 |  8.65 |    18.5 |  77% | ⚠ Hiên chéo, ta được 5x bằng 3x cộng 15, suy ra 2x bằng 15 nên x bằng 7,5.  Giá trị này thỏa mãn điều kiện x lớn hơn không.
+       THIẾU: mườilăm / mườilăm / phẩy
+  13 |  9.70 |    18.6 |  72% | ⚠ Ký đó chiều rộng là 7,5m, chiều dài là 12,5m,  diện tích khu vườn là 7,5m nên 12,5m bằng 93,75m2.
+       THIẾU: phẩy / phẩy / phẩy / phẩy / phẩy / ươilămmétvuông
+  14 |  6.50 |    18.6 |  75% | ⚠ Tổng diện tích bốn bồn hoa là pi nhân 7,5, bình phương chia chín. Kết quả là 6,25 pm2.
+       THIẾU: phẩy / mươilămpimétvuông
+  15 |  6.88 |    19.0 |  64% | ⚠ Vậy diện tích phần lát gạch là 93,75, trừ 6,25 pi, xấp chỉ 74,1 m2.
+       THIẾU: phẩy / mươilăm / phẩy / mươilăm / mươitưphẩy / étvuông
+Trung vị 18.5 ký tự/s. ⚠ Nghe lại / tạo lại: 12, 13, 14, 15

@@ -1,0 +1,33 @@
+﻿ câu |  giây | ký tự/s | khớp | nghe được
+   1 | 10.15 |    16.3 | 100% | Đề bài như sau  Cho đường tròn tâm O bán kính giờ và điểm A nằm ngoài đường tròn  Từ A kẻ 2 tiếp tuyến A B A C đến đường tròn O  Với B và C là các tiếp điểm
+   2 |  4.86 |    18.3 |  96% | Gọi hát là giao điểm của OA và BC.  Câu A chứng minh OA vuông góc với BC tại hát.
+   3 |  8.66 |    18.7 | 100% | Câu B, kẻ đường kính BD của đường tròn O, chứng minh tam giác AHB đồng dạng với tam giác BCD và AB bằng BC nhân BD chia cho 2 lần CD.
+   4 |  3.64 |    19.8 | 100% | Câu C cho CD bằng giờ trên 2, tính độ dài đoạn thẳng AD theo giờ.
+   5 |  5.01 |    18.8 | 100% | Câu A để chứng minh OA vuông góc với BC. Ta chứng minh OA là đường trung trực của BC.
+   6 |  2.15 |    19.1 |  96% | Ta có OB bằng OC cùng bằng bàn kính.
+   7 |  2.87 |    19.2 | 100% | AB bằng AC, theo tính chất 2 tiếp tuyến cắt nhau.
+   8 |  7.49 |    19.8 | 100% | Suy ra OA là đường trung trực của BC mà H là giao điểm của OA và BC.  Nên OA vuông góc với BC tại H và H là trung điểm của BC.
+   9 |  2.51 |    19.9 | 100% | Câu B ta kẻ đường kính BD rồi nối C với D.
+  10 |  6.05 |    18.0 |  97% | Tam giác AHB vuông tại H.  Nếu tam giác BCD cũng vuông, thì ta chỉ cần thêm một cặp góc bằng nhau.
+  11 |  4.81 |    17.7 | 100% | Góc BCD là góc nội tiếp chắn nửa đường tròn, nên góc BCD bằng 90 độ.
+  12 |  5.52 |    19.0 | 100% | AB là tiếp tuyến nên AB vuông góc với BD, do đó góc ABH cộng góc CBD bằng 90 độ.
+  13 |  8.66 |    18.4 | 100% | tạm giác BCD vuông tại C, nên góc BD C cộng góc CBD cũng bằng 90 độ,  suy ra góc ABH bằng góc BDC vì cùng phụ với góc CBD.
+  14 |  7.64 |    17.9 |  99% | Sét tam giác AHB và tam giác BCD, có góc AHB bằng góc BCD cùng bằng 90 độ, và góc ABH bằng góc BDC.
+  15 |  4.96 |    16.5 |  94% | suy ra tam rác AHB đồng dạng với tam rác BCD, theo trường hợp, góc, góc.
+  16 |  4.90 |    19.2 | 100% | do đó ab trên bd bằng hb trên cd, nên ab bằng hb nhân bd chia cho cd.
+  17 |  6.15 |    19.3 | 100% | mà h là trung điểm của bc, nên hb bằng bc chia 2.  Vậy ab bằng bc nhân bd chia cho 2 lần cd.
+  18 |  4.79 |    17.3 |  98% | Cầu C, với CD bằng giờ trên 2 ta vẽ lại hình cho đúng số đo và nối A với D.
+  19 |  2.01 |    15.9 | 100% | Thử làm trước khi xem sơ đồ nhé!
+  20 |  5.65 |    15.0 |  95% | Muốn tính AD, ta sẽ tam giác ABD vuông tại B, khi đó cần biết AB và BD.
+  21 |  5.94 |    15.5 | 100% | BD là đường kính, bằng 2 giờ.  Còn AB tính theo công thức ở câu B, nên cần thêm BC.
+  22 |  4.38 |    17.4 |  98% | BC có được từ tám giác BCD vuông tại C với CD bằng giờ trên 2.
+  23 |  7.01 |    19.0 |  89% | Bây giờ ta chỉnh bày từ dưới lên tam rác bcd vuông tại c, nên bc bình phương bằng bd bình phương, chỉu cd bình phương.
+  24 |  7.76 |    17.7 |  84% | ⚠ Tức là 4 giờ bình tương, trừ giờ bình tương trên 4, được 15 giờ bình tương trên 4, suy ra bc bằng giờ căn 15 trên 2.
+       THIẾU: mườilăm / mườilăm
+  25 |  5.85 |    19.1 |  93% | ⚠ Theo câu b AB bằng bc nhân bD, chia cho 2 lần cD, thay số vào ta được AB bằng giờ căn 15.
+       THIẾU: mườilăm
+  26 |  6.39 |    18.8 |  98% | Tam rác ABD vuông tại B vì AB là tiếp tuyến, nên AD bình phương bằng AB bình phương cộng BD bình phương.
+  27 |  4.96 |    17.3 |  76% | ⚠ Tức là 15 giờ bình thường cộng 4 giờ bình thường bằng 19 giờ bình thường.
+       THIẾU: mườilăm / mười
+  28 |  1.94 |    16.0 |  82% | Vậy AD bảng giờ căn mười chín?
+Trung vị 18.4 ký tự/s. ⚠ Nghe lại / tạo lại: 24, 25, 27
