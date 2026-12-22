@@ -36,6 +36,8 @@ config.frame_size = (1080, 1920) if _b1._cao_px >= 1080 else (270, 480)
 config.frame_width, config.frame_height = RONG_TT, CAO_TT
 _b1._MOC = None
 MathTex.set_default(tex_template=tex_template)
+sys.path.insert(0, str(_b16 / "L9-B16-013"))
+from intro_de_hcm import intro_de
 
 VANG, NGOC = QUANG_MAU["vang"], QUANG_MAU["ngoc"]
 _, _, YG0, YG1 = vung_giai()
@@ -98,20 +100,19 @@ def dong_c2():
 
 
 def de_cuoi():
-    """Đề như cuối Cảnh 1 (đã tô dữ kiện) + dòng "thử tự làm"."""
+    """Đề như cuối Cảnh 1 (đã tô dữ kiện). Thầy 2026-12-22: bỏ dòng "thử tự làm" (câu 04 cũ), kẻ bảng rồi làm luôn."""
     de = khoi_chu()
     for i, m in [(2, VANG), (4, NGOC), (6, VANG), (8, NGOC), (10, VANG_DE)]:
         de[i].set_color(m)
-    thu = dong(r"\textbf{Thử tự làm trước khi xem lời giải nhé!}", nhan=True)
-    thu.align_to([X0, 0, 0], LEFT).align_to([0, de.get_bottom()[1] - 0.6, 0], UP)
-    return de, thu
+    return de
 
 
-# ================================================================ CẢNH 1 — Đề (01–04)
+# ================================================================ CẢNH 1 — Intro + đề (00–03)
 class Canh1(Scene):
     def construct(self):
         s = self
         dung_khung_tiktok(s, lop=9)
+        intro_de(s, 5, "câu năm")
         de = khoi_chu()
 
         def gach(i, mau=VANG):
@@ -130,12 +131,6 @@ class Canh1(Scene):
         doc_t(s, 3,
               (None, lambda: [de[10].animate.set_color(VANG_DE)], 0.6),
               (None, lambda: [Indicate(de[10], color=VANG_DE, scale_factor=1.04)], 0.8))
-        thu = dong(r"\textbf{Thử tự làm trước khi xem lời giải nhé!}", nhan=True)
-        thu.align_to([X0, 0, 0], LEFT).align_to([0, de.get_bottom()[1] - 0.6, 0], UP)
-        # 04 "Thử tự làm trước khi xem lời giải nhé."
-        doc_t(s, 4,
-              (None, lambda: [hien(thu)], 0.8),
-              (None, lambda: [Indicate(thu, color=VANG_DE, scale_factor=1.05)], 0.8))
         nghi_canh(s)
 
 
@@ -146,15 +141,15 @@ class Canh2(Scene):
         khung = dung_khung_tiktok(s, lop=9)
         b = bang()
         trang = Trang(b["_day"] - 0.35, YG0)
-        de, thu = de_cuoi()
-        s.add(de, thu)
+        de = de_cuoi()
+        s.add(de)
 
         def hb(*ks):
             return [hien(b[k]) for k in ks]
 
         # 05 "Ta lập bảng tóm tắt. Có hai thời điểm: theo kế hoạch, và ngày thực hành. Mỗi thời điểm có số nhóm, số học sinh mỗi nhóm, và số học sinh."
         doc_t(s, 5,
-              (None, lambda: [FadeOut(VGroup(de, thu), shift=UP * 0.3), ten_xuong_day(khung)], 0.8),
+              (None, lambda: [FadeOut(de, shift=UP * 0.3), ten_xuong_day(khung)], 0.8),
               ("bảng tóm tắt", lambda: [Create(b["ke"])], 1.0),
               ("theo kế hoạch", lambda: hb("h1"), 0.5),
               ("ngày thực hành", lambda: hb("h2"), 0.5),

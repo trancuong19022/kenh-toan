@@ -36,6 +36,8 @@ config.frame_size = (1080, 1920) if _b1._cao_px >= 1080 else (270, 480)
 config.frame_width, config.frame_height = RONG_TT, CAO_TT
 _b1._MOC = None
 MathTex.set_default(tex_template=tex_template)
+sys.path.insert(0, str(_b16 / "L9-B16-013"))
+from intro_de_hcm import intro_de
 
 VANG, NGOC = QUANG_MAU["vang"], QUANG_MAU["ngoc"]
 _, _, YG0, YG1 = vung_giai()
@@ -109,6 +111,7 @@ class Canh1(Scene):
     def construct(self):
         s = self
         dung_khung_tiktok(s, lop=9)
+        intro_de(s, 4, "câu bốn")
         de, ca, cb = khoi_chu()
         h = hinh()
         hoa = h["hoa"]
@@ -233,8 +236,8 @@ class Canh3(Scene):
               (None, lambda: [hien(dau)], 0.7),
               ("diện tích khu vườn", lambda: toi(s, (h["vien"], "vang")), 0.5),
               ("trừ tổng", lambda: toi(s, *tat_hoa), 0.5),
-              ("cần tìm ích", lambda: toi(s) + trang.them(pp(
-                  r" $S_{\text{gạch}} = S_{\text{vườn}} - S_{\text{hoa}}$; trước hết tìm $x$.")), 0.8))
+              ("cần tìm ích", lambda: toi(s) + trang.them(dong(      # thầy 2026-12-22: câu b không cần khung Phương pháp
+                  r"$S_{\text{gạch}} = S_{\text{vườn}} - S_{\text{hoa}}$")), 0.8))
         # 11 "Bán kính bồn hoa là ích trên ba. Chiều dài khu vườn là ích cộng năm. Theo đề, ích trên ba bằng một phần năm của ích cộng năm."
         doc_t(s, 11,
               (None, lambda: toi(s, (h["mt_r"], "vang")), 0.5),

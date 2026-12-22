@@ -1,5 +1,6 @@
 # L9-B16-013 — lời đọc (viết theo cách đọc). Kịch bản: kich-ban.md (NHÁP, đề KT cuối HK1 TP.HCM 2026–2027, câu 6).
-# Cảnh 1 (đề): 01–04.
+# Cảnh 1 (intro + đề): 00–04.
+00 | Chữa đề kiểm tra cuối kì một, Sở Giáo dục và Đào tạo Thành phố Hồ Chí Minh, năm học hai không hai sáu, hai không hai bảy. Hôm nay ta cùng giải câu sáu, bài hình học. [nghi:0.5]
 01 | Đề bài như sau. Cho đường tròn tâm o, bán kính rờ, và điểm a nằm ngoài đường tròn. Từ a kẻ hai tiếp tuyến a bê, a xê đến đường tròn o. Với bê và xê là các tiếp điểm. [nghi:2.5]
 02 | Gọi hát là giao điểm của o a và bê xê. Câu a, chứng minh o a vuông góc với bê xê tại hát.
 03 | Câu bê. Kẻ đường kính bê đê của đường tròn o. Chứng minh tam giác a hát bê đồng dạng với tam giác bê xê đê. Và a bê bằng bê xê nhân bê đê, chia cho hai lần xê đê.
@@ -19,8 +20,8 @@
 15 | Suy ra tam giác a hát bê đồng dạng với tam giác bê xê đê, theo trường hợp góc góc.
 16 | Do đó a bê trên bê đê bằng hát bê trên xê đê. Nên a bê bằng hát bê nhân bê đê, chia cho xê đê.
 17 | Mà hát là trung điểm của bê xê, nên hát bê bằng bê xê chia hai. Vậy a bê bằng bê xê nhân bê đê, chia cho hai lần xê đê. [nghi:2.5]
-# Cảnh 4 (câu c): 18 vẽ lại hình → 19 thử làm → sơ đồ 20–22 (đọc chậm 0.85) → giải 23–28.
-18 | Câu xê. Với xê đê bằng rờ trên hai, ta vẽ lại hình cho đúng số đo, và nối a với đê.
+# Cảnh 4 (câu c): 18 nối AD → 19 thử làm → sơ đồ 20–22 (đọc chậm 0.85) → giải 23–28.
+18 | Câu xê. Cho xê đê bằng rờ trên hai. Ta nối a với đê, rồi tính độ dài đoạn a đê.
 19 | Thử làm trước khi xem sơ đồ nhé. [nghi:4]
 20 | Muốn tính a đê, ta xét tam giác a bê đê, vuông tại bê. Khi đó cần biết a bê và bê đê.
 21 | Bê đê là đường kính, bằng hai rờ. Còn a bê tính theo công thức ở câu bê, nên cần thêm bê xê.

@@ -1,9 +1,9 @@
 # L9-B03-001 — lời đọc (viết theo cách đọc). Kịch bản: kich-ban.md (NHÁP, đề KT cuối HK1 TP.HCM 2026–2027, câu 5).
-# Cảnh 1 (đề): 01–04.
+# Cảnh 1 (intro + đề): 00–03 (thầy 2026-12-22: bỏ câu 04 "thử tự làm").
+00 | Chữa đề kiểm tra cuối kì một, Sở Giáo dục và Đào tạo Thành phố Hồ Chí Minh, năm học hai không hai sáu, hai không hai bảy. Hôm nay ta cùng giải câu năm, bài toán chia nhóm. [nghi:0.5]
 01 | Đề bài như sau. Theo kế hoạch, các học sinh lớp chín a được chia đều thành các nhóm, mỗi nhóm sáu học sinh, để thực hành dự án.
 02 | Đến ngày thực hành, do lớp vắng hai học sinh, nên giáo viên phải chia lại các nhóm, mỗi nhóm năm học sinh. Khi đó số nhóm tăng thêm một, so với kế hoạch ban đầu.
-03 | Hỏi lớp chín a có bao nhiêu học sinh? [nghi:1.5]
-04 | Thử tự làm trước khi xem lời giải nhé. [nghi:3]
+03 | Hỏi lớp chín a có bao nhiêu học sinh? [nghi:2]
 # Cảnh 2 (tóm tắt + lập hệ): 05–10.
 05 | Ta lập bảng tóm tắt. Có hai thời điểm: theo kế hoạch, và ngày thực hành. Mỗi thời điểm có số nhóm, số học sinh mỗi nhóm, và số học sinh.
 06 | Gọi ích là số nhóm theo kế hoạch, i là số nhóm ngày thực hành. Điều kiện: ích và i là các số nguyên dương.

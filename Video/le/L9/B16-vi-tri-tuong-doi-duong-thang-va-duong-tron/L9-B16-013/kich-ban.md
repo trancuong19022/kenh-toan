@@ -1,5 +1,5 @@
 # L9-B16-013 — Hai tiếp tuyến AB, AC; △AHB ∽ △BCD; AD = R√19
-Trạng thái: NHÁP (Claude tự dựng theo ảnh đề thầy gửi 2026-12-22: KT cuối HK1 TP.HCM 2026–2027, câu 6; chỉ bản TikTok).
+Trạng thái: ĐÃ XUẤT xuat\L9-B16-013.mp4 (1080×1920, 60 fps, 196 s) 2026-12-22 theo lời thầy "xuất file hoàn chỉnh câu 6 trước".
 Ảnh đề: de-goc.webp.
 
 ## Đề
@@ -21,8 +21,8 @@ c) BC² = 4R² − R²/4 = 15R²/4 ⇒ BC = R√15/2; AB = (R√15/2 · 2R)/(2 �
    Ghi chú: trên đề có chữ viết tay "19R²" — đó là AD², đáp số AD = R√19.
 
 ## Cảnh
-- Canh1 (01–04): đề + vẽ hình (OA = 2,4R cho dễ nhìn).
+- Canh1 (00–04): intro "Chữa đề cuối kì 1 — Sở GD&ĐT TP.HCM" (intro_de_hcm.py, dùng chung câu 4, 5) + đề + vẽ hình (OA = 2,4R).
 - Canh2 (05–08): câu a — trung trực.
 - Canh3 (09–17): câu b — kẻ BD, CD; ∠BCD = 90°; cùng phụ ∠CBD; △AHB ∽ △BCD; AB = BC·BD/(2CD).
-- Canh4 (18–28): câu c — vẽ lại hình đúng số đo (OA = 4R, hình nhỏ lại, bỏ H) → thử làm → sơ đồ 3 tầng (đọc chậm)
+- Canh4 (18–28): câu c — thầy 2026-12-22: GIỮ hình cũ (không vẽ lại OA = 4R), chỉ nối AD → thử làm → sơ đồ 3 tầng (đọc chậm)
   → giải.

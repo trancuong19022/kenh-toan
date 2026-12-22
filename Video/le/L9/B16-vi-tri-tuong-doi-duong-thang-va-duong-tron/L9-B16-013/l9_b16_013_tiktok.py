@@ -5,13 +5,14 @@ Mục lục (câu đọc → am-thanh\loi-doc.txt; kịch bản: kich-ban.md —
   Canh1  đề + vẽ hình (OA = 2,4R)                                                     01–04
   Canh2  câu a (OA trung trực BC)                                                     05–08
   Canh3  câu b (∠BCD = 90°, cùng phụ ∠CBD → △AHB ∽ △BCD g.g → AB = BC·BD/(2CD))       09–17
-  Canh4  câu c (vẽ lại OA = 4R → thử làm → sơ đồ → AD = R√19)                        18–28
+  Canh4  câu c (giữ hình, nối AD → thử làm → sơ đồ → AD = R√19)                      18–28
 Lệnh (trong thư mục này, R = ..\..\..\..\..\render.ps1):  R l9_b16_013_tiktok.py -ql -canh 1
 """
 import sys
 from pathlib import Path
 
 _d = Path(__file__).absolute().parent
+sys.path.insert(0, str(_d))
 sys.path.insert(0, str(_d.parent / "L9-B16-001"))
 sys.path.insert(0, str(_d.parent / "L9-B16-007"))
 _p = _d
@@ -44,7 +45,7 @@ _, _, YG0, YG1 = vung_giai()
 # ================================================================ HÌNH (O trái, A phải, OA nằm ngang; B trên, C dưới)
 R_ = 1.4
 K_AB = 2.4                    # OA/R câu a, b (dễ nhìn)
-R_C, K_C = 0.95, 4.0          # câu c: CD = R/2 ⇒ OH = R/4 ⇒ OA = 4R — vẽ đúng số đo, hình nhỏ lại cho vừa bề ngang
+# (câu c đúng số đo là OA = 4R — thầy 2026-12-22 bảo giữ hình cũ OA = 2,4R, không vẽ lại)
 TEN = "OABCHD"
 
 
@@ -59,7 +60,6 @@ def diem(pO, k=K_AB, r=R_):
 O_X = X0 + 0.35 + R_
 P_O = np.array([O_X, Y0 + 0.45 + R_, 0.0])            # Cảnh 1: hình sát đáy vùng nội dung
 P_O2 = np.array([O_X, YG1 - 0.45 - R_, 0.0])           # Cảnh 2–4: hình sát trên
-P_OC = np.array([X0 + 0.32 + R_C, P_O2[1], 0.0])       # câu c: cùng tâm cao, dịch trái cho A vừa
 Y_DAU = P_O2[1] - R_ - 0.68                   # nhãn C, D dưới đường tròn không sát đề mục
 
 
@@ -98,9 +98,9 @@ def hinh(pO=P_O, giai="de", k=K_AB, r=R_):
     elif giai == "b":
         net_ = ["(O)", "AB", "AC", "OA", "BD", "BC", "CD", "vuong_B", "vuong_H", "vuong_BCD", "vach_H"]
         ds = "OABCHD"
-    else:                                       # "c": OA = 4R, bỏ H (sát O) và AC (gần trùng AD), thêm AD
-        net_ = ["(O)", "AB", "OA", "BD", "BC", "CD", "AD", "vuong_B", "vuong_BCD"]
-        ds = "OABCD"
+    else:                                       # "c": hình câu b + AD (thầy: giữ hình cũ, không vẽ lại đúng số đo)
+        net_ = ["(O)", "AB", "AC", "OA", "BD", "BC", "CD", "AD", "vuong_B", "vuong_H", "vuong_BCD", "vach_H"]
+        ds = "OABCHD"
     h["_net_nhan"] = [h[x] for x in net_]
     h["_diem_nhan"] = [h[t] for t in ds]
     h["_bao_cao_nhan"] = dat_nhan_toi_uu(h["_diem_nhan"], h["_net_nhan"], khe=0.1)
@@ -139,11 +139,15 @@ def dong_a():
 KQ_B = r"Vậy $AB = \dfrac{BC\cdot BD}{2CD}$."
 
 
-# ================================================================ CẢNH 1 — Đề + vẽ hình (01–04)
+from intro_de_hcm import intro_de             # intro chung đề HCM (thầy 2026-12-22), cùng thư mục
+
+
+# ================================================================ CẢNH 1 — Intro + đề + vẽ hình (00–04)
 class Canh1(Scene):
     def construct(self):
         s = self
         dung_khung_tiktok(s, lop=9)
+        intro_de(s, 6, "câu sáu")
         de, ca, cb, cc = khoi_chu()
         h = hinh()
         O, A, B, C, H, D = (h[t] for t in TEN)
@@ -336,17 +340,13 @@ class Canh3(Scene):
 
 # ================================================================ CẢNH 4 — Câu c (18–28)
 VIS_B = [k for k in VIS_A if k not in ("OC", "vuong_C")] + CAU_B + ["vuong_BCD"]
-GIU_C = [k for k in VIS_B if k not in ("H", "vuong_H", "vach_H", "AC")]
-
-
 class Canh4(Scene):
     def construct(self):
         s = self
         khung = dung_khung_tiktok(s, lop=9)
         khung[2].become(ten_xuong_day(khung).target_mobject)
-        h1 = hinh(P_O2, "b")
-        s.add(*[h1[k] for k in VIS_B])
-        h = hinh(P_OC, "c", K_C, R_C)
+        h = hinh(P_O2, "c")                     # thầy 2026-12-22: câu c GIỮ hình cũ (không vẽ lại OA = 4R), chỉ nối AD
+        s.add(*[h[k] for k in VIS_B])
         O, A, B, C, D = (h[t] for t in "OABCD")
         AB, BC, BD, CD, AD = (h[k] for k in ["AB", "BC", "BD", "CD", "AD"])
         dau_b = dau_cau(Y_DAU, *DAU_B)
@@ -361,23 +361,14 @@ class Canh4(Scene):
         vB, vC = (h["vuong_B"], "vang"), (h["vuong_BCD"], "ngoc")
 
         def mo_cau_c():
-            return [FadeOut(VGroup(dau_b, kqb), shift=UP * 0.2), Transform(gach, gach_c),
-                    *[FadeOut(h1[k]) for k in ["H", "vuong_H", "vach_H", "AC"]]]
+            return [FadeOut(VGroup(dau_b, kqb), shift=UP * 0.2), Transform(gach, gach_c)]
 
-        def truot():
-            return [Transform(h1[k], h[k]) for k in GIU_C]
-
-        def ve_ad():
-            s.remove(*[h1[k] for k in GIU_C])
-            s.add(*[h[k] for k in GIU_C])
-            return toi(s, AD, ve=[AD])
-
-        # 18 "Câu xê. Với xê đê bằng rờ trên hai, ta vẽ lại hình cho đúng số đo, và nối a với đê."
+        # 18 "Câu xê. Cho xê đê bằng rờ trên hai. Ta nối a với đê, rồi tính độ dài đoạn a đê."
         doc_t(s, 18,
               (None, mo_cau_c, 0.8),
               (None, lambda: [hien(dau)], 0.7),
-              ("vẽ lại hình", truot, 1.4),
-              ("nối a với đê", ve_ad, 0.6),
+              ("cho xê đê", lambda: toi(s, (CD, "vang")), 0.5),
+              ("nối a với đê", lambda: toi(s, AD, ve=[AD]), 0.6),
               (None, lambda: toi(s), 0.3))
         thu = dong(r"\textbf{Thử làm trước khi xem sơ đồ nhé!}", nhan=True)
         thu.align_to([X0, 0, 0], LEFT).align_to([0, gach_c.get_y() - 0.25, 0], UP)

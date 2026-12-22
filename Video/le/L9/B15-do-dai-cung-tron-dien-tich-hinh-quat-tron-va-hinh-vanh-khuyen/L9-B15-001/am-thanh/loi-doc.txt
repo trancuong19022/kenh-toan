@@ -1,5 +1,6 @@
 # L9-B15-001 — lời đọc (viết theo cách đọc). Kịch bản: kich-ban.md (NHÁP, đề KT cuối HK1 TP.HCM 2026–2027, câu 4).
-# Cảnh 1 (đề): 01–04.
+# Cảnh 1 (intro + đề): 00–04.
+00 | Chữa đề kiểm tra cuối kì một, Sở Giáo dục và Đào tạo Thành phố Hồ Chí Minh, năm học hai không hai sáu, hai không hai bảy. Hôm nay ta cùng giải câu bốn, bài toán bồn hoa hình quạt. [nghi:0.5]
 01 | Đề bài như sau. Một khu vườn hình chữ nhật có chiều rộng ích mét, với ích lớn hơn không. Chiều dài hơn chiều rộng năm mét.
 02 | Ở bốn góc của khu vườn, người ta làm các bồn hoa hình quạt tròn. Tâm là đỉnh của khu vườn, bán kính ích trên ba mét, ứng với góc chín mươi độ. Phần còn lại được lát gạch. [nghi:2]
 03 | Câu a. Viết biểu thức thu gọn theo ích, biểu thị tổng diện tích của bốn bồn hoa.
