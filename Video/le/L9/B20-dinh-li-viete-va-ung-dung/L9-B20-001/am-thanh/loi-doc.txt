@@ -1,0 +1,33 @@
+# L9-B20-001 — lời đọc (viết theo cách đọc). Kịch bản: kich-ban.md (NHÁP 2026-12-23).
+# Cảnh 1 (định lí): 01–06
+01 | Hôm nay ta học định lí Vi-ét, và ba ứng dụng hay gặp của nó. [nghi:1]
+02 | Cho phương trình bậc hai: a ích bình phương, cộng bê ích, cộng xê, bằng không, với a khác không.
+03 | Nếu phương trình có hai nghiệm ích một và ích hai, thì tổng hai nghiệm bằng trừ bê phần a, và tích hai nghiệm bằng xê phần a. [nghi:1.5]
+04 | Vì sao? Theo công thức nghiệm, ích một bằng trừ bê cộng căn đen-ta, tất cả phần hai a. Ích hai bằng trừ bê trừ căn đen-ta, tất cả phần hai a.
+05 | Cộng lại, hai căn đen-ta triệt tiêu, còn trừ hai bê phần hai a, tức là trừ bê phần a.
+06 | Nhân lại, ta được bê bình phương trừ đen-ta, phần bốn a bình phương. Mà đen-ta bằng bê bình phương trừ bốn a xê, nên tích bằng xê phần a. [nghi:2]
+# Cảnh 2 (ứng dụng một): 07–13
+07 | Ứng dụng một: tính tổng và tích hai nghiệm, mà không cần giải phương trình.
+08 | Ví dụ một. Cho phương trình ích bình phương, trừ năm ích, cộng ba, bằng không. Không giải phương trình, hãy tính ích một bình phương cộng ích hai bình phương.
+09 | Trước hết, kiểm tra phương trình có nghiệm. Đen-ta bằng trừ năm, tất cả bình phương, trừ bốn nhân một nhân ba, bằng mười ba, lớn hơn không. Nên phương trình có hai nghiệm phân biệt.
+10 | Theo định lí Vi-ét: ích một cộng ích hai bằng năm, ích một nhân ích hai bằng ba.
+11 | Ta biến đổi: ích một bình phương cộng ích hai bình phương, bằng bình phương của tổng, trừ hai lần tích.
+12 | Thay số: năm bình phương, trừ hai nhân ba, bằng hai mươi lăm trừ sáu, bằng mười chín. [nghi:1]
+13 | Chú ý: bỏ qua bước kiểm tra đen-ta là sai. Ví dụ, ích bình phương cộng ích cộng ba bằng không có đen-ta âm, phương trình vô nghiệm, nên không có tổng hay tích nào cả. [nghi:2]
+# Cảnh 3 (ứng dụng hai: nhẩm nghiệm): 14–18
+14 | Ứng dụng hai: nhẩm nghiệm.
+15 | Nếu a cộng bê cộng xê bằng không, thì phương trình có một nghiệm bằng một, nghiệm kia bằng xê phần a.
+16 | Ví dụ hai. Hai ích bình phương, trừ bảy ích, cộng năm, bằng không. Ta có hai trừ bảy cộng năm bằng không. Nên ích một bằng một, ích hai bằng năm phần hai.
+17 | Nếu a trừ bê cộng xê bằng không, thì phương trình có một nghiệm bằng trừ một, nghiệm kia bằng trừ xê phần a.
+18 | Ví dụ ba. Ích bình phương, cộng sáu ích, cộng năm, bằng không. Ta có một trừ sáu cộng năm bằng không. Nên ích một bằng trừ một, ích hai bằng trừ năm. [nghi:2]
+# Cảnh 4 (ứng dụng ba: tìm hai số): 19–24
+19 | Ứng dụng ba: tìm hai số khi biết tổng và tích.
+20 | Nếu hai số có tổng bằng ét và tích bằng pê, thì hai số đó là nghiệm của phương trình: ích bình phương, trừ ét ích, cộng pê, bằng không. Điều kiện: ét bình phương trừ bốn pê, lớn hơn hoặc bằng không.
+21 | Ví dụ bốn. Tìm hai số có tổng bằng bảy và tích bằng mười hai.
+22 | Hai số đó là nghiệm của phương trình: ích bình phương, trừ bảy ích, cộng mười hai, bằng không.
+23 | Đen-ta bằng bốn mươi chín trừ bốn mươi tám, bằng một. Nên ích một bằng bảy cộng một, tất cả phần hai, bằng bốn. Ích hai bằng bảy trừ một, tất cả phần hai, bằng ba.
+24 | Vậy hai số cần tìm là bốn và ba. Thử lại: bốn cộng ba bằng bảy, bốn nhân ba bằng mười hai. [nghi:2]
+# Cảnh 5 (ghi nhớ): 25–27
+25 | Ghi nhớ. Có nghiệm rồi mới dùng Vi-ét: tổng bằng trừ bê phần a, tích bằng xê phần a.
+26 | a cộng bê cộng xê bằng không thì hai nghiệm là một và xê phần a. a trừ bê cộng xê bằng không thì hai nghiệm là trừ một và trừ xê phần a.
+27 | Biết tổng ét và tích pê, ta giải phương trình ích bình phương, trừ ét ích, cộng pê, bằng không. [nghi:2.5]

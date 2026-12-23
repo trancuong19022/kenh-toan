@@ -4,6 +4,16 @@ Việc dở ghi vào 'Đang làm' đủ chi tiết để máy khác làm tiếp;
 Bản cũ (trước khi làm lại từ đầu): VIEC-CAN-LAM-cu-2026-12-10.md — chỉ tra khi thầy bảo.
 
 ## Đang làm
+- 2026-12-23 (máy này): THẦY GIAO 2 BÀI GIẢNG (thầy: "cứ làm đi ko cần hỏi") → kịch bản NHÁP + dựng câm -ql cả bài,
+  CHỈ TikTok dọc (như các bài L9 gần đây), CHỜ THẦY DUYỆT kịch bản + nháp câm; CHƯA có giọng (máy này không có .env):
+  · L9-B18-001 (Video\le\L9\B18-ham-so-y-ax2\, SGK KNTT Bài 18): đồ thị y = ax² — cách vẽ parabol, tìm tung độ, tìm
+    hoành độ. Ví dụ y = ½x²: b) x = −4 → y = 8; c) y = 8 → x = ±4; lưu ý y < 0 vô nghiệm. 6 cảnh, câu 01–29, ~222 s.
+    Hỏi thầy: thêm câu d "tung độ gấp đôi hoành độ" (½x² = 2x ⇒ x = 0; 4) không.
+  · L9-B20-001 (Video\le\L9\B20-dinh-li-viete-va-ung-dung\, KNTT Bài 20): định lí Vi-ét + vì sao + 3 ứng dụng
+    (tổng/tích x² − 5x + 3 = 0 ⇒ x₁² + x₂² = 19, bẫy Δ < 0; nhẩm nghiệm; tìm hai số tổng 7 tích 12). 5 cảnh, 01–27, ~249 s.
+  Mỗi bài: kich-ban.md, am-thanh\loi-doc.txt, l9_b18_001_tiktok.py / l9_b20_001_tiktok.py, nhap-ca-bai.mp4 (câm), anh-ghep.png.
+  CÒN: thầy duyệt → máy có .env: tao_giong_saydi.py → kiem_giong.py → dựng -ql có tiếng → duyệt nhịp → -qh.
+  Sửa thư viện: l9_b16_001_tiktok.dong — bề rộng minipage theo cỡ chữ (trước đây co ≠ 28 tràn mép phải; bài cũ đều co 28, không đổi).
 - 2026-12-22 (máy này): THẦY GIAO câu 4, 5, 6 đề KT cuối HK1 TP.HCM 2026–2027 (ảnh đề → de-goc.webp mỗi thư mục)
   → 3 nháp có tiếng XONG, đã gửi, CHỜ THẦY DUYỆT (chỉ TikTok):
   · Câu 6 → L9-B16-013 (nhap-ca-bai 187 s, 4 cảnh; ∠BCD = 90° góc nội tiếp chắn nửa đường tròn, ∠ABH = ∠BDC cùng phụ

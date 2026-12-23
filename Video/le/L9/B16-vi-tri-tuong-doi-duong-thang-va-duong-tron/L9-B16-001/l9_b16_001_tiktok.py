@@ -409,7 +409,7 @@ def dong(*phan, nhan=False, khung=False, mau=None, co=CO_LG):
     khung=True: khung VANG (kết luận); khung="ngoc": khung ngọc (Phương pháp, như mẫu tgnt).
     mau={i: màu}: tô phần thứ i (vd tên tam giác cùng màu với hình)."""
     t = Tex(r"\raggedright " + phan[0], *phan[1:], font_size=co, arg_separator="",
-            tex_environment="minipage}{" + _EM_LG, color=WHITE)
+            tex_environment="minipage}{" + f"{(X1 - X0) / (co / 28 * 0.2906):.1f}em", color=WHITE)   # 2026-12-23: bề rộng theo cỡ chữ (co ≠ 28 trước đây tràn phải)
     if nhan:
         t[0].set_color_by_gradient(*DAI6)
     for i, m in (mau or {}).items():

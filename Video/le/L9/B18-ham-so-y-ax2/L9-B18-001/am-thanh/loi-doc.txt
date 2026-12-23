@@ -1,0 +1,36 @@
+# L9-B18-001 — lời đọc (viết theo cách đọc). Kịch bản: kich-ban.md (NHÁP 2026-12-23).
+# Cảnh 1 (lý thuyết): 01–05
+01 | Hôm nay ta học cách vẽ đồ thị hàm số i bằng a ích bình phương, với a khác không. Và hai câu hay gặp: tìm tung độ, tìm hoành độ. [nghi:1]
+02 | Đồ thị của hàm số i bằng a ích bình phương là một đường cong, gọi là đường pa-ra-bôn, có đỉnh là gốc tọa độ o.
+03 | Pa-ra-bôn nhận trục tung làm trục đối xứng.
+04 | Nếu a lớn hơn không, pa-ra-bôn nằm phía trên trục hoành, và o là điểm thấp nhất.
+05 | Nếu a bé hơn không, pa-ra-bôn nằm phía dưới trục hoành, và o là điểm cao nhất. [nghi:2]
+# Cảnh 2 (đề ví dụ): 06–07
+06 | Ví dụ. Cho hàm số i bằng một phần hai ích bình phương, có đồ thị là pa-ra-bôn pê.
+07 | Câu a, vẽ pa-ra-bôn pê. Câu b, tìm tung độ của điểm thuộc pê có hoành độ bằng trừ bốn. Câu c, tìm hoành độ của các điểm thuộc pê có tung độ bằng tám. [nghi:2]
+# Cảnh 3 (câu a: vẽ): 08–15
+08 | Câu a. Vẽ pa-ra-bôn gồm ba bước: lập bảng giá trị, biểu diễn các điểm, rồi nối thành đường cong.
+09 | Bước một, lập bảng giá trị. Ta chọn năm giá trị của ích: trừ hai, trừ một, không, một, hai.
+10 | Thay từng giá trị vào công thức. Ích bằng trừ hai thì i bằng một phần hai nhân bốn, bằng hai. Ích bằng trừ một thì i bằng một phần hai.
+11 | Ích bằng không thì i bằng không. Ích bằng một và ích bằng hai cho i bằng một phần hai và hai, giống hai giá trị đối của chúng.
+12 | Bước hai, biểu diễn các điểm. Từ hoành độ trên trục ích và tung độ trên trục i, ta gióng hai đường, gặp nhau tại điểm cần tìm.
+13 | Được năm điểm: trừ hai, hai. Trừ một, một phần hai. Điểm o. Một, một phần hai. Và hai, hai.
+14 | Bước ba, nối các điểm. Không nối bằng các đoạn thẳng gấp khúc. [nghi:0.5]
+15 | Ta nối bằng một đường cong trơn, đi qua đỉnh o, đối xứng qua trục tung. Vì a bằng một phần hai, lớn hơn không, nên pa-ra-bôn quay lên trên. [nghi:2.5]
+# Cảnh 4 (câu b: tìm tung độ): 16–20
+16 | Câu b. Biết hoành độ, tìm tung độ: ta thay hoành độ vào công thức hàm số.
+17 | Thay ích bằng trừ bốn, ta có i bằng một phần hai nhân trừ bốn, tất cả bình phương.
+18 | Trừ bốn, tất cả bình phương, bằng mười sáu. Nên i bằng tám.
+19 | Vậy tung độ cần tìm bằng tám. Đó là điểm trừ bốn, tám, trên pa-ra-bôn. [nghi:1]
+20 | Chú ý: thay số âm thì phải đặt trong ngoặc. Trừ bốn, tất cả bình phương, bằng mười sáu, không phải trừ mười sáu. [nghi:2]
+# Cảnh 5 (câu c: tìm hoành độ): 21–27
+21 | Câu c. Biết tung độ, tìm hoành độ: ta thay tung độ vào, rồi giải phương trình tìm ích.
+22 | Thay i bằng tám, ta có tám bằng một phần hai ích bình phương.
+23 | Suy ra ích bình phương bằng mười sáu.
+24 | Nên ích bằng bốn, hoặc ích bằng trừ bốn.
+25 | Vậy có hai điểm: bốn, tám, và trừ bốn, tám. Hai điểm này đối xứng nhau qua trục tung. [nghi:1]
+26 | Lưu ý. Với a lớn hơn không, tung độ dương cho hai hoành độ đối nhau. Tung độ bằng không thì ích bằng không, đó là điểm o.
+27 | Còn tung độ âm, ví dụ trừ hai, thì ích bình phương bằng trừ bốn, vô nghiệm. Không có điểm nào thuộc pa-ra-bôn. [nghi:2.5]
+# Cảnh 6 (ghi nhớ): 28–29
+28 | Ghi nhớ. Vẽ pa-ra-bôn: lập bảng năm giá trị đối xứng, biểu diễn các điểm, nối bằng đường cong trơn.
+29 | Biết hoành độ, thay ích vào để tính i. Biết tung độ, thay i vào rồi giải tìm ích, thường được hai giá trị đối nhau. [nghi:2.5]
