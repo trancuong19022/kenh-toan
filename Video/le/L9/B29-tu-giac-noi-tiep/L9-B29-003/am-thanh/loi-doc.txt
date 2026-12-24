@@ -1,0 +1,31 @@
+# L9-B29-003 — lời đọc (viết theo cách đọc). Ôn thi vào 10, file "TS10 tổng hợp ôn tập", đề 3 bài 6 (bài hình).
+# Cảnh 1 (intro + đề): 00–04.
+00 | Ôn thi vào lớp mười. Hôm nay ta cùng giải bài hình học, đề ba, bài sáu. [nghi:0.5]
+01 | Đề bài như sau. Cho tam giác a bê xê nhọn, a bê nhỏ hơn a xê, nội tiếp đường tròn tâm o, bán kính rờ. Hai đường cao bê e và a ép cắt nhau tại hát. [nghi:2.5]
+02 | Vẽ đường kính a đê của đường tròn o. Qua hát vẽ đường thẳng đê, vuông góc với a đê tại ca. Đường thẳng này cắt a bê, a xê và đường thẳng bê xê lần lượt tại mờ, nờ và ét.
+03 | Câu a, chứng minh bốn điểm a, e, hát, ca cùng thuộc một đường tròn, và xác định tâm i. Câu bê, chứng minh tam giác a ca mờ đồng dạng với tam giác a bê đê, và ét mờ nhân ét nờ bằng ét bê nhân ét xê.
+04 | Câu xê. Chứng minh ét i vuông góc với o i. [nghi:2.5]
+# Cảnh 2 (câu a): 05–07.
+05 | Câu a. Bê e vuông góc với a xê, nên góc a e hát bằng chín mươi độ. Tam giác a e hát vuông tại e, nên e thuộc đường tròn đường kính a hát.
+06 | Đường thẳng đê vuông góc với a đê tại ca, nên góc a ca hát bằng chín mươi độ. Do đó ca cũng thuộc đường tròn đường kính a hát.
+07 | Vậy bốn điểm a, e, hát, ca cùng thuộc đường tròn đường kính a hát. Tâm i là trung điểm của a hát. [nghi:2.5]
+# Cảnh 3 (câu b): 08–14.
+08 | Câu bê. Ý thứ nhất. Xét tam giác a ca mờ và tam giác a bê đê. Góc a ca mờ bằng chín mươi độ, vì đường thẳng đê vuông góc với a đê.
+09 | Góc a bê đê là góc nội tiếp chắn nửa đường tròn, nên cũng bằng chín mươi độ. Và góc bê a đê là góc chung.
+10 | Suy ra tam giác a ca mờ đồng dạng với tam giác a bê đê, theo trường hợp góc góc.
+11 | Ý thứ hai. Từ hai tam giác đồng dạng, góc a mờ ca bằng góc a đê bê. Mà góc a đê bê bằng góc a xê bê, vì cùng chắn cung a bê. Nên góc a mờ ca bằng góc a xê bê.
+12 | Góc ét mờ bê bằng góc a mờ ca, vì đối đỉnh. Do đó góc ét mờ bê bằng góc ét xê nờ.
+13 | Xét tam giác ét mờ bê và tam giác ét xê nờ. Có góc ét chung, và góc ét mờ bê bằng góc ét xê nờ. Suy ra hai tam giác đồng dạng, theo trường hợp góc góc.
+14 | Do đó ét mờ trên ét xê bằng ét bê trên ét nờ. Vậy ét mờ nhân ét nờ bằng ét bê nhân ét xê. [nghi:2.5]
+# Cảnh 4 (câu c): 15 → thử làm 16 → sơ đồ 17–19 → giải 20–25.
+15 | Câu xê. Gọi pê là trung điểm của bê xê. Ta nối bê đê, xê đê, và nối i với ét.
+16 | Thử làm trước khi xem sơ đồ nhé. [nghi:4]
+17 | O và i là trung điểm của a đê và a hát, nên o i song song với hát đê. Vậy ta cần chứng minh hát đê vuông góc với ét i.
+18 | Nếu pê nằm trên hát đê, ta chỉ cần chứng minh hát là trực tâm của tam giác ét i pê.
+19 | Muốn vậy, cần ét hát vuông góc với i pê, và i hát vuông góc với ét pê. [nghi:2]
+20 | Bây giờ ta trình bày. Bê hát và xê đê cùng vuông góc với a xê, nên song song. Xê hát và bê đê cùng vuông góc với a bê, nên song song. Vậy bê hát xê đê là hình bình hành.
+21 | Do đó pê, trung điểm của bê xê, cũng là trung điểm của hát đê. Ba điểm hát, pê, đê thẳng hàng.
+22 | I pê là đường trung bình của tam giác a hát đê, nên i pê song song với a đê. Mà đường thẳng đê vuông góc với a đê, nên ét hát vuông góc với i pê.
+23 | Lại có a hát vuông góc với bê xê, tức là i hát vuông góc với ét pê.
+24 | Tam giác ét i pê có hai đường cao ét hát và i hát cắt nhau tại hát. Nên hát là trực tâm, suy ra pê hát vuông góc với ét i.
+25 | O i là đường trung bình của tam giác a hát đê, nên o i song song với hát đê, tức là song song với pê hát. Vậy ét i vuông góc với o i. [nghi:2.5]

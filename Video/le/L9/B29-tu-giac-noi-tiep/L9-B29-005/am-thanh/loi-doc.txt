@@ -1,0 +1,31 @@
+# L9-B29-005 — lời đọc (viết theo cách đọc). Ôn thi vào 10, file "TS10 tổng hợp ôn tập", đề 4 bài 5 (bài hình).
+# Cảnh 1 (intro + đề): 00–04.
+00 | Ôn thi vào lớp mười. Hôm nay ta cùng giải bài hình học, đề bốn, bài năm. [nghi:0.5]
+01 | Đề bài như sau. Cho đường tròn tâm o, bán kính rờ, và đường thẳng đê không cắt đường tròn. Dựng o hát vuông góc với đê tại hát. [nghi:2.5]
+02 | Trên đê lấy điểm ca khác hát. Qua ca vẽ hai tiếp tuyến ca a và ca bê, với a và bê là các tiếp điểm, sao cho a và hát nằm về hai phía của đường thẳng o ca.
+03 | Câu a, chứng minh tứ giác ca a o hát nội tiếp đường tròn. Câu bê, đường thẳng a bê cắt o hát tại i. Chứng minh i a nhân i bê bằng i hát nhân i o.
+04 | Câu xê. Khi o ca bằng hai rờ, o hát bằng rờ căn ba, tính diện tích tam giác ca a bê theo rờ. [nghi:2.5]
+# Cảnh 2 (câu a): 05–08.
+05 | Câu a. Ta chứng minh tổng hai góc đối a và hát của tứ giác ca a o hát bằng một trăm tám mươi độ.
+06 | Ca a là tiếp tuyến, nên ca a vuông góc với o a. Suy ra góc o a ca bằng chín mươi độ.
+07 | O hát vuông góc với đê, nên góc o hát ca cũng bằng chín mươi độ.
+08 | Suy ra góc o a ca cộng góc o hát ca bằng một trăm tám mươi độ. Vậy tứ giác ca a o hát nội tiếp, trong đường tròn đường kính o ca. [nghi:2.5]
+# Cảnh 3 (câu b): 09–15.
+09 | Câu bê. I a nhân i bê bằng i hát nhân i o, tức là i a trên i o bằng i hát trên i bê. Ta xét tam giác i a hát và tam giác i o bê.
+10 | Trước hết, góc o bê ca cũng bằng chín mươi độ. Nên bê cũng nằm trên đường tròn đường kính o ca. Vậy năm điểm ca, a, o, hát, bê cùng thuộc một đường tròn.
+11 | Trong đường tròn này, góc bê a hát và góc bê o hát là hai góc nội tiếp cùng chắn cung bê hát. Nên hai góc này bằng nhau.
+12 | Xét tam giác i a hát và tam giác i o bê. Có góc a i hát bằng góc o i bê, vì hai góc đối đỉnh.
+13 | Và góc i a hát bằng góc i o bê, theo chứng minh trên.
+14 | Suy ra tam giác i a hát đồng dạng với tam giác i o bê, theo trường hợp góc góc.
+15 | Do đó i a trên i o bằng i hát trên i bê. Vậy i a nhân i bê bằng i hát nhân i o. [nghi:2.5]
+# Cảnh 4 (câu c): 16 → thử làm 17 → sơ đồ 18–20 → giải 21–25.
+16 | Câu xê. Cho o ca bằng hai rờ. Gọi giê là giao điểm của a bê và o ca. Ta tính diện tích tam giác ca a bê.
+17 | Thử làm trước khi xem sơ đồ nhé. [nghi:4]
+18 | Theo tính chất hai tiếp tuyến cắt nhau, o ca là đường trung trực của a bê, nên o ca vuông góc với a bê tại giê. Diện tích tam giác bằng một nửa a bê nhân ca giê.
+19 | A bê bằng hai lần a giê. Còn a giê và ca giê tính trong tam giác a giê ca vuông tại giê, khi biết ca a và góc a ca o.
+20 | Ca a và góc a ca o có được từ tam giác o a ca vuông tại a, với o ca bằng hai rờ và o a bằng rờ. [nghi:2]
+21 | Bây giờ ta trình bày từ dưới lên. Tam giác o a ca vuông tại a, nên ca a bình phương bằng o ca bình phương trừ o a bình phương, bằng ba rờ bình phương. Suy ra ca a bằng rờ căn ba.
+22 | Sin góc a ca o bằng o a trên o ca, bằng một phần hai. Nên góc a ca o bằng ba mươi độ.
+23 | Tam giác a giê ca vuông tại giê. A giê bằng ca a nhân sin ba mươi độ, bằng rờ căn ba trên hai. Ca giê bằng ca a nhân cô sin ba mươi độ, bằng ba rờ trên hai.
+24 | Suy ra a bê bằng hai lần a giê, bằng rờ căn ba.
+25 | Vậy diện tích tam giác ca a bê bằng một nửa a bê nhân ca giê, bằng ba căn ba rờ bình phương trên bốn. [nghi:2.5]

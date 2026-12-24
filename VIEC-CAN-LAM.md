@@ -4,6 +4,20 @@ Việc dở ghi vào 'Đang làm' đủ chi tiết để máy khác làm tiếp;
 Bản cũ (trước khi làm lại từ đầu): VIEC-CAN-LAM-cu-2026-12-10.md — chỉ tra khi thầy bảo.
 
 ## Đang làm
+- 2026-12-24 (máy này): THẦY GIAO "bài hình các đề" trong file TS10 TỔNG HỢP ÔN TẬP.docx (4 đề ôn thi vào 10), "chưa cần
+  tiếng, cứ làm đi ko cần hỏi, xuất chất lượng cao luôn" → 6 video CÂM, TikTok dọc, ĐÃ XUẤT -qh (1080×1920, 60 fps) vào
+  xuat\L9-B29-00k.mp4 (không lên git); nhap-ca-bai.mp4 (-ql) + anh-ghep.png lên git để thầy xem máy khác. CHỜ THẦY XEM.
+  Thư mục Video\le\L9\B29-tu-giac-noi-tiep\ (SGK KNTT Bài 29), dùng chung ts10_chung.py (intro "Ôn thi vào lớp 10 —
+  Đề n · Bài k" câu 00, cỡ chữ lời giải 34, hàm chân/giao/quạt). Mỗi bài: kich-ban.md (đề + hướng giải), loi-doc.txt
+  (đủ câu để tạo giọng sau), code l9_b29_00k_tiktok.py; cấu trúc đề → a → b → c (thử làm → sơ đồ → giải).
+  · 001 = Đề 1 Bài 7 (trực tâm, MN ⊥ KI: N trực tâm △KMI; c BC = R√3, S quạt = πR²/3) ~263 s
+  · 002 = Đề 2 Bài 7 (OA = 2R; b △AHE ∽ △ADO c.g.c; c F trực tâm △BDI ⇒ IF ∥ AB, IF = 2R√3/5; 5 cảnh) ~329 s
+  · 003 = Đề 3 Bài 6 (d ⊥ AD; b △SMB ∽ △SCN; c H trực tâm △SIP, OI ∥ HD ⇒ SI ⊥ OI) ~236 s
+  · 004 = Đề 4 Bài 2 (AMHN; AM·AB = AH²; S quạt = 3π cm²) ~195 s
+  · 005 = Đề 4 Bài 5 (KAOH; 5 điểm trên đường tròn đk OK ⇒ IA·IB = IH·IO; S△KAB = 3√3R²/4, OH = R√3 không cần) ~225 s
+  · 006 = Đề 4 Bài 9 (nửa đường tròn; c giữ hình ∠ABE = 50° — hình 30° chật; ∠DEF = ∠DFE = 30°, chu vi R√(2+√3)) ~324 s
+  Lời giải không dùng hệ thức lượng (đồng dạng); 4 điểm cùng thuộc đường tròn dùng tam giác vuông → đường tròn đường kính
+  cạnh huyền (TS10 = cuối năm). CÒN: thầy xem; muốn có giọng → máy có .env tạo giọng theo loi-doc rồi dựng lại -qh.
 - 2026-12-23 (máy này): THẦY GIAO 2 BÀI GIẢNG (thầy: "cứ làm đi ko cần hỏi") → kịch bản NHÁP + dựng câm -ql cả bài,
   CHỈ TikTok dọc (như các bài L9 gần đây), CHỜ THẦY DUYỆT kịch bản + nháp câm; CHƯA có giọng (máy này không có .env):
   · L9-B18-001 (Video\le\L9\B18-ham-so-y-ax2\, SGK KNTT Bài 18): đồ thị y = ax² — cách vẽ parabol, tìm tung độ, tìm

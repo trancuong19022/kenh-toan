@@ -1,0 +1,38 @@
+# L9-B29-006 — lời đọc (viết theo cách đọc). Ôn thi vào 10, file "TS10 tổng hợp ôn tập", đề 4 bài 9 (bài hình).
+# Cảnh 1 (intro + đề): 00–04.
+00 | Ôn thi vào lớp mười. Hôm nay ta cùng giải bài hình học, đề bốn, bài chín. [nghi:0.5]
+01 | Đề bài như sau. Cho nửa đường tròn tâm o, bán kính rờ, đường kính a bê. Trên nửa đường tròn lấy điểm e tùy ý. Tia phân giác của góc e bê a cắt nửa đường tròn tại đê. [nghi:2.5]
+02 | A e cắt bê đê tại hát. Gọi ép là chân đường vuông góc kẻ từ hát lên a bê. Câu a, chứng minh góc bê đê a bằng chín mươi độ, và góc hát ép đê bằng góc hát a đê.
+03 | Câu bê. Gọi xê là giao điểm của bê e và a đê. Chứng minh xê, hát, ép thẳng hàng, và đê hát nhân đê bê bằng đê ép bình phương, bằng a xê bình phương chia bốn.
+04 | Câu xê. Tính các góc của tam giác đê e ép, và chu vi tam giác này theo rờ, trong trường hợp góc a bê xê bằng ba mươi độ. [nghi:2.5]
+# Cảnh 2 (câu a): 05–08.
+05 | Câu a. Góc bê đê a là góc nội tiếp chắn nửa đường tròn, nên góc bê đê a bằng chín mươi độ.
+06 | Tiếp theo, xét tứ giác a ép hát đê. Góc a đê hát bằng chín mươi độ, vì hát nằm trên bê đê. Góc a ép hát bằng chín mươi độ, vì hát ép vuông góc với a bê.
+07 | Tổng hai góc đối bằng một trăm tám mươi độ, nên tứ giác a ép hát đê nội tiếp.
+08 | Trong đường tròn này, góc hát ép đê và góc hát a đê là hai góc nội tiếp cùng chắn cung hát đê. Vậy góc hát ép đê bằng góc hát a đê. [nghi:2.5]
+# Cảnh 3 (câu b): 09–18.
+09 | Câu bê. Ta kéo dài bê e và a đê, cắt nhau tại xê.
+10 | Góc a e bê bằng chín mươi độ, vì chắn nửa đường tròn. Nên a e vuông góc với bê xê. Lại có bê đê vuông góc với a xê.
+11 | Vậy a e và bê đê là hai đường cao của tam giác a bê xê, cắt nhau tại hát. Hát là trực tâm, nên xê hát vuông góc với a bê.
+12 | Mà hát ép cũng vuông góc với a bê. Vậy ba điểm xê, hát, ép thẳng hàng.
+13 | Tiếp theo, trong tam giác a bê xê, bê đê vừa là phân giác vừa là đường cao. Nên tam giác a bê xê cân tại bê, và đê là trung điểm của a xê.
+14 | Tam giác a ép xê vuông tại ép, có ép đê là trung tuyến ứng với cạnh huyền. Nên đê ép bằng a xê chia hai.
+15 | Xét tam giác đê a hát và tam giác đê bê a. Có góc a đê hát bằng góc bê đê a, cùng bằng chín mươi độ.
+16 | Góc đê a hát bằng góc đê bê e, vì cùng chắn cung đê e. Mà góc đê bê e bằng góc đê bê a, vì bê đê là phân giác. Nên góc đê a hát bằng góc đê bê a.
+17 | Suy ra tam giác đê a hát đồng dạng với tam giác đê bê a. Do đó đê a trên đê bê bằng đê hát trên đê a. Nên đê hát nhân đê bê bằng đê a bình phương.
+18 | Mà đê a bằng đê ép, bằng a xê chia hai. Vậy đê hát nhân đê bê bằng đê ép bình phương, bằng a xê bình phương chia bốn. [nghi:2.5]
+# Cảnh 4 (câu c): 19 → thử làm 20 → sơ đồ 21–23 → giải 24–32.
+19 | Câu xê. Xét trường hợp góc a bê xê bằng ba mươi độ. Ta giữ hình cũ cho dễ nhìn, rồi nối đê e, đê ép, e ép.
+20 | Thử làm trước khi xem sơ đồ nhé. [nghi:4]
+21 | Nhánh thứ nhất, các góc. Góc đê e ép bằng một trăm tám mươi độ trừ góc bê e ép và góc đê e xê. Hai góc này có được từ các tam giác cân.
+22 | Đê e bằng đê xê, nên tam giác đê e xê cân tại đê. Bê e bằng bê ép, nên tam giác bê e ép cân tại bê. Cả hai đều tính từ góc a bê xê bằng ba mươi độ. [nghi:1.5]
+23 | Nhánh thứ hai, chu vi. Đê e bằng đê ép bằng a xê chia hai, còn e ép tính từ đê e. Vậy cần a xê, tính trong tam giác a e xê vuông tại e. [nghi:2]
+24 | Bây giờ ta trình bày. Tam giác a bê xê cân tại bê, góc bê bằng ba mươi độ, nên góc bê a xê bằng góc bê xê a, bằng bảy mươi lăm độ.
+25 | Đê e và đê ép là trung tuyến ứng với cạnh huyền của hai tam giác vuông a e xê và a ép xê. Nên đê e bằng đê ép, bằng đê a, bằng đê xê.
+26 | Tam giác đê e xê cân tại đê, nên góc đê e xê bằng góc đê xê e, bằng bảy mươi lăm độ.
+27 | Tam giác a bê e và tam giác xê bê ép vuông, có cạnh huyền a bê bằng xê bê, và chung góc bê. Nên hai tam giác bằng nhau, suy ra bê e bằng bê ép. Tam giác bê e ép cân tại bê, nên góc bê e ép bằng bảy mươi lăm độ.
+28 | Vậy góc đê e ép bằng một trăm tám mươi trừ bảy mươi lăm trừ bảy mươi lăm, bằng ba mươi độ. Tương tự, góc đê ép e cũng bằng ba mươi độ. Góc e đê ép bằng một trăm hai mươi độ.
+29 | Về chu vi. Tam giác a bê e vuông tại e, a e bằng a bê nhân sin ba mươi độ, bằng rờ. Bê e bằng a bê nhân cô sin ba mươi độ, bằng rờ căn ba. Suy ra e xê bằng hai rờ trừ rờ căn ba.
+30 | Tam giác a e xê vuông tại e, nên a xê bình phương bằng a e bình phương cộng e xê bình phương, bằng tám trừ bốn căn ba, nhân rờ bình phương.
+31 | Suy ra đê e bằng đê ép bằng a xê chia hai, bằng rờ nhân căn của hai trừ căn ba. Tam giác đê e ép cân có góc ở đỉnh một trăm hai mươi độ, nên e ép bằng đê e nhân căn ba.
+32 | Vậy chu vi tam giác đê e ép bằng đê e nhân hai cộng căn ba, bằng rờ nhân căn của hai cộng căn ba, xấp xỉ một phẩy chín ba rờ. [nghi:2.5]

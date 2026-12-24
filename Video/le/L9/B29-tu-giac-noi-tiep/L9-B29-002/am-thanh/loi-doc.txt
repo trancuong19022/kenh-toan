@@ -1,0 +1,40 @@
+# L9-B29-002 — lời đọc (viết theo cách đọc). Ôn thi vào 10, file "TS10 tổng hợp ôn tập", đề 2 bài 7 (bài hình).
+# Cảnh 1 (intro + đề): 00–04.
+00 | Ôn thi vào lớp mười. Hôm nay ta cùng giải bài hình học, đề hai, bài bảy. [nghi:0.5]
+01 | Đề bài như sau. Cho đường tròn tâm o, bán kính rờ, và điểm a sao cho o a bằng hai rờ. Từ a vẽ hai tiếp tuyến a bê, a xê của đường tròn, với bê và xê là các tiếp điểm. [nghi:2.5]
+02 | Đoạn thẳng o a cắt bê xê tại hát. Câu a, chứng minh tứ giác a bê o xê nội tiếp, và o a vuông góc với bê xê.
+03 | Câu bê. Vẽ đường kính bê đê của đường tròn o. Gọi e và ép lần lượt là giao điểm của a đê với đường tròn o và với bê xê. Chứng minh a bê bình phương bằng a hát nhân a o, và góc a hát e bằng góc a đê bê.
+04 | Câu xê. Gọi i là giao điểm của bê e và xê đê. Chứng minh i ép song song với a bê, và tính độ dài i ép theo rờ. [nghi:2.5]
+# Cảnh 2 (câu a): 05–08.
+05 | Câu a. Ta có a bê, a xê là hai tiếp tuyến, nên góc o bê a và góc o xê a đều bằng chín mươi độ.
+06 | Suy ra góc o bê a cộng góc o xê a bằng một trăm tám mươi độ. Vậy tứ giác a bê o xê nội tiếp.
+07 | Tiếp theo, o bê bằng o xê, cùng bằng bán kính. A bê bằng a xê, theo tính chất hai tiếp tuyến cắt nhau.
+08 | Suy ra o a là đường trung trực của bê xê. Vậy o a vuông góc với bê xê. [nghi:2.5]
+# Cảnh 3 (câu b): 09–16.
+09 | Câu bê. Ta vẽ đường kính bê đê, nối a với đê, được giao điểm e và ép.
+10 | Đầu tiên, chứng minh a bê bình phương bằng a hát nhân a o. Xét tam giác a bê hát và tam giác a o bê. Có góc a hát bê bằng góc a bê o, cùng bằng chín mươi độ. Và góc bê a o là góc chung.
+11 | Suy ra tam giác a bê hát đồng dạng với tam giác a o bê. Do đó a bê trên a o bằng a hát trên a bê. Nên a bê bình phương bằng a hát nhân a o.
+12 | Tiếp theo, góc bê e đê là góc nội tiếp chắn nửa đường tròn, nên bằng chín mươi độ. Tức là bê e vuông góc với a đê.
+13 | Xét tam giác a bê e và tam giác a đê bê. Có góc a e bê bằng góc a bê đê, cùng bằng chín mươi độ, và góc bê a đê là góc chung. Suy ra hai tam giác đồng dạng. Nên a bê bình phương bằng a e nhân a đê.
+14 | Từ đó, a hát nhân a o bằng a e nhân a đê. Tức là a hát trên a đê bằng a e trên a o.
+15 | Xét tam giác a hát e và tam giác a đê o. Có góc hát a e là góc chung, và a hát trên a đê bằng a e trên a o. Suy ra tam giác a hát e đồng dạng với tam giác a đê o, theo trường hợp cạnh góc cạnh.
+16 | Vậy góc a hát e bằng góc a đê o, tức là bằng góc a đê bê. [nghi:2.5]
+# Cảnh 4 (câu c, ý 1): 17 → thử làm 18 → sơ đồ 19–20 → giải 21–23.
+17 | Câu xê. Ta nối xê với đê, kéo dài cắt bê e tại i, rồi nối i với ép. Ý thứ nhất, chứng minh i ép song song với a bê.
+18 | Thử làm trước khi xem sơ đồ nhé. [nghi:4]
+19 | Muốn i ép song song với a bê, ta chứng minh cả hai cùng vuông góc với bê đê. A bê vuông góc với bê đê vì là tiếp tuyến. Còn i ép vuông góc với bê đê, nếu ép là trực tâm của tam giác bê đê i.
+20 | Ép là giao điểm của đê e và bê xê. Đê e vuông góc với bê i, vì góc bê e đê bằng chín mươi độ. Bê xê vuông góc với đê i, vì góc bê xê đê là góc nội tiếp chắn nửa đường tròn. [nghi:2]
+21 | Bây giờ ta trình bày. Góc bê e đê và góc bê xê đê đều là góc nội tiếp chắn nửa đường tròn. Nên đê e vuông góc với bê i, và bê xê vuông góc với đê i.
+22 | Tam giác bê đê i có hai đường cao đê e và bê xê cắt nhau tại ép. Nên ép là trực tâm, suy ra i ép vuông góc với bê đê.
+23 | Mà a bê vuông góc với bê đê. Vậy i ép song song với a bê. [nghi:2.5]
+# Cảnh 5 (câu c, ý 2): 24 → thử làm 25 → sơ đồ 26–28 → giải 29–33.
+24 | Ý thứ hai, tính độ dài i ép theo rờ.
+25 | Thử làm trước khi xem sơ đồ nhé. [nghi:4]
+26 | Tam giác ép xê i vuông tại xê. Nếu biết xê ép và góc xê ép i, ta tính được i ép.
+27 | Góc xê ép i bằng góc a bê xê, vì i ép song song với a bê. Mà tam giác a bê xê là tam giác đều, nên góc này bằng sáu mươi độ.
+28 | Còn xê ép, ta dùng xê đê song song với hát a, vì cùng vuông góc với bê xê. Khi đó xê ép trên hát ép bằng xê đê trên hát a. [nghi:2]
+29 | Bây giờ ta trình bày từ dưới lên. Tam giác o bê a vuông tại bê, sin góc bê a o bằng o bê trên o a, bằng một phần hai. Nên góc bê a o bằng ba mươi độ, góc bê a xê bằng sáu mươi độ. Tam giác a bê xê cân, có một góc sáu mươi độ, nên là tam giác đều.
+30 | Tam giác o hát bê vuông tại hát, góc bê o hát bằng sáu mươi độ. Nên o hát bằng rờ trên hai, hát bê bằng rờ căn ba trên hai. Suy ra hát a bằng ba rờ trên hai, hát xê bằng rờ căn ba trên hai.
+31 | O hát là đường trung bình của tam giác bê xê đê, nên xê đê bằng hai lần o hát, bằng rờ.
+32 | Xê đê song song với hát a, nên xê ép trên hát ép bằng xê đê trên hát a, bằng hai phần ba. Suy ra xê ép bằng hai phần năm hát xê, bằng rờ căn ba trên năm.
+33 | Tam giác ép xê i vuông tại xê, góc xê ép i bằng sáu mươi độ. Nên i ép bằng xê ép chia cô sin sáu mươi độ, bằng hai rờ căn ba trên năm. [nghi:2.5]

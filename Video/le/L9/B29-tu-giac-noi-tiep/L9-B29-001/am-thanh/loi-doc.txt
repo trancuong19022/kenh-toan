@@ -1,0 +1,37 @@
+# L9-B29-001 — lời đọc (viết theo cách đọc). Ôn thi vào 10, file "TS10 tổng hợp ôn tập", đề 1 bài 7 (bài hình).
+# Cảnh 1 (intro + đề): 00–04.
+00 | Ôn thi vào lớp mười. Hôm nay ta cùng giải bài hình học, đề một, bài bảy. [nghi:0.5]
+01 | Đề bài như sau. Cho tam giác a bê xê có ba góc nhọn, a bê nhỏ hơn a xê, nội tiếp đường tròn tâm o, bán kính rờ. Kẻ đường cao bê e và xê ép, cắt nhau tại hát. [nghi:2.5]
+02 | Gọi mờ và i lần lượt là trung điểm của bê xê và a hát. Câu a, chứng minh các tứ giác bê xê e ép, a e hát ép nội tiếp, và a ép nhân a bê bằng a e nhân a xê.
+03 | Câu bê. Gọi nờ là giao điểm của a hát và e ép, ca là giao điểm của đường thẳng bê xê và đường thẳng e ép. Chứng minh mờ nờ vuông góc với ca i.
+04 | Câu xê. Cho góc bê a xê bằng sáu mươi độ. Tính độ dài bê xê và diện tích hình quạt o bê xê theo rờ. [nghi:2.5]
+# Cảnh 2 (câu a): 05–12.
+05 | Câu a. Đầu tiên là tứ giác bê xê e ép. Tam giác bê e xê vuông tại e, nên e thuộc đường tròn đường kính bê xê.
+06 | Tam giác bê ép xê vuông tại ép, nên ép cũng thuộc đường tròn đường kính bê xê.
+07 | Vậy bốn điểm bê, xê, e, ép cùng thuộc đường tròn đường kính bê xê, tâm mờ. Tứ giác bê xê e ép nội tiếp.
+08 | Tiếp theo là tứ giác a e hát ép. Góc a e hát bằng chín mươi độ, góc a ép hát cũng bằng chín mươi độ. Tổng hai góc đối bằng một trăm tám mươi độ.
+09 | Vậy tứ giác a e hát ép nội tiếp, trong đường tròn đường kính a hát, tâm i.
+10 | Cuối cùng, ta chứng minh a ép nhân a bê bằng a e nhân a xê. Xét tam giác a ép xê và tam giác a e bê. Có góc a ép xê bằng góc a e bê, cùng bằng chín mươi độ.
+11 | Và góc bê a xê là góc chung. Suy ra tam giác a ép xê đồng dạng với tam giác a e bê, theo trường hợp góc góc.
+12 | Do đó a ép trên a e bằng a xê trên a bê. Vậy a ép nhân a bê bằng a e nhân a xê. [nghi:2.5]
+# Cảnh 3 (câu b): 13–19.
+13 | Câu bê. Ta vẽ thêm nờ, ca, rồi nối ca với i. Muốn chứng minh mờ nờ vuông góc với ca i, ta chứng minh nờ là trực tâm của tam giác ca mờ i.
+14 | Theo câu a, e và ép cùng thuộc đường tròn tâm mờ, nên mờ e bằng mờ ép.
+15 | E và ép cũng cùng thuộc đường tròn tâm i, nên i e bằng i ép.
+16 | Suy ra mờ i là đường trung trực của e ép. Do đó mờ i vuông góc với e ép, tức là ca nờ vuông góc với mờ i.
+17 | Mặt khác, a hát vuông góc với bê xê, tức là i nờ vuông góc với ca mờ.
+18 | Trong tam giác ca mờ i, hai đường cao ca nờ và i nờ cắt nhau tại nờ. Nên nờ là trực tâm của tam giác ca mờ i.
+19 | Vậy mờ nờ vuông góc với ca i. [nghi:2.5]
+# Cảnh 4 (câu c): 20 → thử làm 21 → sơ đồ 22–25 → giải 26–31.
+20 | Câu xê. Cho góc bê a xê bằng sáu mươi độ. Ta nối o bê, o xê, o mờ. Cần tính dây bê xê và diện tích hình quạt o bê xê.
+21 | Thử làm trước khi xem sơ đồ nhé. [nghi:4]
+22 | Nhánh thứ nhất, tính bê xê. Bê xê bằng hai lần bê mờ. Bê mờ tính trong tam giác o mờ bê vuông tại mờ, khi biết góc bê o mờ.
+23 | Tam giác o bê xê cân tại o, nên o mờ vừa là trung tuyến vừa là phân giác. Góc bê o mờ bằng nửa góc bê o xê.
+24 | Góc bê o xê là góc ở tâm, cùng chắn cung bê xê với góc nội tiếp bê a xê, nên bằng hai lần góc bê a xê. [nghi:1.5]
+25 | Nhánh thứ hai, diện tích hình quạt. Ta dùng công thức pi rờ bình phương nờ, chia ba trăm sáu mươi. Với nờ là số đo cung bê xê, bằng góc bê o xê vừa tính. [nghi:2]
+26 | Bây giờ ta trình bày từ dưới lên. Góc bê o xê bằng hai lần góc bê a xê, bằng một trăm hai mươi độ.
+27 | Tam giác o bê xê cân tại o, o mờ là trung tuyến nên cũng là phân giác. Góc bê o mờ bằng sáu mươi độ, và o mờ vuông góc với bê xê.
+28 | Tam giác o mờ bê vuông tại mờ. Bê mờ bằng o bê nhân sin sáu mươi độ, bằng rờ căn ba trên hai.
+29 | Suy ra bê xê bằng hai lần bê mờ, bằng rờ căn ba.
+30 | Số đo cung nhỏ bê xê bằng góc bê o xê, bằng một trăm hai mươi độ. Diện tích hình quạt o bê xê bằng pi rờ bình phương nhân một trăm hai mươi, chia ba trăm sáu mươi.
+31 | Bằng pi rờ bình phương trên ba. [nghi:2.5]

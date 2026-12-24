@@ -1,0 +1,30 @@
+# L9-B29-004 — lời đọc (viết theo cách đọc). Ôn thi vào 10, file "TS10 tổng hợp ôn tập", đề 4 bài 2 (bài hình).
+# Cảnh 1 (intro + đề): 00–04.
+00 | Ôn thi vào lớp mười. Hôm nay ta cùng giải bài hình học, đề bốn, bài hai. [nghi:0.5]
+01 | Đề bài như sau. Cho tam giác a bê xê có ba góc nhọn, a bê nhỏ hơn a xê, nội tiếp đường tròn tâm o, bán kính rờ. Kẻ đường cao a hát. [nghi:2.5]
+02 | Gọi mờ và nờ lần lượt là hình chiếu của hát trên cạnh a bê và cạnh a xê. Câu a, chứng minh tứ giác a mờ hát nờ nội tiếp.
+03 | Câu bê. Chứng minh a mờ nhân a bê bằng a hát bình phương. Từ đó chứng minh a mờ nhân a bê bằng a nờ nhân a xê.
+04 | Câu xê. Cho góc bê a xê bằng sáu mươi độ, và rờ bằng ba xen ti mét. Tính diện tích hình quạt tròn ứng với cung nhỏ bê xê. [nghi:2.5]
+# Cảnh 2 (câu a): 05–08.
+05 | Câu a. Để chứng minh tứ giác a mờ hát nờ nội tiếp, ta chứng minh tổng hai góc đối bằng một trăm tám mươi độ.
+06 | Hát mờ vuông góc với a bê, nên góc a mờ hát bằng chín mươi độ.
+07 | Hát nờ vuông góc với a xê, nên góc a nờ hát cũng bằng chín mươi độ.
+08 | Suy ra góc a mờ hát cộng góc a nờ hát bằng một trăm tám mươi độ. Mà hai góc này ở vị trí đối nhau. Vậy tứ giác a mờ hát nờ nội tiếp. [nghi:2.5]
+# Cảnh 3 (câu b): 09–15.
+09 | Câu bê. A mờ nhân a bê bằng a hát bình phương, tức là a mờ trên a hát bằng a hát trên a bê. Ta đi tìm hai tam giác đồng dạng.
+10 | Xét tam giác a mờ hát và tam giác a hát bê. Có góc a mờ hát bằng góc a hát bê, cùng bằng chín mươi độ.
+11 | Và góc hát a bê là góc chung.
+12 | Suy ra tam giác a mờ hát đồng dạng với tam giác a hát bê, theo trường hợp góc góc.
+13 | Do đó a mờ trên a hát bằng a hát trên a bê. Nên a mờ nhân a bê bằng a hát bình phương.
+14 | Làm tương tự với tam giác a nờ hát và tam giác a hát xê, ta được a nờ nhân a xê cũng bằng a hát bình phương.
+15 | Vậy a mờ nhân a bê bằng a nờ nhân a xê. [nghi:2.5]
+# Cảnh 4 (câu c): 16 → thử làm 17 → sơ đồ 18–20 → giải 21–24.
+16 | Câu xê. Cho góc bê a xê bằng sáu mươi độ, rờ bằng ba xen ti mét. Hình quạt tròn ứng với cung nhỏ bê xê là phần tô màu này.
+17 | Thử làm trước khi xem sơ đồ nhé. [nghi:4]
+18 | Muốn tính diện tích hình quạt, ta dùng công thức pi rờ bình phương nờ, chia ba trăm sáu mươi. Đã có rờ, chỉ cần số đo nờ của cung nhỏ bê xê.
+19 | Cung nhỏ bê xê là cung bị chắn bởi góc nội tiếp bê a xê.
+20 | Mà góc nội tiếp bằng nửa số đo cung bị chắn. Nên số đo cung bê xê bằng hai lần góc bê a xê. [nghi:2]
+21 | Bây giờ ta trình bày từ dưới lên. Góc bê a xê là góc nội tiếp chắn cung nhỏ bê xê. Nên số đo cung nhỏ bê xê bằng hai lần sáu mươi, bằng một trăm hai mươi độ.
+22 | Diện tích hình quạt tròn ứng với cung nhỏ bê xê là ét bằng pi rờ bình phương nờ, chia ba trăm sáu mươi.
+23 | Thay số, ét bằng pi nhân ba bình phương nhân một trăm hai mươi, chia ba trăm sáu mươi.
+24 | Bằng ba pi, xấp xỉ chín phẩy bốn hai xen ti mét vuông. [nghi:2.5]
